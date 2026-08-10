@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "sku build",
+    "build:vercel": "sku build && cp dist/vite-client-*.js dist/vite-client-*.css dist/production/",
     "format": "sku format",
     "lint": "sku lint",
     "start": "sku start",

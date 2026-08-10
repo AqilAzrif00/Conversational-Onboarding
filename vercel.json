@@ -1,0 +1,15 @@
+{
+  "buildCommand": "npm run build && cp dist/vite-client-*.js dist/vite-client-*.css dist/production/",
+  "outputDirectory": "dist/production",
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/templates/conversational-onboarding",
+      "destination": "/templates/conversational-onboarding/index.html"
+    },
+    {
+      "source": "/templates/conversational-onboarding/home",
+      "destination": "/templates/conversational-onboarding/home/index.html"
+    }
+  ]
+}

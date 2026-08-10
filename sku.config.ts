@@ -4,7 +4,7 @@ const skuConfig = {
   clientEntry: 'src/client.tsx',
   renderEntry: 'src/render.tsx',
   environments: ['development', 'production'],
-  publicPath: '/path/to/public/assets/', // <-- Required for sku build output
+  publicPath: '/',
   routes: [
     { route: '/', name: 'home' },
     { route: '/templates', name: 'templates' },
