@@ -1,0 +1,727 @@
+[
+  {
+    "id": 1,
+    "firstName": "James",
+    "lastName": "Taylor",
+    "email": "james.t@gmail.com",
+    "phone": "0412988334",
+    "workExperience": [
+      {
+        "jobTitle": "Customer Service Consultant",
+        "company": "Telstra",
+        "startDate": "Jul 2024",
+        "endDate": "Present",
+        "durationMonths": 9,
+        "description": "Handled inbound calls and live chat for consumer mobile and NBN queries. Logged cases in Salesforce and met first-call resolution targets in a peak-volume contact centre. Escalated complex faults and coordinated with field technicians.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Team Member",
+        "company": "Woolworths Supermarkets",
+        "startDate": "Feb 2024",
+        "endDate": "Jun 2024",
+        "durationMonths": 5,
+        "description": "Served customers at checkout and on the shop floor, processed returns and EFTPOS transactions. Assisted with click-and-collect pick-ups and kept service areas tidy during high-traffic trading periods.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "24 Mar 2025",
+    "appliedTime": "09:40",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Australia?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Australian citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available for rostered shifts including weekends and some evenings?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, full availability for rotating rosters",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with CRM, ticketing, or call centre systems?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Daily use of Salesforce and telephony dashboards",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you comfortable handling a high volume of inbound phone and email contacts?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experienced in busy contact centre environment",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      { "type": 1, "isPdf": true },
+      { "type": 2, "isPdf": false }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 2,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Retail",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 1.2,
+    "averageTenureMonths": 7,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [{ "suburb": "Blacktown", "state": "NSW" }],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate IV in Customer Engagement",
+          "institution": "TAFE NSW",
+          "year": 2023
+        }
+      ],
+      "licences": [],
+      "skills": [
+        { "name": "Salesforce" },
+        { "name": "Inbound Call Handling" },
+        { "name": "Live Chat Support" },
+        { "name": "EFTPOS & POS" },
+        { "name": "Complaint De-escalation" }
+      ],
+      "rightsToWork": [{ "name": "Australian Citizen" }],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "52,000",
+          "maximumSalaryValue": "58,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": { "hasError": false },
+    "highlights": [
+      { "name": "Contact Centre", "top": true },
+      { "name": "Salesforce" },
+      { "name": "Retail Service" }
+    ]
+  },
+  {
+    "id": 2,
+    "firstName": "Olivia",
+    "lastName": "Wilson",
+    "email": "olivia.w@gmail.com",
+    "phone": "0423772190",
+    "workExperience": [
+      {
+        "jobTitle": "Customer Care Consultant",
+        "company": "Optus",
+        "startDate": "Jan 2024",
+        "endDate": "Present",
+        "durationMonths": 14,
+        "description": "Resolved billing and account queries for mobile and broadband customers across voice and messaging channels. Met quality scores for compliance scripting and documentation. Identified upsell opportunities for plan upgrades where appropriate.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Sales Consultant",
+        "company": "JB Hi-Fi",
+        "startDate": "Jun 2023",
+        "endDate": "Dec 2023",
+        "durationMonths": 7,
+        "description": "Advised customers on consumer electronics warranties and accessories. Operated POS during promotional events and stocktakes. Supported after-sales enquiries at the service desk.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Casual Team Member",
+        "company": "Big W",
+        "startDate": "Jan 2023",
+        "endDate": "May 2023",
+        "durationMonths": 5,
+        "description": "Processed refunds and exchanges at customer service counter. Replenished shelves and responded to stock availability questions on the shop floor.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "18 Mar 2025",
+    "appliedTime": "16:05",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Australia?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Australian permanent resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available for rostered shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with CRM or ticketing tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Experience with Genesys and billing platforms",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Have you completed a national police check in the last twelve months?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Not yet completed",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [{ "type": 1, "isPdf": false }],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 1,
+    "prospectCount": 6,
+    "rating": 2,
+    "verifications": [],
+    "source": 0,
+    "industry": "Retail",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 2.2,
+    "averageTenureMonths": 9,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [{ "suburb": "Footscray", "state": "VIC" }],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma of Business",
+          "institution": "RMIT University",
+          "year": 2023
+        }
+      ],
+      "licences": [],
+      "skills": [
+        { "name": "Genesys Cloud" },
+        { "name": "Billing & Adjustments" },
+        { "name": "Omni-channel Support" },
+        { "name": "POS Systems" },
+        { "name": "Quality Monitoring" }
+      ],
+      "rightsToWork": [{ "name": "Australian PR" }],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "54,000",
+          "maximumSalaryValue": "62,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": { "hasError": false },
+    "highlights": [
+      { "name": "Telco Support", "top": true },
+      { "name": "Retail Sales" }
+    ]
+  },
+  {
+    "id": 3,
+    "firstName": "Liam",
+    "lastName": "Brown",
+    "email": "liam.b@gmail.com",
+    "phone": "0488119022",
+    "workExperience": [
+      {
+        "jobTitle": "Contact Centre Consultant",
+        "company": "Commonwealth Bank",
+        "startDate": "Dec 2022",
+        "endDate": "Present",
+        "durationMonths": 28,
+        "description": "Assisted retail customers with card disputes, digital banking access, and hardship enquiries in a regulated banking environment. Applied complaint-handling frameworks and referral pathways to specialists. Maintained strong adherence to schedule.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Team Member",
+        "company": "Bunnings Warehouse",
+        "startDate": "Mar 2021",
+        "endDate": "Nov 2022",
+        "durationMonths": 20,
+        "description": "Provided product location guidance and trade desk support for trade and DIY customers. Operated registers and handled returns with a focus on safety on the shop floor.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "8 Mar 2025",
+    "appliedTime": "11:20",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Australia?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Australian citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available for rostered shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, including Saturday shifts",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience in a regulated or banking customer service environment?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Over two years in banking contact centre",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold any customer service or compliance certifications?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Internal bank conduct and fraud-awareness training completed",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      { "type": 1, "isPdf": true },
+      { "type": 2, "isPdf": true }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 2,
+    "emailCount": 0,
+    "prospectCount": 1,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Finance & Accounting",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 4,
+    "averageTenureMonths": 24,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [{ "suburb": "Chermside", "state": "QLD" }],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Business",
+          "institution": "Queensland University of Technology",
+          "year": 2021
+        }
+      ],
+      "licences": [
+        {
+          "name": "Certificate IV in Finance and Mortgage Broking (partial)"
+        }
+      ],
+      "skills": [
+        { "name": "Complaint Handling (AFCA awareness)" },
+        { "name": "Digital Banking Support" },
+        { "name": "Risk & Verification Scripts" },
+        { "name": "Microsoft Teams & Outlook" },
+        { "name": "Schedule Adherence" },
+        { "name": "Hardship Referrals" }
+      ],
+      "rightsToWork": [{ "name": "Australian Citizen" }],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "58,000",
+          "maximumSalaryValue": "65,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": { "hasError": false },
+    "highlights": [
+      { "name": "Banking CS", "top": true },
+      { "name": "Compliance" },
+      { "name": "Disputes" }
+    ]
+  },
+  {
+    "id": 4,
+    "firstName": "Charlotte",
+    "lastName": "Williams",
+    "email": "charlotte.w@gmail.com",
+    "phone": "0439551044",
+    "workExperience": [
+      {
+        "jobTitle": "Guest Service Agent",
+        "company": "Virgin Australia",
+        "startDate": "Apr 2023",
+        "endDate": "Present",
+        "durationMonths": 23,
+        "description": "Managed airport and phone enquiries on schedule changes, baggage, and Velocity loyalty linking. Coordinated with ground handlers during disruption events. Documented interactions per aviation operations policy.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Front of House Team Member",
+        "company": "Hoyts Cinemas",
+        "startDate": "Jan 2022",
+        "endDate": "Mar 2023",
+        "durationMonths": 15,
+        "description": "Processed ticket and candy bar sales during peak session times. Handled guest complaints about seating and refunds at busy metropolitan location.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "26 Mar 2025",
+    "appliedTime": "08:15",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Australia?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Subclass 485 Graduate visa",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available for rostered shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with CRM or ticketing tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Airline reservations and service management tools",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How would you describe your experience with upset customers?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Calm, solution-focused approach during flight disruptions",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [{ "type": 1, "isPdf": false }],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 9,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "industry": "Professional Services",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 3.2,
+    "averageTenureMonths": 20,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [{ "suburb": "Adelaide CBD", "state": "SA" }],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Tourism and Events",
+          "institution": "University of South Australia",
+          "year": 2022
+        }
+      ],
+      "licences": [],
+      "skills": [
+        { "name": "Airline Reservations" },
+        { "name": "Disruption Communication" },
+        { "name": "Loyalty Program Support" },
+        { "name": "Front-of-House Service" },
+        { "name": "POS" }
+      ],
+      "rightsToWork": [{ "name": "Subclass 485 Visa" }],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "50,000",
+          "maximumSalaryValue": "56,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": { "hasError": false },
+    "highlights": [
+      { "name": "Airline CS", "top": true },
+      { "name": "Peak-hour service" }
+    ]
+  },
+  {
+    "id": 5,
+    "firstName": "Ava",
+    "lastName": "Smith",
+    "email": "ava.s@gmail.com",
+    "phone": "0417339288",
+    "workExperience": [
+      {
+        "jobTitle": "Customer Care Team Member",
+        "company": "Coles Group",
+        "startDate": "Nov 2024",
+        "endDate": "Present",
+        "durationMonths": 5,
+        "description": "Responded to Flybuys and online grocery enquiries via email and phone. Logged issues in internal case tools and followed escalation paths for delivery and refund complaints.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Contact Centre Agent",
+        "company": "Foundever",
+        "startDate": "Jun 2024",
+        "endDate": "Oct 2024",
+        "durationMonths": 5,
+        "description": "Provided outsourced customer support for utility clients on an inbound program. Met average handle time targets while completing mandatory compliance disclosures on each call.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Christmas Casual",
+        "company": "David Jones",
+        "startDate": "Nov 2023",
+        "endDate": "Jan 2024",
+        "durationMonths": 3,
+        "description": "Supported gift-wrap and customer enquiries during peak retail season. Operated handheld scanners for click-and-collect order fulfilment.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "12 Mar 2025",
+    "appliedTime": "22:50",
+    "isNew": false,
+    "bucket": "INTERVIEW",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Australia?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Requires employer sponsorship",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available for rostered shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with CRM or ticketing tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Zendesk and Coles internal case management basics",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with point-of-sale systems?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Retail POS during seasonal and contact centre roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 11,
+    "rating": 1,
+    "verifications": [],
+    "source": 1,
+    "industry": "Retail",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 1.1,
+    "averageTenureMonths": 4,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [{ "suburb": "Parramatta", "state": "NSW" }],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate III in Business",
+          "institution": "TAFE NSW",
+          "year": 2023
+        }
+      ],
+      "licences": [],
+      "skills": [
+        { "name": "Zendesk" },
+        { "name": "Inbound Voice" },
+        { "name": "Email Support" },
+        { "name": "Retail POS" }
+      ],
+      "rightsToWork": [{ "name": "Requires sponsorship" }],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "48,000",
+          "maximumSalaryValue": "53,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": { "hasError": false },
+    "highlights": [
+      { "name": "Email & Voice", "top": true },
+      { "name": "Grocery retail" }
+    ]
+  }
+]

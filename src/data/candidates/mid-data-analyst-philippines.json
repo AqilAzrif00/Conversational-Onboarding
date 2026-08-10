@@ -1,0 +1,729 @@
+[
+  {
+    "id": 1,
+    "firstName": "Maria",
+    "lastName": "Santos",
+    "email": "maria.s@gmail.com",
+    "phone": "0917 123 4567",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "GCash",
+        "startDate": "Mar 2020",
+        "endDate": "Present",
+        "durationMonths": 59,
+        "description": "Analyzed transaction data and user behavior patterns for fintech platform serving 90M+ users. Built dashboards in Power BI tracking key business metrics. Improved fraud detection accuracy by 35% through predictive modeling. Collaborated with product teams on feature optimization.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Shopee Philippines",
+        "startDate": "Jul 2018",
+        "endDate": "Feb 2020",
+        "durationMonths": 20,
+        "description": "Extracted and analyzed e-commerce data using SQL. Created reports on sales trends and customer behavior. Supported marketing campaigns with data insights.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "09:30",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have proficiency in SQL and data analysis tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Advanced SQL, Power BI, and Python experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of data analysis experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "6+ years in analytics and business intelligence",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you experienced with data visualization tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Expert in Power BI and Tableau",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 10,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 6.6,
+    "averageTenureMonths": 40,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bonifacio Global City",
+          "state": "Metro Manila"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Statistics",
+          "institution": "University of the Philippines Diliman",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "Microsoft Certified Data Analyst Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Statistical Analysis"
+        },
+        {
+          "name": "Predictive Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Philippine Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "PHP",
+          "minimumSalaryValue": "750,000",
+          "maximumSalaryValue": "950,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Power BI",
+        "top": true
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "FinTech"
+      }
+    ],
+    "bio": "Solid engineering foundation: agile methodologies, technical leadership, scalable code review",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Applied via SEEK",
+      "context": "3 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Juan",
+    "lastName": "Reyes",
+    "email": "juan.r@gmail.com",
+    "phone": "0928 234 5678",
+    "workExperience": [
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "Citi Philippines",
+        "startDate": "Jan 2021",
+        "endDate": "Present",
+        "durationMonths": 49,
+        "description": "Developed automated reporting solutions for banking operations. Created ETL pipelines processing millions of transactions daily. Built executive dashboards tracking KPIs. Reduced reporting time by 50% through automation.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "ING Manila",
+        "startDate": "Jun 2019",
+        "endDate": "Dec 2020",
+        "durationMonths": 19,
+        "description": "Analyzed credit risk data and customer behavior. Generated reports for management decision-making. Supported regulatory compliance reporting.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Analyst",
+        "company": "HSBC Philippines",
+        "startDate": "Aug 2017",
+        "endDate": "May 2019",
+        "durationMonths": 22,
+        "description": "Extracted data from banking systems using SQL. Created basic reports and visualizations. Assisted senior analysts with data preparation.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "appliedTime": "14:20",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have proficiency in SQL and data analysis tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Expert SQL with ETL pipeline experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of data analysis experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "7+ years in business intelligence",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you experienced with data visualization tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Advanced Power BI and Tableau user",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 14,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 7.5,
+    "averageTenureMonths": 30,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Makati",
+          "state": "Metro Manila"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Mathematics",
+          "institution": "Ateneo de Manila University",
+          "year": 2017
+        },
+        {
+          "name": "Certificate in Data Analytics",
+          "institution": "MMDC McLand College",
+          "year": 2020
+        }
+      ],
+      "licences": [
+        {
+          "name": "Microsoft Certified Data Analyst Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Data Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Philippine Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "PHP",
+          "minimumSalaryValue": "800,000",
+          "maximumSalaryValue": "1,000,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Business Intelligence",
+        "top": true
+      },
+      {
+        "name": "ETL"
+      },
+      {
+        "name": "Banking"
+      }
+    ],
+    "bio": "Strong technical background: agile methodologies, technical leadership, code review align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Ana",
+    "lastName": "Garcia",
+    "email": "ana.g@gmail.com",
+    "phone": "0935 345 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "TransUnion Philippines",
+        "startDate": "Sep 2020",
+        "endDate": "Present",
+        "durationMonths": 53,
+        "description": "Analyzed credit bureau data and consumer behavior patterns. Built risk assessment models and scoring algorithms. Created automated data quality monitoring systems. Improved data accuracy by 40% through validation rules.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Associate Data Analyst",
+        "company": "Probe CX",
+        "startDate": "Feb 2019",
+        "endDate": "Aug 2020",
+        "durationMonths": 19,
+        "description": "Analyzed customer service data and call center metrics. Generated performance reports for operations teams. Supported data-driven decision making.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Data Associate",
+        "company": "Accenture Manila",
+        "startDate": "Jun 2017",
+        "endDate": "Jan 2019",
+        "durationMonths": 20,
+        "description": "Collected and cleaned data for client projects. Created Excel reports and basic visualizations. Learned SQL and database concepts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "28 Jan 2026",
+    "appliedTime": "11:15",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have proficiency in SQL and data analysis tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Strong SQL and Excel skills",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of data analysis experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "7+ years across multiple industries",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you experienced with data visualization tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Proficient in Tableau and Power BI",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 6,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 7.7,
+    "averageTenureMonths": 31,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Quezon City",
+          "state": "Metro Manila"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Computer Science",
+          "institution": "De La Salle University",
+          "year": 2017
+        }
+      ],
+      "licences": [
+        {
+          "name": "IBM Data Analytics Professional Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Excel"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Risk Assessment"
+        },
+        {
+          "name": "Data Quality"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Philippine Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "PHP",
+          "minimumSalaryValue": "700,000",
+          "maximumSalaryValue": "880,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Risk Analytics",
+        "top": true
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Tableau"
+      }
+    ],
+    "bio": "Direct match: React/frontend, TypeScript, proven modern stack expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 4,
+    "firstName": "Jose",
+    "lastName": "Cruz",
+    "email": "jose.c@gmail.com",
+    "phone": "0945 456 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Data Analyst",
+        "company": "RingCentral Philippines",
+        "startDate": "May 2021",
+        "endDate": "Present",
+        "durationMonths": 45,
+        "description": "Led sales analytics initiatives tracking revenue and pipeline metrics. Built forecasting models using Python and machine learning. Created executive dashboards in Tableau. Increased sales forecast accuracy by 28%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Abbott Philippines",
+        "startDate": "Jan 2019",
+        "endDate": "Apr 2021",
+        "durationMonths": 28,
+        "description": "Analyzed healthcare product performance and market trends. Conducted A/B testing and statistical analysis. Supported marketing campaigns with data insights.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "16:40",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have proficiency in SQL and data analysis tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Advanced SQL and Python programming",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of data analysis experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "6+ years in analytics",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you experienced with data visualization tools?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Expert Tableau user with dashboard design",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 8,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 6.1,
+    "averageTenureMonths": 37,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Ortigas Center",
+          "state": "Metro Manila"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Data Science",
+          "institution": "Mapua University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Python"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Sales Analytics"
+        },
+        {
+          "name": "Forecasting"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Philippine Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "PHP",
+          "minimumSalaryValue": "720,000",
+          "maximumSalaryValue": "900,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Sales Analytics",
+        "top": true
+      },
+      {
+        "name": "Forecasting"
+      },
+      {
+        "name": "Python"
+      }
+    ],
+    "bio": "fintech background brings backend architecture; adaptable to distributed systems and API design",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  }
+]

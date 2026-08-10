@@ -1,0 +1,2812 @@
+[
+  {
+    "id": 1,
+    "firstName": "Wei Lin",
+    "lastName": "Tan",
+    "email": "wei.lin.t@gmail.com",
+    "phone": "9123 4567",
+    "workExperience": [
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "DBS Bank Singapore",
+        "startDate": "Aug 2023",
+        "endDate": "Present",
+        "durationMonths": 18,
+        "description": "Analyzed financial transaction data using SQL and Python. Created dashboards in Tableau for stakeholder reporting. Cleaned and validated datasets for ETL pipelines. Identified data quality issues and recommended improvements.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analytics Intern",
+        "company": "United Overseas Bank",
+        "startDate": "Jan 2023",
+        "endDate": "Jul 2023",
+        "durationMonths": 7,
+        "description": "Assisted senior analysts with SQL queries and basic data extraction. Created test datasets for quality assurance. Documented data processes and prepared analyst reports. Learned ETL tools and data modeling concepts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "3 Feb 2026",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 1+ year experience with both SQL and Python",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau experience with 15+ dashboards created",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Basic ETL experience, currently learning advanced techniques",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 0,
+          "status": "PENDING",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, have cleaned datasets with 1M+ rows",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 8,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Marina Bay",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "National University of Singapore",
+          "year": 2021
+        },
+        {
+          "name": "Bachelor of Data Science",
+          "institution": "Singapore Management University",
+          "year": 2022
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "R"
+        },
+        {
+          "name": "Tableau"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "64,899",
+          "maximumSalaryValue": "100,298",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "SQL",
+        "top": true
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Tableau"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 2.1,
+    "averageTenureMonths": 13,
+    "fitScore": "high",
+    "appliedTime": "22:41",
+    "isNew": false,
+    "bio": "Direct match: React/frontend, TypeScript, proven modern stack expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Jun Jie",
+    "lastName": "Lee",
+    "email": "jun.jie.l@gmail.com",
+    "phone": "9234 5678",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Grab Singapore",
+        "startDate": "Sep 2023",
+        "endDate": "Present",
+        "durationMonths": 17,
+        "description": "Analyzed ride-hailing and delivery data to optimize platform performance. Built SQL queries to extract user behavior patterns. Created Tableau visualizations for product team. Reduced reporting time by 30% through automation.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Analyst Intern",
+        "company": "Shopee Singapore",
+        "startDate": "Feb 2023",
+        "endDate": "Aug 2023",
+        "durationMonths": 7,
+        "description": "Supported analytics team with data collection and Excel analysis. Learned SQL basics through on-the-job training. Created simple reports for stakeholders. Participated in weekly data review meetings.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, proficient in both languages with 1+ year experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau expert, created 20+ dashboards for stakeholders",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Some experience with data pipelines, eager to learn more",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 0,
+          "status": "PENDING",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experienced with large-scale e-commerce datasets",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 10,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tampines",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "National University of Singapore",
+          "year": 2021
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "SQL"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "48,566",
+          "maximumSalaryValue": "75,057",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Tableau",
+        "top": true
+      },
+      {
+        "name": "E-commerce Analytics"
+      },
+      {
+        "name": "SQL"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 2,
+    "averageTenureMonths": 12,
+    "fitScore": "high",
+    "appliedTime": "17:53",
+    "isNew": false,
+    "bio": "Technical depth matches: agile methodologies, technical leadership, demonstrated code review",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Applied via SEEK",
+      "context": "1 day ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Hui Ling",
+    "lastName": "Wong",
+    "email": "hui.ling.w@gmail.com",
+    "phone": "9345 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "UOB Bank Singapore",
+        "startDate": "Oct 2023",
+        "endDate": "Present",
+        "durationMonths": 16,
+        "description": "Extracted and analyzed transaction data for risk management. Wrote complex SQL queries for financial reporting. Created Power BI dashboards for compliance team. Ensured data accuracy and timeliness for monthly reports.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst Trainee",
+        "company": "DBS Bank Singapore",
+        "startDate": "Mar 2023",
+        "endDate": "Sep 2023",
+        "durationMonths": 7,
+        "description": "Completed structured training in SQL, Python, and analytics tools. Assisted with data quality audits. Created test cases for data validation. Shadowed senior analysts on business intelligence projects.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, solid SQL skills and intermediate Python proficiency",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Power BI certified and experienced with Tableau",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No formal ETL experience yet",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 0,
+          "status": "PENDING",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, proficient in data cleaning and validation",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 11,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Orchard",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "National University of Singapore",
+          "year": 2021
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Data Analytics"
+        }
+      ],
+      "skills": [
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Google Analytics"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Data Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "61,545",
+          "maximumSalaryValue": "95,115",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Power BI Certified",
+        "top": true
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Data Validation"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 1.9,
+    "averageTenureMonths": 12,
+    "fitScore": "high",
+    "appliedTime": "16:47",
+    "isNew": false,
+    "bio": "Strong technical background: full-stack development, CI/CD, DevOps practices align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    }
+  },
+  {
+    "id": 4,
+    "firstName": "Jia Hui",
+    "lastName": "Goh",
+    "email": "jia.hui.g@gmail.com",
+    "phone": "9456 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Junior Analytics Developer",
+        "company": "ByteDance Singapore",
+        "startDate": "Jul 2023",
+        "endDate": "Present",
+        "durationMonths": 19,
+        "description": "Developed SQL-based analytics for content recommendation system. Built Tableau dashboards monitoring engagement metrics. Optimized data pipelines reducing latency by 25%. Collaborated with product team on A/B testing analysis.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Science Intern",
+        "company": "GovTech Singapore",
+        "startDate": "Jan 2023",
+        "endDate": "Jun 2023",
+        "durationMonths": 6,
+        "description": "Preprocessed government datasets using Python pandas. Created visualizations for data exploration. Assisted with predictive modeling experiments. Documented data analysis methodologies and findings.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "31 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Advanced SQL and strong Python programming skills",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau specialist with advanced visualization skills",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experience optimizing data pipelines",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, skilled in data preprocessing and cleaning at scale",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bukit Timah",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Business Analytics",
+          "institution": "Nanyang Technological University",
+          "year": 2020
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "Google Analytics"
+        },
+        {
+          "name": "ETL"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "45,303",
+          "maximumSalaryValue": "70,014",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Python",
+        "top": true
+      },
+      {
+        "name": "Tableau"
+      },
+      {
+        "name": "ETL Optimization"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 2.1,
+    "averageTenureMonths": 13,
+    "fitScore": "high",
+    "appliedTime": "17:09",
+    "isNew": true,
+    "bio": "SaaS background brings cloud infrastructure; adaptable to containerization and Kubernetes",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 5,
+    "firstName": "Ming Chen",
+    "lastName": "Lim",
+    "email": "ming.chen.l@gmail.com",
+    "phone": "9567 8901",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Lazada Singapore",
+        "startDate": "Nov 2023",
+        "endDate": "Present",
+        "durationMonths": 15,
+        "description": "Analyzed e-commerce marketplace data for performance optimization. Created SQL reports tracking seller metrics and customer trends. Built Tableau dashboards for daily KPI monitoring. Reduced manual reporting time by 40%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Analytics Intern",
+        "company": "Singapore Airlines",
+        "startDate": "Apr 2023",
+        "endDate": "Oct 2023",
+        "durationMonths": 7,
+        "description": "Supported revenue management team with data analysis. Created Excel dashboards for ticket pricing insights. Learned SQL through mentoring. Contributed to customer segmentation project.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Intermediate SQL skills and basic Python knowledge",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau proficient with multiple dashboards in production",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No, but willing to learn ETL tools and frameworks",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 0,
+          "status": "PENDING",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experienced with e-commerce datasets over 100M rows",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 9,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Jurong East",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma in Data Analytics",
+          "institution": "Singapore Polytechnic",
+          "year": 2021
+        }
+      ],
+      "licences": [
+        {
+          "name": "Google Cloud Professional Data Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Data Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "59,943",
+          "maximumSalaryValue": "92,640",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "E-commerce Analytics",
+        "top": true
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Tableau"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 1.8,
+    "averageTenureMonths": 11,
+    "fitScore": "high",
+    "appliedTime": "07:21",
+    "isNew": true,
+    "bio": "e-commerce engineering experience; transferable database design skills, growing REST APIs",
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 6,
+    "firstName": "Sophia",
+    "lastName": "Koh",
+    "email": "sophia.koh@gmail.com",
+    "phone": "9678 9012",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analytics Associate",
+        "company": "AIA Singapore",
+        "startDate": "Aug 2023",
+        "endDate": "Present",
+        "durationMonths": 18,
+        "description": "Analyzed insurance claims data for trend identification. Built SQL queries for monthly compliance reporting. Created Power BI dashboards for management. Improved data accuracy by implementing validation rules.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Intern",
+        "company": "CIMB Bank Singapore",
+        "startDate": "Feb 2023",
+        "endDate": "Jul 2023",
+        "durationMonths": 6,
+        "description": "Assisted with ETL process monitoring and troubleshooting. Created SQL queries for data extraction. Learned BI best practices from senior team. Supported quarterly reporting cycle.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "29 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, proficient SQL and beginner Python skills",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Power BI expert with insurance industry dashboards",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, monitoring and troubleshooting ETL workflows",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, data validation and quality assurance",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 13,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Raffles Place",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Data Science",
+          "institution": "Singapore Management University",
+          "year": 2022
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "R"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "47,691",
+          "maximumSalaryValue": "73,704",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Power BI",
+        "top": true
+      },
+      {
+        "name": "Insurance Analytics"
+      },
+      {
+        "name": "ETL"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 2,
+    "averageTenureMonths": 12,
+    "fitScore": "good",
+    "appliedTime": "15:39",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 7,
+    "firstName": "Ryan",
+    "lastName": "Tan",
+    "email": "ryan.tan@gmail.com",
+    "phone": "9789 0123",
+    "workExperience": [
+      {
+        "jobTitle": "Associate Data Analyst",
+        "company": "Google Singapore",
+        "startDate": "Sep 2023",
+        "endDate": "Present",
+        "durationMonths": 17,
+        "description": "Analyzed user engagement metrics across Google products. Wrote complex SQL queries for data warehouse extraction. Created Tableau visualizations for product teams. Supported A/B testing and experimentation analysis.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analytics Intern",
+        "company": "Facebook Singapore",
+        "startDate": "Mar 2023",
+        "endDate": "Aug 2023",
+        "durationMonths": 6,
+        "description": "Assisted with social media analytics and reporting. Created dashboards for campaign performance tracking. Learned SQL and Python basics in internship program. Supported business intelligence initiatives.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "28 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Advanced SQL and intermediate Python capabilities",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau proficient with advanced visualization features",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experience with data warehouse ETL pipelines",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experienced with big data platforms and tools",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 14,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tanjong Pagar",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma in Data Analytics",
+          "institution": "Singapore Polytechnic",
+          "year": 2021
+        },
+        {
+          "name": "Bachelor of Data Science",
+          "institution": "Singapore Management University",
+          "year": 2022
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Data Analytics"
+        }
+      ],
+      "skills": [
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Data Visualization"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Data Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "51,482",
+          "maximumSalaryValue": "79,563",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Big Data",
+        "top": true
+      },
+      {
+        "name": "A/B Testing"
+      },
+      {
+        "name": "SQL"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 1.9,
+    "averageTenureMonths": 12,
+    "fitScore": "standard",
+    "appliedTime": "01:25",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 8,
+    "firstName": "Nicole",
+    "lastName": "Chua",
+    "email": "nicole.chua@gmail.com",
+    "phone": "9890 1234",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Temasek Holdings",
+        "startDate": "Oct 2023",
+        "endDate": "Present",
+        "durationMonths": 16,
+        "description": "Analyzed investment portfolio performance using SQL and Python. Created executive dashboards for portfolio tracking. Optimized data models for faster query performance. Supported risk analysis and reporting functions.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Reporting Analyst Intern",
+        "company": "Singtel Singapore",
+        "startDate": "Jan 2023",
+        "endDate": "Sep 2023",
+        "durationMonths": 9,
+        "description": "Created financial and operational reports using Excel and SQL. Assisted with data reconciliation processes. Learned business intelligence best practices. Supported quarterly reviews and audits.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "27 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, strong SQL and intermediate Python proficiency",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau and Power BI proficient, executive dashboard creation",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No direct ETL experience but willing to learn",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 0,
+          "status": "PENDING",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, data reconciliation and quality assurance background",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 11,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Marina South",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Data Science",
+          "institution": "Singapore Management University",
+          "year": 2022
+        }
+      ],
+      "licences": [
+        {
+          "name": "Google Cloud Professional Data Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Data Modeling"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "R"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "56,317",
+          "maximumSalaryValue": "87,035",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Financial Analysis",
+        "top": true
+      },
+      {
+        "name": "Tableau & Power BI"
+      },
+      {
+        "name": "Data Reconciliation"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 2.1,
+    "averageTenureMonths": 13,
+    "fitScore": "standard",
+    "appliedTime": "02:15",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 9,
+    "firstName": "Kevin",
+    "lastName": "Ng",
+    "email": "kevin.ng@gmail.com",
+    "phone": "9901 2345",
+    "workExperience": [
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "SingPost Singapore",
+        "startDate": "Jul 2023",
+        "endDate": "Present",
+        "durationMonths": 19,
+        "description": "Analyzed logistics and delivery data for route optimization. Created SQL reports for performance metrics. Built Tableau dashboards for operational monitoring. Identified efficiency improvements saving 10% in routing costs.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst Intern",
+        "company": "PSA Singapore",
+        "startDate": "Dec 2022",
+        "endDate": "Jun 2023",
+        "durationMonths": 7,
+        "description": "Supported port operations analytics team with SQL queries. Created data visualizations for port performance metrics. Learned data warehouse concepts and tools. Assisted with monthly reporting.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "26 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 1.5+ years SQL and beginner Python",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau proficient for operational dashboards",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No ETL experience, interested to learn",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 0,
+          "status": "PENDING",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, logistics data with millions of records",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 7,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bedok",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Data Science",
+          "institution": "Singapore Management University",
+          "year": 2022
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "R"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "A/B Testing"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Pass Holder"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "44,034",
+          "maximumSalaryValue": "68,053",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Logistics Analytics",
+        "top": true
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Tableau"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 2.2,
+    "averageTenureMonths": 13,
+    "fitScore": "standard",
+    "appliedTime": "06:04",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 10,
+    "firstName": "Emily",
+    "lastName": "Lim",
+    "email": "emily.lim@gmail.com",
+    "phone": "9012 3456",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Agoda Singapore",
+        "startDate": "Aug 2023",
+        "endDate": "Present",
+        "durationMonths": 18,
+        "description": "Analyzed hotel booking data for pricing optimization. Created SQL queries for revenue analysis. Built interactive Tableau dashboards for hotel partners. Supported pricing strategy recommendations.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Analyst Intern",
+        "company": "Booking.com Singapore",
+        "startDate": "Feb 2023",
+        "endDate": "Jul 2023",
+        "durationMonths": 6,
+        "description": "Supported business intelligence team with data extraction. Created Excel reports for stakeholders. Learned SQL through on-the-job training. Participated in competitive analysis projects.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "25 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Intermediate SQL and basic Python",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau specialist in travel and hospitality analytics",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No ETL background",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 0,
+          "status": "PENDING",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, booking data with millions of transactions",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 9,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sentosa",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma in Data Analytics",
+          "institution": "Singapore Polytechnic",
+          "year": 2021
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Google Analytics"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "R"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Data Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "61,006",
+          "maximumSalaryValue": "94,282",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Travel Analytics",
+        "top": true
+      },
+      {
+        "name": "Tableau"
+      },
+      {
+        "name": "SQL"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 2,
+    "averageTenureMonths": 12,
+    "fitScore": "good",
+    "appliedTime": "06:10",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 11,
+    "firstName": "David",
+    "lastName": "Ong",
+    "email": "david.ong@gmail.com",
+    "phone": "9123 4567",
+    "workExperience": [
+      {
+        "jobTitle": "Associate Data Analyst",
+        "company": "Stripe Singapore",
+        "startDate": "Sep 2023",
+        "endDate": "Present",
+        "durationMonths": 17,
+        "description": "Analyzed payment transaction data for fraud detection and insights. Wrote SQL queries for financial reporting. Created Tableau dashboards for merchant insights. Supported product analytics initiatives.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst Intern",
+        "company": "Square Singapore",
+        "startDate": "Mar 2023",
+        "endDate": "Aug 2023",
+        "durationMonths": 6,
+        "description": "Assisted with payment data analysis and reporting. Created SQL queries under mentorship. Built basic Tableau visualizations. Learned fintech analytics best practices.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "24 Jan 2026",
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Advanced SQL and intermediate Python for fintech",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau proficient with payment industry dashboards",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, some experience with payment data pipelines",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, high-volume payment transaction datasets",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Duxton",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma in Data Analytics",
+          "institution": "Singapore Polytechnic",
+          "year": 2021
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Data Visualization"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "Google Analytics"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "R"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "64,076",
+          "maximumSalaryValue": "99,027",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Fintech Analytics",
+        "top": true
+      },
+      {
+        "name": "Payment Systems"
+      },
+      {
+        "name": "SQL"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 1.9,
+    "averageTenureMonths": 12,
+    "fitScore": "high",
+    "appliedTime": "01:18",
+    "isNew": false,
+    "bio": "Solid engineering foundation: scalability, performance optimization, scalable monitoring",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 12,
+    "firstName": "Jessica",
+    "lastName": "Chan",
+    "email": "jessica.chan@gmail.com",
+    "phone": "9234 5678",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Netflix Singapore",
+        "startDate": "Oct 2023",
+        "endDate": "Present",
+        "durationMonths": 16,
+        "description": "Analyzed content viewing patterns and subscriber behavior. Created SQL reports for content recommendations. Built Tableau dashboards for engagement metrics. Supported content strategy decisions with data insights.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Analytics Intern",
+        "company": "Spotify Singapore",
+        "startDate": "Jan 2023",
+        "endDate": "Sep 2023",
+        "durationMonths": 9,
+        "description": "Supported music analytics and user research initiatives. Created SQL queries for listener data extraction. Built simple Tableau reports. Learned streaming platform analytics.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "23 Jan 2026",
+    "bucket": "SHORTLIST",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, SQL focused with some Python capabilities",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau specialist in media and entertainment",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No formal ETL experience",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 0,
+          "status": "PENDING",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, streaming platform data at scale",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 10,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tiong Bahru",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "National University of Singapore",
+          "year": 2021
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Statistical Analysis"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Google Analytics"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "Data Visualization"
+        },
+        {
+          "name": "SQL"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "60,743",
+          "maximumSalaryValue": "93,876",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Media Analytics",
+        "top": true
+      },
+      {
+        "name": "Tableau"
+      },
+      {
+        "name": "SQL"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 2.1,
+    "averageTenureMonths": 13,
+    "fitScore": "high",
+    "appliedTime": "00:50",
+    "isNew": false,
+    "bio": "Direct match: backend architecture, distributed systems, proven API design expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Applied via SEEK",
+      "context": "4 days ago"
+    }
+  },
+  {
+    "id": 13,
+    "firstName": "Alex",
+    "lastName": "Wong",
+    "email": "alex.wong@gmail.com",
+    "phone": "9345 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Goldman Sachs Singapore",
+        "startDate": "Nov 2023",
+        "endDate": "Present",
+        "durationMonths": 15,
+        "description": "Analyzed financial market data and trading patterns. Created SQL queries for regulatory reporting. Built Power BI dashboards for trading teams. Supported quantitative analysis projects.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst Intern",
+        "company": "Morgan Stanley Singapore",
+        "startDate": "Apr 2023",
+        "endDate": "Oct 2023",
+        "durationMonths": 7,
+        "description": "Assisted with financial data analysis and compliance reporting. Created SQL queries under senior guidance. Built Excel reports for stakeholders. Learned investment banking analytics.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "22 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Strong SQL and intermediate Python for finance",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Power BI expert for financial dashboards",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experience with financial data ETL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, complex financial datasets",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 13,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Boat Quay",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Data Science",
+          "institution": "Singapore Management University",
+          "year": 2022
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "Statistical Analysis"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Google Analytics"
+        },
+        {
+          "name": "A/B Testing"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "60,017",
+          "maximumSalaryValue": "92,753",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Financial Analysis",
+        "top": true
+      },
+      {
+        "name": "Power BI"
+      },
+      {
+        "name": "ETL"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 1.8,
+    "averageTenureMonths": 11,
+    "fitScore": "high",
+    "appliedTime": "17:51",
+    "isNew": false,
+    "bio": "Technical depth matches: microservices, AWS/cloud, demonstrated system design",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Applied via SEEK",
+      "context": "5 days ago"
+    }
+  },
+  {
+    "id": 14,
+    "firstName": "Priya",
+    "lastName": "Nair",
+    "email": "priya.nair@gmail.com",
+    "phone": "9456 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Carousell Singapore",
+        "startDate": "Aug 2023",
+        "endDate": "Present",
+        "durationMonths": 18,
+        "description": "Analyzed marketplace transactions and seller metrics. Created SQL reports for business intelligence. Built Tableau dashboards for stakeholders. Supported marketplace optimization initiatives.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Analyst Intern",
+        "company": "Gumtree Singapore",
+        "startDate": "Dec 2022",
+        "endDate": "Jul 2023",
+        "durationMonths": 8,
+        "description": "Assisted with marketplace analytics and reporting. Created SQL queries for transaction analysis. Built basic dashboards. Learned e-commerce analytics concepts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "21 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Intermediate SQL with beginner Python",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau proficient in e-commerce analytics",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No, but interested in learning",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 0,
+          "status": "PENDING",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, marketplace transaction datasets",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 9,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Geylang",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Data Science",
+          "institution": "Singapore Management University",
+          "year": 2022
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Data Visualization"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "Python"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "48,740",
+          "maximumSalaryValue": "75,326",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Marketplace Analytics",
+        "top": true
+      },
+      {
+        "name": "Tableau"
+      },
+      {
+        "name": "SQL"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 2.2,
+    "averageTenureMonths": 13,
+    "fitScore": "high",
+    "appliedTime": "00:49",
+    "isNew": false,
+    "bio": "enterprise engineering experience; transferable scalability skills, growing performance optimization",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 15,
+    "firstName": "Marcus",
+    "lastName": "Lim",
+    "email": "marcus.lim@gmail.com",
+    "phone": "9567 8901",
+    "workExperience": [
+      {
+        "jobTitle": "Associate Data Analyst",
+        "company": "Twitch Singapore",
+        "startDate": "Sep 2023",
+        "endDate": "Present",
+        "durationMonths": 17,
+        "description": "Analyzed streamer and viewer behavior data. Created SQL queries for content analytics. Built Tableau dashboards for partnership teams. Supported platform optimization with data insights.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Analytics Intern",
+        "company": "Discord Singapore",
+        "startDate": "Feb 2023",
+        "endDate": "Aug 2023",
+        "durationMonths": 7,
+        "description": "Assisted with community analytics and reporting. Created SQL queries for user engagement data. Built basic Tableau reports. Learned streaming platform analytics.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "20 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have SQL and Python experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Advanced SQL and intermediate Python",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient with Tableau or Power BI?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Tableau and Power BI proficient",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ETL processes?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experience with streaming data pipelines",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you work with large datasets and perform data cleaning?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, high-volume user engagement datasets",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Clarke Quay",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "National University of Singapore",
+          "year": 2021
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Data Analytics"
+        },
+        {
+          "name": "Google Cloud Professional Data Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Google Analytics"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "R"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "S Pass Holder"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "65,663",
+          "maximumSalaryValue": "101,479",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Streaming Analytics",
+        "top": true
+      },
+      {
+        "name": "Python & SQL"
+      },
+      {
+        "name": "ETL"
+      }
+    ],
+    "industry": "Technology",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 2,
+    "averageTenureMonths": 12,
+    "fitScore": "good",
+    "appliedTime": "12:40",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  }
+]

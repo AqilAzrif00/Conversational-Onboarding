@@ -1,0 +1,652 @@
+[
+  {
+    "id": 1,
+    "firstName": "Wiremu",
+    "lastName": "Taylor",
+    "email": "wiremu.t@gmail.com",
+    "phone": "021 456 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Supervisor",
+        "company": "Mainfreight",
+        "startDate": "Mar 2018",
+        "endDate": "Present",
+        "durationMonths": 95,
+        "description": "Supervised team of 15 warehouse staff across receiving, picking, and dispatch operations. Implemented new inventory management system reducing stock errors by 40%. Managed forklift certification program for all operators. Achieved 99.5% order accuracy rate and improved dispatch efficiency by 30%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Senior Warehouse Operator",
+        "company": "Kotahi Freight Solutions",
+        "startDate": "Jun 2015",
+        "endDate": "Feb 2018",
+        "durationMonths": 33,
+        "description": "Led day shift warehouse operations for 3PL facility. Operated reach trucks and counterbalance forklifts for high-bay storage. Trained new operators on safety procedures and equipment operation. Coordinated with transport team for efficient loading schedules.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Operator",
+        "company": "Big Chill Distribution",
+        "startDate": "Jan 2013",
+        "endDate": "May 2015",
+        "durationMonths": 29,
+        "description": "Picked and packed orders in temperature-controlled warehouse environment. Operated walkie stackers and pallet jacks. Maintained accurate inventory records using WMS. Completed health and safety training including hazardous goods handling.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Assistant",
+        "company": "GVI Logistics",
+        "startDate": "Aug 2010",
+        "endDate": "Dec 2012",
+        "durationMonths": 29,
+        "description": "Performed general warehouse duties including receiving, put-away, and dispatch. Loaded and unloaded containers and trucks. Maintained clean and organized work environment. Completed forklift certification training.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "07:15",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a current forklift operator certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Certified forklift operator with F endorsement",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of warehouse experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "15+ years including 8+ years in supervisory roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you comfortable working shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Fully available for rotating shifts and weekends",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you regularly lift items up to 25kg?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, physically fit and experienced with manual handling",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 10,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Logistics & Supply Chain",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 15.5,
+    "averageTenureMonths": 47,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Mangere",
+          "state": "Auckland"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate in Warehousing Operations",
+          "institution": "Competenz",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Forklift Operator Certificate (F Endorsement)"
+        },
+        {
+          "name": "OSH Approved First Aid Certificate"
+        },
+        {
+          "name": "Dangerous Goods Handling Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Forklift Operation"
+        },
+        {
+          "name": "Warehouse Management Systems"
+        },
+        {
+          "name": "Team Supervision"
+        },
+        {
+          "name": "Inventory Control"
+        },
+        {
+          "name": "Health & Safety"
+        },
+        {
+          "name": "Order Picking"
+        },
+        {
+          "name": "Reach Truck"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "62,000",
+          "maximumSalaryValue": "72,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Team Supervision",
+        "top": true
+      },
+      {
+        "name": "Forklift Certified"
+      },
+      {
+        "name": "Safety Trained"
+      }
+    ],
+    "bio": "Solid engineering foundation: full-stack development, CI/CD, scalable DevOps practices",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Applied via SEEK",
+      "context": "7 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Nikau",
+    "lastName": "Brown",
+    "email": "nikau.b@gmail.com",
+    "phone": "021 567 8901",
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Team Leader",
+        "company": "Freightways",
+        "startDate": "Jan 2019",
+        "endDate": "Present",
+        "durationMonths": 85,
+        "description": "Led night shift warehouse team of 12 staff managing high-volume parcel sorting and dispatch. Achieved 98% on-time dispatch rate consistently. Implemented lean warehouse practices reducing loading times by 25%. Coordinated with drivers and operations team for route optimization.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Senior Warehouse Operator",
+        "company": "Linfox New Zealand",
+        "startDate": "Apr 2016",
+        "endDate": "Dec 2018",
+        "durationMonths": 33,
+        "description": "Operated various material handling equipment in large distribution center. Performed cycle counts and stock audits maintaining 99% accuracy. Trained junior staff on WMS and scanning procedures. Participated in continuous improvement initiatives.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Associate",
+        "company": "DHL Supply Chain",
+        "startDate": "Sep 2013",
+        "endDate": "Mar 2016",
+        "durationMonths": 31,
+        "description": "Picked, packed, and dispatched orders for retail distribution. Operated powered pallet trucks and order pickers. Maintained high productivity standards during peak seasons. Completed advanced forklift training for multiple equipment types.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Storeman",
+        "company": "Toll Group",
+        "startDate": "Feb 2011",
+        "endDate": "Aug 2013",
+        "durationMonths": 31,
+        "description": "Received and stored freight in organized warehouse system. Conducted stock takes and reported discrepancies. Loaded and secured goods for transport. Obtained forklift certification and demonstrated safe operating practices.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "appliedTime": "18:30",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a current forklift operator certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Multiple forklift certifications including reach truck and order picker",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of warehouse experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "15 years with extensive team leadership experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you comfortable working shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Currently working night shifts, fully flexible",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you regularly lift items up to 25kg?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, excellent physical condition with manual handling training",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 14,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "industry": "Logistics & Supply Chain",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 15,
+    "averageTenureMonths": 45,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Porirua",
+          "state": "Wellington"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate in Logistics and Supply Chain",
+          "institution": "NZQA Level 3",
+          "year": 2014
+        }
+      ],
+      "licences": [
+        {
+          "name": "Forklift Operator Certificate (Multiple Classes)"
+        },
+        {
+          "name": "OSH Site Safe Passport"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Reach Truck Operation"
+        },
+        {
+          "name": "Order Picker"
+        },
+        {
+          "name": "WMS (Manhattan, SAP)"
+        },
+        {
+          "name": "Team Leadership"
+        },
+        {
+          "name": "Inventory Management"
+        },
+        {
+          "name": "Lean Warehousing"
+        },
+        {
+          "name": "Quality Control"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "60,000",
+          "maximumSalaryValue": "70,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Night Shift Leader",
+        "top": true
+      },
+      {
+        "name": "Lean Practices"
+      },
+      {
+        "name": "Multi-Equipment"
+      }
+    ],
+    "bio": "Solid engineering foundation: agile methodologies, technical leadership, scalable code review",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Tane",
+    "lastName": "Wilson",
+    "email": "tane.w@gmail.com",
+    "phone": "021 678 9012",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Warehouse Coordinator",
+        "company": "Foodstuffs North Island",
+        "startDate": "Jul 2019",
+        "endDate": "Present",
+        "durationMonths": 79,
+        "description": "Coordinated warehouse operations for grocery distribution center handling 50,000+ cartons daily. Managed receiving schedules and dock allocation for 80+ daily deliveries. Implemented FIFO stock rotation procedures reducing waste by 35%. Supervised team of 10 during peak trading periods.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Warehouse Lead Hand",
+        "company": "Progressive Enterprises",
+        "startDate": "Feb 2017",
+        "endDate": "Jun 2019",
+        "durationMonths": 29,
+        "description": "Led section of produce warehouse maintaining cold chain compliance. Operated electric pallet jacks and walkie stackers in chilled environment. Trained staff on food safety and temperature monitoring. Achieved zero safety incidents over 2-year period.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Operator",
+        "company": "Countdown Distribution",
+        "startDate": "May 2014",
+        "endDate": "Jan 2017",
+        "durationMonths": 33,
+        "description": "Picked orders for supermarket stores using RF scanning. Operated various forklifts including reach trucks for high-rack storage. Participated in stocktakes and inventory audits. Maintained productivity targets during busy periods.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Assistant",
+        "company": "Woolworths Supply Chain",
+        "startDate": "Aug 2011",
+        "endDate": "Apr 2014",
+        "durationMonths": 33,
+        "description": "Performed general warehouse duties in retail distribution environment. Loaded trucks and prepared orders for delivery. Completed height safety and manual handling training. Obtained forklift license and demonstrated safe work practices.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "28 Jan 2026",
+    "appliedTime": "10:45",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a current forklift operator certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Certified forklift operator with cold storage endorsement",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of warehouse experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "14+ years specializing in food distribution and FMCG",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you comfortable working shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experienced with early morning and weekend shifts",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you regularly lift items up to 25kg?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, strong physical fitness with manual handling certification",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 7,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Logistics & Supply Chain",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 14.5,
+    "averageTenureMonths": 44,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Penrose",
+          "state": "Auckland"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate in Warehousing and Distribution",
+          "institution": "Competenz",
+          "year": 2013
+        }
+      ],
+      "licences": [
+        {
+          "name": "Forklift Operator Certificate"
+        },
+        {
+          "name": "Food Safety Level 2 Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Cold Storage Operations"
+        },
+        {
+          "name": "FIFO Stock Rotation"
+        },
+        {
+          "name": "RF Scanning"
+        },
+        {
+          "name": "Inventory Control"
+        },
+        {
+          "name": "Food Safety Compliance"
+        },
+        {
+          "name": "Forklift Operation"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "58,000",
+          "maximumSalaryValue": "68,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "FMCG Specialist",
+        "top": true
+      },
+      {
+        "name": "Cold Chain"
+      },
+      {
+        "name": "Food Safety"
+      }
+    ],
+    "bio": "Solid engineering foundation: scalability, performance optimization, scalable monitoring",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Applied via SEEK",
+      "context": "3 days ago"
+    }
+  }
+]

@@ -1,0 +1,647 @@
+[
+  {
+    "id": 1,
+    "firstName": "Aroha",
+    "lastName": "Williams",
+    "email": "aroha.w@gmail.com",
+    "phone": "021 123 4567",
+    "workExperience": [
+      {
+        "jobTitle": "Head Barista",
+        "company": "Flight Coffee Hangar",
+        "startDate": "Mar 2019",
+        "endDate": "Present",
+        "durationMonths": 71,
+        "description": "Led team of 6 baristas at award-winning specialty coffee roastery. Developed training programs for new hires achieving 95% skill competency within 3 months. Managed inventory and equipment maintenance for 3 La Marzocco machines. Increased customer satisfaction scores by 30% through consistent quality standards.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Senior Barista",
+        "company": "Mojo Coffee",
+        "startDate": "Jan 2017",
+        "endDate": "Feb 2019",
+        "durationMonths": 26,
+        "description": "Created signature espresso blends and seasonal drink menu. Trained junior baristas in latte art and extraction techniques. Managed morning rush service for 200+ customers daily. Won regional latte art championship 2018.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Barista",
+        "company": "Floriditas Cafe",
+        "startDate": "Jun 2014",
+        "endDate": "Dec 2016",
+        "durationMonths": 31,
+        "description": "Prepared specialty coffee drinks in high-volume Wellington cafe. Developed advanced latte art skills and coffee tasting expertise. Maintained espresso equipment and grinders. Provided exceptional customer service during busy periods.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Barista",
+        "company": "The Coffee Club Wellington",
+        "startDate": "Aug 2012",
+        "endDate": "May 2014",
+        "durationMonths": 22,
+        "description": "Learned fundamental barista skills including espresso extraction and milk steaming. Operated POS system and handled cash transactions. Maintained cleanliness standards and food safety protocols.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "08:30",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a Certificate in Barista Skills qualification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Level 3 Certificate in Barista and Service Skills",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of barista experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "12+ years including 5+ years in senior/head barista roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available to work weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Fully available including early morning shifts",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience training and managing other baristas?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5+ years managing teams and developing training programs",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 8,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Hospitality",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 12.5,
+    "averageTenureMonths": 38,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Mount Victoria",
+          "state": "Wellington"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate in Barista and Service Skills (Level 3)",
+          "institution": "New Zealand School of Food and Wine",
+          "year": 2014
+        },
+        {
+          "name": "Certificate in Hospitality (Food and Beverage Service)",
+          "institution": "Wellington Institute of Technology",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "License Controller Qualification (LCQ)"
+        },
+        {
+          "name": "Food Safety Certificate Level 2"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Latte Art"
+        },
+        {
+          "name": "Espresso Extraction"
+        },
+        {
+          "name": "Team Leadership"
+        },
+        {
+          "name": "Coffee Roasting Knowledge"
+        },
+        {
+          "name": "La Marzocco Equipment"
+        },
+        {
+          "name": "Barista Training"
+        },
+        {
+          "name": "Customer Service"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "62,000",
+          "maximumSalaryValue": "72,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Latte Art Champion",
+        "top": true
+      },
+      {
+        "name": "Team Leadership"
+      },
+      {
+        "name": "Specialty Coffee"
+      }
+    ],
+    "bio": "Technical depth matches: React/frontend, TypeScript, demonstrated modern stack",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Applied via SEEK",
+      "context": "4 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Tane",
+    "lastName": "Anderson",
+    "email": "tane.a@gmail.com",
+    "phone": "021 234 5678",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Barista & Cafe Manager",
+        "company": "Peoples Coffee",
+        "startDate": "Jul 2018",
+        "endDate": "Present",
+        "durationMonths": 91,
+        "description": "Managed daily operations of busy Auckland cafe serving 300+ customers daily. Oversaw team of 8 staff including scheduling and performance reviews. Developed seasonal menu featuring single-origin coffees. Reduced waste by 25% through improved inventory management and staff training.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Barista Trainer",
+        "company": "Allpress Espresso",
+        "startDate": "Feb 2016",
+        "endDate": "Jun 2018",
+        "durationMonths": 29,
+        "description": "Conducted barista training workshops for cafes across New Zealand. Developed curriculum covering extraction theory, milk texturing, and customer service. Trained 200+ baristas achieving high skill certification rates. Maintained training equipment and updated course materials.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Barista",
+        "company": "Supreme Coffee Roastery",
+        "startDate": "Sep 2013",
+        "endDate": "Jan 2016",
+        "durationMonths": 29,
+        "description": "Prepared specialty coffee at award-winning roastery cafe. Participated in cupping sessions and quality control. Educated customers about coffee origins and brewing methods. Maintained consistent quality standards during peak hours.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "31 Jan 2026",
+    "appliedTime": "09:45",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a Certificate in Barista Skills qualification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Level 3 Certificate plus Barista Trainer Certification",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of barista experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "12+ years including cafe management experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available to work weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible availability including opening shifts",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience training and managing other baristas?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Professional barista trainer with 200+ trainees certified",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 15,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "industry": "Hospitality",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 12.4,
+    "averageTenureMonths": 50,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Ponsonby",
+          "state": "Auckland"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate in Barista and Service Skills (Level 3)",
+          "institution": "Kiwi College of New Zealand",
+          "year": 2013
+        },
+        {
+          "name": "Diploma in Hospitality Management",
+          "institution": "Auckland University of Technology",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "SCA Barista Trainer Certification"
+        },
+        {
+          "name": "License Controller Qualification (LCQ)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Espresso Extraction"
+        },
+        {
+          "name": "Milk Texturing"
+        },
+        {
+          "name": "Barista Training"
+        },
+        {
+          "name": "Cafe Management"
+        },
+        {
+          "name": "Coffee Cupping"
+        },
+        {
+          "name": "Team Leadership"
+        },
+        {
+          "name": "Inventory Management"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "65,000",
+          "maximumSalaryValue": "75,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Barista Trainer",
+        "top": true
+      },
+      {
+        "name": "Cafe Management"
+      },
+      {
+        "name": "SCA Certified"
+      }
+    ],
+    "bio": "Strong technical background: React/frontend, TypeScript, modern stack align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Maia",
+    "lastName": "Smith",
+    "email": "maia.s@gmail.com",
+    "phone": "021 345 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Head Barista",
+        "company": "Langham Hotel Auckland",
+        "startDate": "May 2020",
+        "endDate": "Present",
+        "durationMonths": 69,
+        "description": "Managed hotel cafe and room service coffee operations for 5-star property. Led team of 5 baristas maintaining luxury service standards. Created specialty coffee menu for high-profile guests and events. Achieved 98% guest satisfaction rating for coffee service quality.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Senior Barista",
+        "company": "Ozone Coffee Roasters",
+        "startDate": "Aug 2017",
+        "endDate": "Apr 2020",
+        "durationMonths": 33,
+        "description": "Prepared specialty coffee at flagship roastery location. Conducted public latte art workshops and coffee tasting sessions. Supported coffee roasting operations and quality control. Represented company at New Zealand Coffee Championships.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Barista",
+        "company": "Eight Thirty Coffee",
+        "startDate": "Mar 2015",
+        "endDate": "Jul 2017",
+        "durationMonths": 29,
+        "description": "Crafted specialty espresso beverages in boutique Christchurch cafe. Developed customer relationships and provided coffee education. Maintained equipment cleaning schedules and troubleshot machine issues. Assisted with menu development and seasonal specials.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Barista",
+        "company": "The Coffee Club Christchurch",
+        "startDate": "Oct 2013",
+        "endDate": "Feb 2015",
+        "durationMonths": 17,
+        "description": "Learned barista fundamentals including espresso extraction and basic latte art. Provided friendly customer service in casual dining environment. Operated cafe equipment and maintained hygiene standards.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "29 Jan 2026",
+    "appliedTime": "11:20",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a Certificate in Barista Skills qualification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Level 3 Certificate in Barista and Service Skills",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of barista experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "12+ years including luxury hospitality experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available to work weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Full availability for hotel operations",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience training and managing other baristas?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5+ years managing hotel cafe teams",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 6,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Hospitality",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 12.3,
+    "averageTenureMonths": 37,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Parnell",
+          "state": "Auckland"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate in Barista and Service Skills (Level 3)",
+          "institution": "New Zealand School of Food and Wine",
+          "year": 2014
+        }
+      ],
+      "licences": [
+        {
+          "name": "Food Safety Certificate Level 2"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Latte Art"
+        },
+        {
+          "name": "Espresso Extraction"
+        },
+        {
+          "name": "Luxury Service"
+        },
+        {
+          "name": "Team Management"
+        },
+        {
+          "name": "Coffee Tasting"
+        },
+        {
+          "name": "Event Catering"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "58,000",
+          "maximumSalaryValue": "68,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Luxury Hotels",
+        "top": true
+      },
+      {
+        "name": "Event Coffee"
+      },
+      {
+        "name": "Latte Art"
+      }
+    ],
+    "bio": "Solid engineering foundation: microservices, AWS/cloud, scalable system design",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Applied via SEEK",
+      "context": "4 days ago"
+    }
+  }
+]

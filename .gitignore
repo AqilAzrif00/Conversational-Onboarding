@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+
+# managed by sku
+.eslintcache
+.prettierrc
+coverage/
+dist/
+eslint.config.mjs
+report/
+tsconfig.json
+# end managed by sku
+
+src/data/.DS_Store
+.DS_Store

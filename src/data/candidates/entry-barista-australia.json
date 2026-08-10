@@ -1,0 +1,516 @@
+[
+  {
+    "id": 1,
+    "firstName": "Emma",
+    "lastName": "Smith",
+    "email": "emma.s@gmail.com",
+    "phone": "0412 345 678",
+    "workExperience": [
+      {
+        "jobTitle": "Barista",
+        "company": "Coffee On Cue",
+        "startDate": "Jun 2024",
+        "endDate": "Present",
+        "durationMonths": 8,
+        "description": "Prepare espresso-based beverages and serve customers in high-volume office café. Operate La Marzocco machines and maintain equipment. Provide excellent customer service and handle cash transactions.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Café All-Rounder",
+        "company": "The Little Deli Cafe",
+        "startDate": "Jan 2024",
+        "endDate": "May 2024",
+        "durationMonths": 5,
+        "description": "Assisted with coffee preparation and food service. Cleaned and maintained café equipment. Learned espresso extraction and milk texturing techniques.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "10:30",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a valid RSA certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current NSW RSA certificate",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available to work weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, fully available including weekends",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have previous barista experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "1 year experience in café environment",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 3,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Hospitality",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 1.1,
+    "averageTenureMonths": 7,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bankstown",
+          "state": "NSW"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate III in Hospitality",
+          "institution": "TAFE NSW",
+          "year": 2023
+        }
+      ],
+      "licences": [
+        {
+          "name": "RSA Certificate NSW"
+        },
+        {
+          "name": "Food Safety Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Espresso Extraction"
+        },
+        {
+          "name": "Milk Texturing"
+        },
+        {
+          "name": "Customer Service"
+        },
+        {
+          "name": "La Marzocco"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "50,000",
+          "maximumSalaryValue": "58,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Customer Service",
+        "top": true
+      },
+      {
+        "name": "Coffee Knowledge"
+      },
+      {
+        "name": "Fast Learner"
+      }
+    ],
+    "bio": "Direct match: microservices, AWS/cloud, proven system design expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Applied via SEEK",
+      "context": "3 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Liam",
+    "lastName": "Brown",
+    "email": "liam.b@gmail.com",
+    "phone": "0423 456 789",
+    "workExperience": [
+      {
+        "jobTitle": "Barista",
+        "company": "Rosso Roasting Co",
+        "startDate": "Sep 2024",
+        "endDate": "Present",
+        "durationMonths": 5,
+        "description": "Prepare specialty coffee drinks for Melbourne CBD location. Learned coffee roasting knowledge and origin profiles. Maintain cleanliness and food safety standards. Handle peak morning rushes efficiently.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Kitchen Hand",
+        "company": "Local Café",
+        "startDate": "Mar 2024",
+        "endDate": "Aug 2024",
+        "durationMonths": 6,
+        "description": "Assisted with food preparation and dishwashing. Maintained kitchen hygiene and organization. Learned basic café operations and customer service.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "14:15",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a valid RSA certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current VIC RSA certificate",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available to work weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, available all days",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have previous barista experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Less than 1 year experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 5,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "industry": "Hospitality",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 0.9,
+    "averageTenureMonths": 6,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Essendon North",
+          "state": "VIC"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate II in Hospitality",
+          "institution": "William Angliss Institute",
+          "year": 2024
+        }
+      ],
+      "licences": [
+        {
+          "name": "RSA Certificate VIC"
+        },
+        {
+          "name": "Food Safety Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Espresso Preparation"
+        },
+        {
+          "name": "Latte Art"
+        },
+        {
+          "name": "Customer Service"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "52,000",
+          "maximumSalaryValue": "60,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Specialty Coffee",
+        "top": true
+      },
+      {
+        "name": "Team Player"
+      },
+      {
+        "name": "Reliable"
+      }
+    ],
+    "bio": "Direct match: React/frontend, TypeScript, proven modern stack expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Applied via SEEK",
+      "context": "7 days ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Olivia",
+    "lastName": "Taylor",
+    "email": "olivia.t@gmail.com",
+    "phone": "0434 567 890",
+    "workExperience": [
+      {
+        "jobTitle": "Barista",
+        "company": "Fiore Bread",
+        "startDate": "Oct 2024",
+        "endDate": "Present",
+        "durationMonths": 4,
+        "description": "Prepare coffee drinks and serve customers in busy Sydney café. Learn specialty coffee preparation techniques. Maintain café cleanliness and stock management. Handle POS system and cash handling.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Waitress",
+        "company": "Local Restaurant",
+        "startDate": "Feb 2024",
+        "endDate": "Sep 2024",
+        "durationMonths": 8,
+        "description": "Provided table service and took customer orders. Handled payments and maintained dining area. Learned hospitality service standards and food safety.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "31 Jan 2026",
+    "appliedTime": "09:45",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a valid RSA certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Working towards RSA certification",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 0,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available to work weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with scheduling",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have previous barista experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Less than 6 months experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 2,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Hospitality",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 1,
+    "averageTenureMonths": 6,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "McMahons Point",
+          "state": "NSW"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "High School Certificate",
+          "institution": "North Sydney Girls High School",
+          "year": 2023
+        }
+      ],
+      "licences": [
+        {
+          "name": "Food Safety Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Customer Service"
+        },
+        {
+          "name": "Coffee Preparation"
+        },
+        {
+          "name": "POS Systems"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "48,000",
+          "maximumSalaryValue": "56,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Enthusiastic",
+        "top": true
+      },
+      {
+        "name": "Quick Learner"
+      },
+      {
+        "name": "Reliable"
+      }
+    ],
+    "bio": "Technical depth matches: scalability, performance optimization, demonstrated monitoring",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Applied via SEEK",
+      "context": "5 days ago"
+    }
+  }
+]

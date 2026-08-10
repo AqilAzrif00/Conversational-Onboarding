@@ -1,0 +1,33 @@
+---
+description: SEEK Jobs Braid prototype — non-negotiable design and engineering rules. Always loaded.
+alwaysApply: true
+---
+
+# Core rules — SEEK Jobs Braid prototype
+
+This project is a SEEK Jobs prototype built on `sku` + `vite` + React 19 with the Braid Design System. The `seekJobs` theme is mandatory.
+
+## Non-negotiables
+
+- **Theme**: Use `BraidProvider` with `seekJobs` (already wired in [src/App/App.tsx](mdc:src/App/App.tsx)). Never substitute another theme (e.g. `seekBusiness`, `wireframe`).
+- **Reset**: Always import `'braid-design-system/reset';` at the very top of the entry file, before any other imports.
+- **Components first**: Prefer Braid components and theme tokens over custom CSS. If a Braid component exists for the use case, use it.
+- **No inline styles**: Never use `style={{ ... }}` unless absolutely unavoidable. Use Braid component props instead.
+- **No ad-hoc CSS values**: No hex codes, no arbitrary `px` values. Use Braid `tone`, `background`, `foreground` and spacing tokens.
+- **Spacing via layout primitives**: All spacing is applied with `Stack`, `Inline`, `Columns`, `Tiles`, `Box`, `ContentBlock`, `PageBlock`, `Bleed`. Components do not own their surrounding whitespace.
+- **4px grid**: Spacing tokens are `none`, `xxsmall` (8), `xsmall` (12), `small` (16), `medium`/`gutter` (24), `large` (32), `xlarge` (48), `xxlarge` (64), `xxxlarge` (96).
+- **Accessible by default**: Keyboard focus must remain visible (do not remove `:focus-visible`). `Checkbox`, `RadioGroup` and `RadioItem` always include a label. Do not use `disabled` buttons — Braid intentionally does not support them.
+- **Brand discipline**: At most **one** `brandAccent` (hero) action per screen. Use `formAccent` for primary form actions; `neutral` for secondary.
+- **Vanilla-extract only**: Custom styles, when truly required, live in `*.css.ts` files using Braid `vars` from `braid-design-system/css` — never raw hex or px.
+
+## Where to look (in order)
+
+1. **SEEK design guidance** — [the-phantom-markdown](https://github.com/seek-oss/the-phantom-markdown); URLs in [05-seek-canonical-sources.mdc](mdc:.cursor/rules/05-seek-canonical-sources.mdc). Fetch live when accessibility, content, visual, or systems guidance is needed.
+2. **Braid live docs** — https://seek-oss.github.io/braid-design-system/
+3. **Installed Braid source** — `node_modules/braid-design-system/dist/lib/components/` (one folder per component) for verifying names and props.
+
+## Braid implementation detail
+
+Fetch [systems.md](https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/systems/systems.md) from [the-phantom-markdown](https://github.com/seek-oss/the-phantom-markdown) for colour tokens, typography, spacing scale, component rules, responsive breakpoints, and do's/don'ts. For component APIs, use [Braid docs](https://seek-oss.github.io/braid-design-system/) or `node_modules/braid-design-system/dist/lib/components/`.
+
+`BraidProvider` with `seekJobs` is already mounted in [src/App/App.tsx](mdc:src/App/App.tsx) — do not wrap subtrees in another provider.

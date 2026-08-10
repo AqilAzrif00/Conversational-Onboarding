@@ -1,0 +1,1878 @@
+[
+  {
+    "id": 1,
+    "firstName": "Emma",
+    "lastName": "Williams",
+    "email": "emma.w@gmail.com",
+    "phone": "021 234 5678",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - ICU",
+        "company": "Auckland City Hospital",
+        "startDate": "Feb 2018",
+        "endDate": "Present",
+        "durationMonths": 72,
+        "description": "Lead critical care team managing 12-bed intensive care unit. Mentored 8 junior nurses and coordinated patient care for complex medical cases. Reduced medication errors by 35% through improved protocols. Managed ventilator care and advanced life support.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Emergency",
+        "company": "Middlemore Hospital",
+        "startDate": "Mar 2015",
+        "endDate": "Jan 2018",
+        "durationMonths": 35,
+        "description": "Provided emergency care in high-volume ED seeing 150+ patients daily. Triaged patients and coordinated with medical teams. Implemented trauma care protocols and managed acute presentations.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse - Medical Ward",
+        "company": "North Shore Hospital",
+        "startDate": "Jan 2013",
+        "endDate": "Feb 2015",
+        "durationMonths": 26,
+        "description": "Delivered comprehensive nursing care for medical patients. Administered medications and monitored patient conditions. Coordinated discharge planning and patient education.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "09:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "10+ years in acute care settings",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, available for all shifts",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 11.1,
+    "averageTenureMonths": 44,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Remuera",
+          "state": "Auckland"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "University of Auckland",
+          "year": 2012
+        },
+        {
+          "name": "Postgraduate Diploma in Critical Care Nursing",
+          "institution": "Massey University",
+          "year": 2019
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        },
+        {
+          "name": "Advanced Cardiac Life Support (ACLS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Critical Care"
+        },
+        {
+          "name": "Ventilator Management"
+        },
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Emergency Response"
+        },
+        {
+          "name": "ECG Monitoring"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "135,000",
+          "maximumSalaryValue": "155,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Critical Care",
+        "top": true
+      },
+      {
+        "name": "ICU"
+      },
+      {
+        "name": "Leadership"
+      }
+    ],
+    "bio": "Direct match: microservices, AWS/cloud, proven system design expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "James",
+    "lastName": "Smith",
+    "email": "james.s@gmail.com",
+    "phone": "021 345 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Clinical Nurse Specialist - Mental Health",
+        "company": "Health New Zealand Te Whatu Ora",
+        "startDate": "Jun 2019",
+        "endDate": "Present",
+        "durationMonths": 56,
+        "description": "Specialized in acute mental health care and crisis intervention. Developed and implemented treatment plans for patients with complex psychiatric conditions. Led staff training on de-escalation techniques and therapeutic communication. Reduced patient restraint incidents by 40%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Psychiatric Ward",
+        "company": "Wellington Hospital",
+        "startDate": "Aug 2015",
+        "endDate": "May 2019",
+        "durationMonths": 46,
+        "description": "Provided nursing care for acute psychiatric patients. Conducted mental health assessments and risk evaluations. Collaborated with multidisciplinary teams for treatment planning.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse - Community Mental Health",
+        "company": "Capital & Coast DHB",
+        "startDate": "Feb 2013",
+        "endDate": "Jul 2015",
+        "durationMonths": 30,
+        "description": "Delivered community-based mental health services. Conducted home visits and medication management. Supported recovery-focused care plans.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "appliedTime": "14:20",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "12+ years in mental health nursing",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with shift work",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 8,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 11,
+    "averageTenureMonths": 44,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kelburn",
+          "state": "Wellington"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Victoria University of Wellington",
+          "year": 2012
+        },
+        {
+          "name": "Postgraduate Certificate in Mental Health Nursing",
+          "institution": "Otago Polytechnic",
+          "year": 2017
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Mental Health Assessment"
+        },
+        {
+          "name": "Crisis Intervention"
+        },
+        {
+          "name": "De-escalation"
+        },
+        {
+          "name": "Therapeutic Communication"
+        },
+        {
+          "name": "Risk Assessment"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "125,000",
+          "maximumSalaryValue": "145,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Mental Health",
+        "top": true
+      },
+      {
+        "name": "Crisis Intervention"
+      },
+      {
+        "name": "Specialist"
+      }
+    ],
+    "bio": "Strong technical background: database design, REST APIs, testing align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Applied via SEEK",
+      "context": "7 days ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Aroha",
+    "lastName": "Wilson",
+    "email": "aroha.w@gmail.com",
+    "phone": "021 456 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Paediatrics",
+        "company": "Starship Children's Hospital",
+        "startDate": "Jan 2017",
+        "endDate": "Present",
+        "durationMonths": 85,
+        "description": "Specialized paediatric care for critically ill children. Coordinated care for complex medical and surgical cases. Mentored graduate nurses in paediatric nursing. Implemented family-centered care model improving patient satisfaction by 45%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Children's Ward",
+        "company": "Waikato Hospital",
+        "startDate": "Mar 2014",
+        "endDate": "Dec 2016",
+        "durationMonths": 34,
+        "description": "Provided nursing care for paediatric patients aged 0-16. Administered medications and IV therapy. Educated families on post-discharge care.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse - Neonatal",
+        "company": "Christchurch Hospital",
+        "startDate": "Jul 2012",
+        "endDate": "Feb 2014",
+        "durationMonths": 20,
+        "description": "Cared for premature and ill newborns in NICU. Monitored vital signs and provided developmental care. Supported parents through neonatal intensive care experience.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "10:15",
+    "isNew": true,
+    "bucket": "SHORTLIST",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "11+ years specializing in paediatrics",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, available for all shifts",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      },
+      {
+        "type": 4,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 2,
+    "emailCount": 0,
+    "prospectCount": 15,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 11.6,
+    "averageTenureMonths": 46,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Epsom",
+          "state": "Auckland"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "University of Otago",
+          "year": 2011
+        },
+        {
+          "name": "Postgraduate Diploma in Paediatric Nursing",
+          "institution": "University of Auckland",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        },
+        {
+          "name": "Paediatric Advanced Life Support (PALS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Paediatric Care"
+        },
+        {
+          "name": "Family-Centered Care"
+        },
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Neonatal Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "130,000",
+          "maximumSalaryValue": "150,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Paediatrics",
+        "top": true
+      },
+      {
+        "name": "NICU"
+      },
+      {
+        "name": "Specialist"
+      }
+    ],
+    "bio": "Direct match: database design, REST APIs, proven testing expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    }
+  },
+  {
+    "id": 4,
+    "firstName": "Charlotte",
+    "lastName": "Brown",
+    "email": "charlotte.b@gmail.com",
+    "phone": "021 567 8901",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Nurse - Operating Theatre",
+        "company": "Christchurch Hospital",
+        "startDate": "Apr 2016",
+        "endDate": "Present",
+        "durationMonths": 70,
+        "description": "Scrub and circulating nurse for complex surgical procedures including cardiac and neurosurgery. Coordinated theatre teams and maintained sterile environments. Trained 15 perioperative nurses. Improved surgical efficiency by 30% through workflow optimization.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Surgical Ward",
+        "company": "Dunedin Hospital",
+        "startDate": "Jan 2014",
+        "endDate": "Mar 2016",
+        "durationMonths": 27,
+        "description": "Provided post-operative nursing care for surgical patients. Managed wound care and pain management. Coordinated patient transfers and discharge planning.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse - General Ward",
+        "company": "Southland Hospital",
+        "startDate": "Jun 2012",
+        "endDate": "Dec 2013",
+        "durationMonths": 19,
+        "description": "Delivered comprehensive nursing care across medical and surgical specialties. Administered medications and monitored patient conditions. Provided patient and family education.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "28 Jan 2026",
+    "appliedTime": "16:45",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "11+ years in perioperative nursing",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "On-call availability as required",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 1,
+    "prospectCount": 10,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 9.7,
+    "averageTenureMonths": 39,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Fendalton",
+          "state": "Canterbury"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Otago Polytechnic",
+          "year": 2011
+        },
+        {
+          "name": "Postgraduate Certificate in Perioperative Nursing",
+          "institution": "University of Otago",
+          "year": 2017
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Perioperative Care"
+        },
+        {
+          "name": "Surgical Instrumentation"
+        },
+        {
+          "name": "Sterile Technique"
+        },
+        {
+          "name": "Anaesthetic Support"
+        },
+        {
+          "name": "Emergency Response"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "120,000",
+          "maximumSalaryValue": "140,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Perioperative",
+        "top": true
+      },
+      {
+        "name": "Theatre"
+      },
+      {
+        "name": "Surgical"
+      }
+    ],
+    "bio": "enterprise background brings scalability; adaptable to performance optimization and monitoring",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 5,
+    "firstName": "Tane",
+    "lastName": "Taylor",
+    "email": "tane.t@gmail.com",
+    "phone": "021 678 9012",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Emergency Department",
+        "company": "Wellington Regional Hospital",
+        "startDate": "Sep 2015",
+        "endDate": "Present",
+        "durationMonths": 77,
+        "description": "Triage and emergency care for acute presentations. Led trauma team responses and coordinated multi-casualty incidents. Reduced ED wait times by 20% through improved triage processes. Precepted emergency nursing students.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Urgent Care",
+        "company": "Hutt Valley DHB",
+        "startDate": "Feb 2013",
+        "endDate": "Aug 2015",
+        "durationMonths": 31,
+        "description": "Provided urgent care for minor injuries and illnesses. Performed wound care and minor procedures. Managed high patient volumes efficiently.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "25 Jan 2026",
+    "appliedTime": "11:20",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "10+ years in emergency nursing",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experienced with shift work",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 6,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 9,
+    "averageTenureMonths": 54,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Mount Victoria",
+          "state": "Wellington"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Massey University",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        },
+        {
+          "name": "Trauma Nursing Core Course (TNCC)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Emergency Triage"
+        },
+        {
+          "name": "Trauma Care"
+        },
+        {
+          "name": "Advanced Life Support"
+        },
+        {
+          "name": "Critical Thinking"
+        },
+        {
+          "name": "Patient Assessment"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "128,000",
+          "maximumSalaryValue": "148,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Emergency",
+        "top": true
+      },
+      {
+        "name": "Trauma"
+      },
+      {
+        "name": "Triage"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 6,
+    "firstName": "Olivia",
+    "lastName": "Jones",
+    "email": "olivia.j@gmail.com",
+    "phone": "021 789 0123",
+    "workExperience": [
+      {
+        "jobTitle": "Clinical Nurse Manager - Medical Ward",
+        "company": "North Shore Hospital",
+        "startDate": "Jul 2018",
+        "endDate": "Present",
+        "durationMonths": 67,
+        "description": "Managed 40-bed medical ward with team of 25 nurses. Implemented evidence-based practice protocols improving patient outcomes. Conducted performance reviews and staff development. Reduced hospital-acquired infections by 45%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Senior Registered Nurse - Cardiology",
+        "company": "Waitakere Hospital",
+        "startDate": "Mar 2015",
+        "endDate": "Jun 2018",
+        "durationMonths": 40,
+        "description": "Specialized cardiac nursing care for acute coronary patients. Monitored telemetry and cardiac rhythms. Educated patients on cardiac rehabilitation.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse - Medical Ward",
+        "company": "Middlemore Hospital",
+        "startDate": "Jan 2013",
+        "endDate": "Feb 2015",
+        "durationMonths": 26,
+        "description": "Provided general medical nursing care. Administered complex medication regimens. Coordinated multidisciplinary care.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "27 Jan 2026",
+    "appliedTime": "13:40",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "12+ years with management experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Limited shift work as manager",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 3,
+    "emailCount": 2,
+    "prospectCount": 18,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Healthcare",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 11.1,
+    "averageTenureMonths": 44,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Takapuna",
+          "state": "Auckland"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "AUT University",
+          "year": 2012
+        },
+        {
+          "name": "Master of Health Management",
+          "institution": "University of Auckland",
+          "year": 2020
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Clinical Leadership"
+        },
+        {
+          "name": "Staff Management"
+        },
+        {
+          "name": "Quality Improvement"
+        },
+        {
+          "name": "Cardiac Care"
+        },
+        {
+          "name": "Patient Safety"
+        },
+        {
+          "name": "Telemetry"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "140,000",
+          "maximumSalaryValue": "163,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Management",
+        "top": true
+      },
+      {
+        "name": "Leadership"
+      },
+      {
+        "name": "Cardiology"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 7,
+    "firstName": "Liam",
+    "lastName": "Anderson",
+    "email": "liam.a@gmail.com",
+    "phone": "021 890 1234",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Nurse - Community Health",
+        "company": "Health New Zealand Te Whatu Ora",
+        "startDate": "May 2017",
+        "endDate": "Present",
+        "durationMonths": 69,
+        "description": "Delivered community-based nursing services including wound care, chronic disease management, and health promotion. Managed caseload of 80+ patients. Developed rural health outreach programs reaching 200+ families. Improved diabetes management outcomes by 35%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - District Nursing",
+        "company": "Canterbury DHB",
+        "startDate": "Aug 2014",
+        "endDate": "Apr 2017",
+        "durationMonths": 33,
+        "description": "Provided home-based nursing care for patients with chronic conditions. Coordinated care with GPs and allied health. Managed medication administration and wound care.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse - General Practice",
+        "company": "Pegasus Health",
+        "startDate": "Feb 2012",
+        "endDate": "Jul 2014",
+        "durationMonths": 30,
+        "description": "Practice nursing in primary care setting. Conducted health assessments and immunizations. Provided chronic disease management and health education.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "29 Jan 2026",
+    "appliedTime": "15:10",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "11+ years in community nursing",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Flexible with on-call requirements",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 4,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 11,
+    "averageTenureMonths": 44,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Rangiora",
+          "state": "Canterbury"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "NMIT Nelson Marlborough Institute of Technology",
+          "year": 2011
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Community Health"
+        },
+        {
+          "name": "Chronic Disease Management"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Health Promotion"
+        },
+        {
+          "name": "Case Management"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "115,000",
+          "maximumSalaryValue": "135,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Community Health",
+        "top": true
+      },
+      {
+        "name": "Primary Care"
+      },
+      {
+        "name": "Case Management"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 8,
+    "firstName": "Maia",
+    "lastName": "Thompson",
+    "email": "maia.t@gmail.com",
+    "phone": "021 901 2345",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Oncology",
+        "company": "Auckland City Hospital",
+        "startDate": "Oct 2016",
+        "endDate": "Present",
+        "durationMonths": 76,
+        "description": "Specialized cancer care including chemotherapy administration and symptom management. Provided end-of-life care and family support. Led patient education programs. Improved chemotherapy safety protocols reducing adverse events by 40%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Haematology",
+        "company": "Waikato Hospital",
+        "startDate": "Jan 2014",
+        "endDate": "Sep 2016",
+        "durationMonths": 33,
+        "description": "Cared for patients with blood disorders and undergoing bone marrow transplants. Managed complex medication regimens. Provided infection prevention care.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse - Medical Ward",
+        "company": "Tauranga Hospital",
+        "startDate": "Mar 2012",
+        "endDate": "Dec 2013",
+        "durationMonths": 22,
+        "description": "General medical nursing care across various specialties. Administered medications and monitored patient conditions. Coordinated discharge planning.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "31 Jan 2026",
+    "appliedTime": "09:50",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "11+ years specializing in oncology",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with scheduling",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 9,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 10.9,
+    "averageTenureMonths": 44,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Parnell",
+          "state": "Auckland"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "University of Waikato",
+          "year": 2011
+        },
+        {
+          "name": "Postgraduate Diploma in Cancer Nursing",
+          "institution": "University of Auckland",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        },
+        {
+          "name": "Chemotherapy Administration Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Oncology Care"
+        },
+        {
+          "name": "Chemotherapy Administration"
+        },
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Symptom Management"
+        },
+        {
+          "name": "Patient Education"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "132,000",
+          "maximumSalaryValue": "152,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Oncology",
+        "top": true
+      },
+      {
+        "name": "Palliative Care"
+      },
+      {
+        "name": "Chemotherapy"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 9,
+    "firstName": "Jack",
+    "lastName": "Wilson",
+    "email": "jack.w@gmail.com",
+    "phone": "021 012 3456",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Nurse - Aged Care",
+        "company": "Bupa Care Services",
+        "startDate": "Aug 2015",
+        "endDate": "Present",
+        "durationMonths": 78,
+        "description": "Managed nursing care for 60-bed residential aged care facility. Coordinated medication management and chronic disease care. Implemented dementia care programs and palliative services. Improved resident quality of life scores by 50%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Rehabilitation",
+        "company": "Burwood Hospital",
+        "startDate": "Feb 2013",
+        "endDate": "Jul 2015",
+        "durationMonths": 30,
+        "description": "Rehabilitation nursing for stroke and orthopaedic patients. Coordinated multidisciplinary rehabilitation programs. Supported patients through recovery journeys.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "26 Jan 2026",
+    "appliedTime": "14:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "10+ years in aged care",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, including on-call",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 3,
+    "rating": 2,
+    "verifications": [],
+    "source": 1,
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 9,
+    "averageTenureMonths": 54,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Halswell",
+          "state": "Canterbury"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Ara Institute of Canterbury",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Aged Care"
+        },
+        {
+          "name": "Dementia Care"
+        },
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Medication Management"
+        },
+        {
+          "name": "Quality Improvement"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Essential Skills Work Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "110,000",
+          "maximumSalaryValue": "130,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Aged Care",
+        "top": true
+      },
+      {
+        "name": "Dementia"
+      },
+      {
+        "name": "Palliative"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 10,
+    "firstName": "Sophie",
+    "lastName": "Martin",
+    "email": "sophie.m@gmail.com",
+    "phone": "021 123 4567",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Renal Unit",
+        "company": "Middlemore Hospital",
+        "startDate": "Jun 2017",
+        "endDate": "Present",
+        "durationMonths": 68,
+        "description": "Specialized nursing care for dialysis and renal patients. Managed haemodialysis and peritoneal dialysis programs. Educated patients on self-care and dietary management. Reduced dialysis-related complications by 30% through improved patient education.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Medical Ward",
+        "company": "North Shore Hospital",
+        "startDate": "Sep 2014",
+        "endDate": "May 2017",
+        "durationMonths": 33,
+        "description": "General medical nursing including renal and endocrine patients. Administered complex medication regimens. Coordinated care transitions and discharge planning.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse - Surgical Ward",
+        "company": "Waitakere Hospital",
+        "startDate": "Jan 2013",
+        "endDate": "Aug 2014",
+        "durationMonths": 20,
+        "description": "Post-operative nursing care for surgical patients. Managed wound care and pain management. Monitored for complications and coordinated recovery.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "08:45",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold current registration with the Nursing Council of New Zealand?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current Nursing Council registration",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of registered nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "10+ years with renal specialty",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including nights and weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, available for all shifts",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 7,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 10.1,
+    "averageTenureMonths": 40,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Manukau",
+          "state": "Auckland"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Unitec Institute of Technology",
+          "year": 2012
+        },
+        {
+          "name": "Postgraduate Certificate in Renal Nursing",
+          "institution": "University of Auckland",
+          "year": 2019
+        }
+      ],
+      "licences": [
+        {
+          "name": "Nursing Council of New Zealand - Registered Nurse"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Renal Nursing"
+        },
+        {
+          "name": "Haemodialysis"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Chronic Disease Management"
+        },
+        {
+          "name": "Vascular Access Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "New Zealand Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "NZD",
+          "minimumSalaryValue": "122,000",
+          "maximumSalaryValue": "142,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Renal",
+        "top": true
+      },
+      {
+        "name": "Dialysis"
+      },
+      {
+        "name": "Patient Education"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  }
+]

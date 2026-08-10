@@ -1,0 +1,346 @@
+[
+  {
+    "id": 1,
+    "firstName": "Hui Ling",
+    "lastName": "Tan",
+    "email": "huiling.t@gmail.com",
+    "phone": "98765432",
+    "workExperience": [
+      {
+        "jobTitle": "Barista",
+        "company": "ToMo Cafe",
+        "startDate": "Jan 2024",
+        "endDate": "Present",
+        "durationMonths": 25,
+        "description": "Prepared espresso-based beverages and specialty drinks at busy Joo Chiat location. Learned latte art basics and milk texturing techniques. Operated POS system and handled cash transactions. Maintained equipment cleanliness and hygiene standards.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Cafe Assistant",
+        "company": "The Coffee Bean & Tea Leaf",
+        "startDate": "Jun 2023",
+        "endDate": "Dec 2023",
+        "durationMonths": 7,
+        "description": "Supported baristas during busy periods with food prep and service. Learned basic coffee preparation and espresso machine operation. Provided friendly customer service and took orders. Completed food safety training.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "10:30",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have previous barista or food service experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "2+ years in cafe environment",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available to work weekends and early morning shifts?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Fully available including weekends from 6am",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have any barista certifications or training?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "SCA Barista Skills Foundation Certificate",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 3,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Hospitality",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 2.7,
+    "averageTenureMonths": 16,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tampines",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma in Hospitality and Tourism Management",
+          "institution": "Temasek Polytechnic",
+          "year": 2023
+        }
+      ],
+      "licences": [
+        {
+          "name": "SCA Barista Skills Foundation Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Espresso Extraction"
+        },
+        {
+          "name": "Milk Steaming"
+        },
+        {
+          "name": "Customer Service"
+        },
+        {
+          "name": "POS Systems"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "28,000",
+          "maximumSalaryValue": "34,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Customer Service",
+        "top": true
+      },
+      {
+        "name": "SCA Certified"
+      },
+      {
+        "name": "Latte Art"
+      }
+    ],
+    "bio": "Technical depth matches: cloud infrastructure, containerization, demonstrated Kubernetes",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Applied via SEEK",
+      "context": "7 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Jia Hui",
+    "lastName": "Wong",
+    "email": "jiahui.w@gmail.com",
+    "phone": "91234567",
+    "workExperience": [
+      {
+        "jobTitle": "Barista",
+        "company": "Baristart Coffee",
+        "startDate": "Aug 2024",
+        "endDate": "Present",
+        "durationMonths": 18,
+        "description": "Prepared specialty coffee drinks at Tras Street location. Learned espresso extraction fundamentals and basic latte art. Handled morning rush service efficiently. Maintained cleanliness of work station and equipment. Completed on-the-job barista training program.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Part-Time Barista",
+        "company": "Starbucks Singapore",
+        "startDate": "Feb 2024",
+        "endDate": "Jul 2024",
+        "durationMonths": 6,
+        "description": "Prepared beverages following standardized recipes and procedures. Operated automatic espresso machines and grinders. Provided friendly customer service during shifts. Learned cash handling and inventory procedures.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "14:15",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have previous barista or food service experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "2 years barista experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you available to work weekends and early morning shifts?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible schedule including weekends",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have any barista certifications or training?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Completed Baristart on-the-job training program",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 4,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Hospitality",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 2,
+    "averageTenureMonths": 12,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bishan",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "WSQ Provide Specialty Coffee Service",
+          "institution": "Bettr Academy",
+          "year": 2024
+        }
+      ],
+      "licences": [
+        {
+          "name": "Food Safety Certificate Level 1"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Espresso Machines"
+        },
+        {
+          "name": "Customer Service"
+        },
+        {
+          "name": "Cash Handling"
+        },
+        {
+          "name": "Basic Latte Art"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "26,000",
+          "maximumSalaryValue": "32,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Fast Learner",
+        "top": true
+      },
+      {
+        "name": "Morning Shifts"
+      },
+      {
+        "name": "Team Player"
+      }
+    ],
+    "bio": "Strong technical background: agile methodologies, technical leadership, code review align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Applied via SEEK",
+      "context": "7 days ago"
+    }
+  }
+]

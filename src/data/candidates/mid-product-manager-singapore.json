@@ -1,0 +1,420 @@
+[
+  {
+    "id": 1,
+    "firstName": "Wei Lin",
+    "lastName": "Tan",
+    "email": "weilin.t@gmail.com",
+    "phone": "91234567",
+    "workExperience": [
+      {
+        "jobTitle": "Product Manager",
+        "company": "Grab",
+        "startDate": "Aug 2020",
+        "endDate": "Present",
+        "durationMonths": 54,
+        "description": "Led food delivery product roadmap serving 2M+ daily users. Launched new merchant onboarding flow reducing time-to-activation by 40%. Collaborated with engineering and design teams to implement real-time order tracking features. Increased customer satisfaction scores by 25% through data-driven UX improvements.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Associate Product Manager",
+        "company": "Shopee",
+        "startDate": "Mar 2018",
+        "endDate": "Jul 2020",
+        "durationMonths": 29,
+        "description": "Managed seller tools and analytics dashboard products. Conducted user research and A/B testing for new features. Worked with cross-functional teams to deliver quarterly OKRs. Improved seller retention by 18% through enhanced dashboard capabilities.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Business Analyst",
+        "company": "DBS Bank",
+        "startDate": "Jun 2016",
+        "endDate": "Feb 2018",
+        "durationMonths": 21,
+        "description": "Analyzed digital banking features and customer journeys. Created product requirements documents for development teams. Supported product launches with stakeholder coordination.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "10:15",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have experience managing digital products end-to-end?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 6+ years managing consumer tech products",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in Agile/Scrum methodologies?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Certified Scrum Product Owner (PSPO I)",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with data-driven decision making?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Strong experience with analytics tools and A/B testing",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you demonstrate stakeholder management experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Managed C-level and cross-functional stakeholders",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 8.7,
+    "averageTenureMonths": 35,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bishan",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "National University of Singapore",
+          "year": 2016
+        },
+        {
+          "name": "Graduate Certificate in Designing and Managing Products",
+          "institution": "NUS Institute of Systems Science",
+          "year": 2021
+        }
+      ],
+      "licences": [
+        {
+          "name": "Certified Scrum Product Owner (PSPO I)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Product Strategy"
+        },
+        {
+          "name": "Agile & Scrum"
+        },
+        {
+          "name": "Roadmapping"
+        },
+        {
+          "name": "User Research"
+        },
+        {
+          "name": "Data Analysis"
+        },
+        {
+          "name": "Stakeholder Management"
+        },
+        {
+          "name": "SQL"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "110,000",
+          "maximumSalaryValue": "140,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Product Strategy",
+        "top": true
+      },
+      {
+        "name": "Agile"
+      },
+      {
+        "name": "User Research"
+      }
+    ],
+    "bio": "Solid engineering foundation: scalability, performance optimization, scalable monitoring",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Applied via SEEK",
+      "context": "4 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Jun Jie",
+    "lastName": "Lim",
+    "email": "junjie.l@gmail.com",
+    "phone": "98765432",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Product Manager",
+        "company": "Open Government Products",
+        "startDate": "Jan 2022",
+        "endDate": "Present",
+        "durationMonths": 49,
+        "description": "Led healthtech products for Ministry of Health serving 5M+ citizens. Designed and launched COVID-19 contact tracing features used nationwide. Collaborated with government agencies and healthcare providers. Improved user adoption by 60% through iterative UX improvements and stakeholder engagement.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Product Manager",
+        "company": "Sea Group",
+        "startDate": "Apr 2019",
+        "endDate": "Dec 2021",
+        "durationMonths": 33,
+        "description": "Managed payment gateway products for e-commerce platform. Launched multi-currency support across 7 SEA countries. Conducted market research and competitive analysis. Reduced transaction failures by 35% through technical optimizations.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Product Manager",
+        "company": "GovTech Singapore",
+        "startDate": "Jul 2017",
+        "endDate": "Mar 2019",
+        "durationMonths": 21,
+        "description": "Supported digital government services and citizen portals. Gathered requirements from public sector stakeholders. Assisted with product launches and user acceptance testing.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "appliedTime": "14:45",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have experience managing digital products end-to-end?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 8+ years including government and enterprise products",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in Agile/Scrum methodologies?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Advanced experience with Agile and Design Thinking",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with data-driven decision making?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Expert in analytics, KPIs, and metrics tracking",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you demonstrate stakeholder management experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Extensive government and cross-agency stakeholder management",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      },
+      {
+        "type": 4,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 3,
+    "emailCount": 2,
+    "prospectCount": 18,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 8.6,
+    "averageTenureMonths": 34,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tampines",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Business Administration",
+          "institution": "Singapore Management University",
+          "year": 2017
+        }
+      ],
+      "licences": [
+        {
+          "name": "Advanced Certificate in Product Management Essentials (SMU)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Product Roadmapping"
+        },
+        {
+          "name": "Design Thinking"
+        },
+        {
+          "name": "User Research"
+        },
+        {
+          "name": "KPI Tracking"
+        },
+        {
+          "name": "Stakeholder Management"
+        },
+        {
+          "name": "Agile"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "120,000",
+          "maximumSalaryValue": "150,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Roadmapping",
+        "top": true
+      },
+      {
+        "name": "Design Thinking"
+      },
+      {
+        "name": "Government"
+      }
+    ],
+    "bio": "Direct match: cloud infrastructure, containerization, proven Kubernetes expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  }
+]

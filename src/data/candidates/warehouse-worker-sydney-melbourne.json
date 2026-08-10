@@ -1,0 +1,1334 @@
+[
+  {
+    "id": 1,
+    "firstName": "James",
+    "lastName": "Wilson",
+    "email": "james.wilson@email.com",
+    "phone": "0412345678",
+    "bio": "Forklift-certified warehouse professional with 5 years in logistics and inventory management.",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Assistant",
+        "company": "Shopee Express",
+        "startDate": "Jan 2023",
+        "endDate": "Present",
+        "durationMonths": 38,
+        "description": "Managed inventory, operated forklifts, maintained safety standards.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Store Assistant",
+        "company": "Woolworths",
+        "startDate": "Mar 2021",
+        "endDate": "Dec 2022",
+        "durationMonths": 22,
+        "description": "Stock management, customer service, store operations.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "7 Mar 2026",
+    "appliedTime": "09:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have forklift certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Logistics & Warehousing",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 5,
+    "averageTenureMonths": 30,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sydney",
+          "state": "NSW"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate III in Warehousing Operations",
+          "year": 2021
+        }
+      ],
+      "licences": [
+        {
+          "name": "Forklift Licence"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Forklift Operation"
+        },
+        {
+          "name": "Inventory Management"
+        },
+        {
+          "name": "RF Scanners"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "55,000",
+          "maximumSalaryValue": "65,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Safety Compliance",
+        "top": true
+      },
+      {
+        "name": "Team Player"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "firstName": "Maria",
+    "lastName": "Santos",
+    "email": "maria.santos@email.com",
+    "phone": "0423456789",
+    "bio": "Retail warehouse background: transferable picking/packing skills, growing inventory systems",
+    "highFitReason": "transferable",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Applied via SEEK",
+      "context": "5 days ago"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Associate",
+        "company": "Amazon Australia",
+        "startDate": "Jun 2022",
+        "endDate": "Present",
+        "durationMonths": 45,
+        "description": "Pick, pack, and dispatch orders. Maintained high accuracy rates.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Retail Assistant",
+        "company": "Big W",
+        "startDate": "Jan 2020",
+        "endDate": "May 2022",
+        "durationMonths": 29,
+        "description": "Stock replenishment, customer service, inventory checks.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "4 Mar 2026",
+    "appliedTime": "14:22",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have forklift certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No, but willing to obtain",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Logistics & Warehousing",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 6.2,
+    "averageTenureMonths": 37,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Melbourne",
+          "state": "VIC"
+        }
+      ],
+      "workHistory": [],
+      "education": [],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Picking & Packing"
+        },
+        {
+          "name": "Stock Control"
+        },
+        {
+          "name": "Order Fulfillment"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "52,000",
+          "maximumSalaryValue": "60,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "David",
+    "lastName": "Chen",
+    "email": "david.chen@email.com",
+    "phone": "0434567890",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Applied via SEEK",
+      "context": "1 day ago"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Supervisor",
+        "company": "Coles Distribution",
+        "startDate": "Sep 2021",
+        "endDate": "Present",
+        "durationMonths": 54,
+        "description": "Led team of 10, managed daily operations, ensured KPI targets.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Warehouse Worker",
+        "company": "Linfox",
+        "startDate": "Feb 2019",
+        "endDate": "Aug 2021",
+        "durationMonths": 31,
+        "description": "General warehouse duties, forklift operation.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "8 Mar 2026",
+    "appliedTime": "11:15",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have forklift certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Logistics & Warehousing",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 7.1,
+    "averageTenureMonths": 43,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sydney",
+          "state": "NSW"
+        }
+      ],
+      "workHistory": [],
+      "education": [],
+      "licences": [
+        {
+          "name": "Forklift Licence"
+        },
+        {
+          "name": "Reach Truck Licence"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Team Leadership"
+        },
+        {
+          "name": "WMS Software"
+        },
+        {
+          "name": "Safety Management"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "62,000",
+          "maximumSalaryValue": "72,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    }
+  },
+  {
+    "id": 4,
+    "firstName": "Sarah",
+    "lastName": "Thompson",
+    "email": "sarah.thompson@email.com",
+    "phone": "0445678901",
+    "bio": "Manufacturing warehouse experience: transferable quality control skills, growing logistics",
+    "highFitReason": "transferable",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Applied via SEEK",
+      "context": "3 days ago"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Operator",
+        "company": "BlueScope Steel",
+        "startDate": "Apr 2022",
+        "endDate": "Present",
+        "durationMonths": 47,
+        "description": "Material handling, quality checks, inventory control.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Production Worker",
+        "company": "Amcor",
+        "startDate": "Nov 2019",
+        "endDate": "Mar 2022",
+        "durationMonths": 29,
+        "description": "Manufacturing line work, quality assurance.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "6 Mar 2026",
+    "appliedTime": "16:45",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have forklift certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "industry": "Manufacturing",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 6.3,
+    "averageTenureMonths": 38,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Melbourne",
+          "state": "VIC"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate II in Warehousing Operations"
+        }
+      ],
+      "licences": [
+        {
+          "name": "Forklift Licence"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Quality Control"
+        },
+        {
+          "name": "Material Handling"
+        },
+        {
+          "name": "Safety Compliance"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "58,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Attention to Detail",
+        "top": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "firstName": "Michael",
+    "lastName": "Nguyen",
+    "email": "michael.nguyen@email.com",
+    "phone": "0456789012",
+    "bio": "Technical warehouse foundation: RF scanning, WMS systems, scalable order fulfillment",
+    "highFitReason": "skills",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad 5 times",
+      "context": "Follows your company"
+    },
+    "relationship": {
+      "followsCompany": true,
+      "followsYou": false
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Senior Warehouse Worker",
+        "company": "DHL Supply Chain",
+        "startDate": "Feb 2021",
+        "endDate": "Present",
+        "durationMonths": 61,
+        "description": "Advanced picking, system expertise, training new staff.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Warehouse Associate",
+        "company": "Toll Group",
+        "startDate": "Aug 2018",
+        "endDate": "Jan 2021",
+        "durationMonths": 30,
+        "description": "General warehouse operations, freight handling.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Mar 2026",
+    "appliedTime": "10:00",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": []
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Logistics & Warehousing",
+    "noticePeriod": "3 weeks",
+    "totalYearsExperience": 7.6,
+    "averageTenureMonths": 46,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sydney",
+          "state": "NSW"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Year 12 Certificate"
+        }
+      ],
+      "licences": [
+        {
+          "name": "Forklift Licence"
+        },
+        {
+          "name": "Reach Truck Licence"
+        }
+      ],
+      "skills": [
+        {
+          "name": "WMS Software"
+        },
+        {
+          "name": "RF Scanners"
+        },
+        {
+          "name": "Order Picking"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "60,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Tech Savvy",
+        "top": true
+      },
+      {
+        "name": "Fast Learner"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "firstName": "Emma",
+    "lastName": "Brown",
+    "email": "emma.brown@email.com",
+    "phone": "0467890123",
+    "bio": "Cold storage specialist with 6 years in warehouse operations and cold chain management.",
+    "highFitReason": "skills",
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad 4 times"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Cold Storage Operator",
+        "company": "Woolworths Distribution",
+        "startDate": "Mar 2020",
+        "endDate": "Present",
+        "durationMonths": 72,
+        "description": "Cold chain operations, stock rotation, temperature monitoring.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Warehouse Hand",
+        "company": "Aldi Stores",
+        "startDate": "Jun 2017",
+        "endDate": "Feb 2020",
+        "durationMonths": 33,
+        "description": "General warehouse duties, stock handling.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Mar 2026",
+    "appliedTime": "08:00",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": []
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Retail & FMCG",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 8.8,
+    "averageTenureMonths": 53,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Melbourne",
+          "state": "VIC"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate III in Supply Chain Operations"
+        }
+      ],
+      "licences": [
+        {
+          "name": "Forklift Licence"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Cold Chain"
+        },
+        {
+          "name": "Stock Rotation"
+        },
+        {
+          "name": "FIFO Practices"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "61,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    }
+  },
+  {
+    "id": 7,
+    "firstName": "Ahmed",
+    "lastName": "Hassan",
+    "email": "ahmed.hassan@email.com",
+    "phone": "0478901234",
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Viewed your ad 4 times"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Team Member",
+        "company": "Bunnings Warehouse",
+        "startDate": "Jul 2022",
+        "endDate": "Present",
+        "durationMonths": 44,
+        "description": "Stock management, loading/unloading, customer orders.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Dispatch Coordinator",
+        "company": "StarTrack",
+        "startDate": "Jan 2020",
+        "endDate": "Jun 2022",
+        "durationMonths": 30,
+        "description": "Coordinated dispatch schedules, managed driver allocations.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Mar 2026",
+    "appliedTime": "13:20",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": []
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Retail & FMCG",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 6.2,
+    "averageTenureMonths": 37,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sydney",
+          "state": "NSW"
+        }
+      ],
+      "workHistory": [],
+      "education": [],
+      "licences": [
+        {
+          "name": "Forklift Licence"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Dispatch Management"
+        },
+        {
+          "name": "Heavy Lifting"
+        },
+        {
+          "name": "Customer Service"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "56,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    }
+  },
+  {
+    "id": 8,
+    "firstName": "Lisa",
+    "lastName": "Martinez",
+    "email": "lisa.martinez@email.com",
+    "phone": "0489012345",
+    "bio": "E-commerce warehouse background: transferable high-volume picking skills, growing automated systems",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 6 hours ago",
+      "action": "Viewed your ad 5 times",
+      "context": "Follows your company"
+    },
+    "relationship": {
+      "followsCompany": true,
+      "followsYou": false
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Picker",
+        "company": "Catch.com.au",
+        "startDate": "Oct 2021",
+        "endDate": "Present",
+        "durationMonths": 53,
+        "description": "High-volume order picking, packing, quality checks.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Retail Storeperson",
+        "company": "Kmart",
+        "startDate": "May 2019",
+        "endDate": "Sep 2021",
+        "durationMonths": 29,
+        "description": "Stock room management, inventory counts, replenishment.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Mar 2026",
+    "appliedTime": "15:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": []
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "industry": "E-commerce & Retail",
+    "noticePeriod": "1 week",
+    "totalYearsExperience": 6.8,
+    "averageTenureMonths": 41,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Melbourne",
+          "state": "VIC"
+        }
+      ],
+      "workHistory": [],
+      "education": [],
+      "licences": [],
+      "skills": [
+        {
+          "name": "High Volume Picking"
+        },
+        {
+          "name": "Packing"
+        },
+        {
+          "name": "Quality Assurance"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "54,000",
+          "maximumSalaryValue": "62,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Fast-Paced",
+        "top": true
+      },
+      {
+        "name": "Accuracy"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "firstName": "Tom",
+    "lastName": "O'Connor",
+    "email": "tom.oconnor@email.com",
+    "phone": "0490123456",
+    "statusBadges": ["viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad once",
+      "context": "3 days ago"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Hand",
+        "company": "Officeworks Distribution",
+        "startDate": "May 2023",
+        "endDate": "Present",
+        "durationMonths": 34,
+        "description": "Stock receiving, order picking, dispatch preparation.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Store Assistant",
+        "company": "Supercheap Auto",
+        "startDate": "Sep 2021",
+        "endDate": "Apr 2023",
+        "durationMonths": 20,
+        "description": "Stock control, customer assistance, inventory.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Mar 2026",
+    "appliedTime": "12:00",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": []
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Retail & FMCG",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 4.5,
+    "averageTenureMonths": 27,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sydney",
+          "state": "NSW"
+        }
+      ],
+      "workHistory": [],
+      "education": [],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Order Picking"
+        },
+        {
+          "name": "Stock Control"
+        },
+        {
+          "name": "Dispatch"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "52,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    }
+  },
+  {
+    "id": 10,
+    "firstName": "Rachel",
+    "lastName": "Kim",
+    "email": "rachel.kim@email.com",
+    "phone": "0401234567",
+    "bio": "Fresh food distribution: transferable temperature control skills, growing compliance systems",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad once",
+      "context": "3 days ago"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Cold Store Operator",
+        "company": "Coles Cold Storage",
+        "startDate": "Aug 2022",
+        "endDate": "Present",
+        "durationMonths": 43,
+        "description": "Temperature-controlled storage, stock management, compliance.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Warehouse Worker",
+        "company": "PFD Food Services",
+        "startDate": "Jan 2020",
+        "endDate": "Jul 2022",
+        "durationMonths": 31,
+        "description": "Food distribution, order assembly, delivery prep.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Mar 2026",
+    "appliedTime": "07:15",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": []
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Food & Beverage",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 6.2,
+    "averageTenureMonths": 37,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Melbourne",
+          "state": "VIC"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Food Safety Certificate"
+        }
+      ],
+      "licences": [
+        {
+          "name": "Forklift Licence"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Cold Chain Management"
+        },
+        {
+          "name": "Food Safety"
+        },
+        {
+          "name": "Stock Rotation"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "59,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    }
+  },
+  {
+    "id": 11,
+    "firstName": "John",
+    "lastName": "Smith",
+    "email": "john.smith@email.com",
+    "phone": "0412345670",
+    "bio": "Technical warehouse operations: automated systems, conveyor belts, scalable high-volume processing",
+    "highFitReason": "skills",
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Automation Operator",
+        "company": "Amazon Robotics",
+        "startDate": "Jan 2022",
+        "endDate": "Present",
+        "durationMonths": 50,
+        "description": "Operated automated systems, conveyor maintenance, troubleshooting.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Warehouse Worker",
+        "company": "Australia Post",
+        "startDate": "Mar 2019",
+        "endDate": "Dec 2021",
+        "durationMonths": 34,
+        "description": "Parcel sorting, loading, general warehouse duties.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Mar 2026",
+    "appliedTime": "14:00",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": []
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Logistics & Warehousing",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 7,
+    "averageTenureMonths": 42,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sydney",
+          "state": "NSW"
+        }
+      ],
+      "workHistory": [],
+      "education": [],
+      "licences": [
+        {
+          "name": "Forklift Licence"
+        },
+        {
+          "name": "Order Picker Licence"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Automated Systems"
+        },
+        {
+          "name": "Conveyor Operations"
+        },
+        {
+          "name": "Troubleshooting"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "63,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    }
+  },
+  {
+    "id": 12,
+    "firstName": "Sophie",
+    "lastName": "Anderson",
+    "email": "sophie.anderson@email.com",
+    "phone": "0423456781",
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad",
+      "context": "Follows similar companies"
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Store Warehouse Assistant",
+        "company": "IKEA",
+        "startDate": "Jun 2022",
+        "endDate": "Present",
+        "durationMonths": 45,
+        "description": "Stock management, customer order fulfillment, heavy lifting.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Casual Warehouse Worker",
+        "company": "Target Distribution",
+        "startDate": "Nov 2020",
+        "endDate": "May 2022",
+        "durationMonths": 19,
+        "description": "Casual warehouse duties, seasonal peaks.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Mar 2026",
+    "appliedTime": "09:45",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": []
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 0,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Retail & FMCG",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 5.3,
+    "averageTenureMonths": 32,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Melbourne",
+          "state": "VIC"
+        }
+      ],
+      "workHistory": [],
+      "education": [],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Heavy Lifting"
+        },
+        {
+          "name": "Customer Orders"
+        },
+        {
+          "name": "Stock Replenishment"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "50,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    }
+  }
+]

@@ -1,0 +1,4716 @@
+[
+  {
+    "id": 1,
+    "firstName": "Wei Lin",
+    "lastName": "Tan",
+    "email": "weilin.t1@gmail.com",
+    "phone": "0890 2077",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "United Overseas Bank",
+        "startDate": "Mar 2024",
+        "endDate": "Present",
+        "durationMonths": 23,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "GIC",
+        "startDate": "Oct 2022",
+        "endDate": "Feb 2024",
+        "durationMonths": 17,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Reporting Analyst",
+        "company": "ST Engineering",
+        "startDate": "May 2021",
+        "endDate": "Sep 2022",
+        "durationMonths": 17,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "6 May 2026",
+    "appliedTime": "10:15",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Python, Power BI, BigQuery, SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 10,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Finance & Accounting",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 4.8,
+    "averageTenureMonths": 19,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tiong Bahru",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "National University of Singapore",
+          "year": 2016
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Python"
+        },
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "ETL Design"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "66,300",
+          "maximumSalaryValue": "76,300",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Python",
+        "top": true
+      },
+      {
+        "name": "dbt"
+      },
+      {
+        "name": "Airflow"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "firstName": "Jun Jie",
+    "lastName": "Lim",
+    "email": "junjie.l2@gmail.com",
+    "phone": "0980 4154",
+    "workExperience": [
+      {
+        "jobTitle": "Product Analyst",
+        "company": "OCBC Bank",
+        "startDate": "Feb 2024",
+        "endDate": "Present",
+        "durationMonths": 24,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Standard Chartered Singapore",
+        "startDate": "Jun 2022",
+        "endDate": "Jan 2024",
+        "durationMonths": 20,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Julius Baer Singapore",
+        "startDate": "Aug 2020",
+        "endDate": "May 2022",
+        "durationMonths": 22,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "OCBC Bank",
+        "startDate": "Aug 2019",
+        "endDate": "Jul 2020",
+        "durationMonths": 12,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "11 Jun 2026",
+    "appliedTime": "13:20",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "6+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "SQL, Excel, Looker, cloud data warehouses",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "AWS Certified Data Analytics – Associate",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 2,
+    "emailCount": 0,
+    "prospectCount": 17,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Retail",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 6.5,
+    "averageTenureMonths": 20,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Punggol",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Nanyang Technological University",
+          "year": 2017
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Data Analytics – Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Snowflake"
+        },
+        {
+          "name": "Statistics"
+        },
+        {
+          "name": "Looker"
+        },
+        {
+          "name": "Data Modeling"
+        },
+        {
+          "name": "Tableau"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "67,600",
+          "maximumSalaryValue": "79,600",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Tableau",
+        "top": true
+      },
+      {
+        "name": "Snowflake"
+      },
+      {
+        "name": "Statistics"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "firstName": "Hui Ling",
+    "lastName": "Lee",
+    "email": "huiling.l3@gmail.com",
+    "phone": "1070 6231",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Data Analyst",
+        "company": "Grab",
+        "startDate": "Jan 2024",
+        "endDate": "Present",
+        "durationMonths": 25,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Lazada Singapore",
+        "startDate": "Feb 2022",
+        "endDate": "Dec 2023",
+        "durationMonths": 23,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "16 Jul 2026",
+    "appliedTime": "16:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "7+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Snowflake, dbt, Tableau, advanced SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 3,
+    "noteCount": 3,
+    "emailCount": 0,
+    "prospectCount": 24,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Professional Services",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 4,
+    "averageTenureMonths": 24,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Jurong East",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Singapore Management University",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "Azure Data Engineer Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "BigQuery"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Pandas"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "BigQuery"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "68,900",
+          "maximumSalaryValue": "82,900",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Power BI",
+        "top": true
+      },
+      {
+        "name": "BigQuery"
+      },
+      {
+        "name": "A/B Testing"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "firstName": "Jia Hui",
+    "lastName": "Ng",
+    "email": "jiahui.n4@gmail.com",
+    "phone": "1160 8308",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Shopee",
+        "startDate": "Dec 2023",
+        "endDate": "Present",
+        "durationMonths": 26,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "NCS Group",
+        "startDate": "Oct 2021",
+        "endDate": "Nov 2023",
+        "durationMonths": 26,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Reporting Analyst",
+        "company": "Carousell",
+        "startDate": "Apr 2020",
+        "endDate": "Sep 2021",
+        "durationMonths": 18,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "21 Aug 2026",
+    "appliedTime": "07:45",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "4+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Python, Power BI, BigQuery, SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 4,
+    "emailCount": 0,
+    "prospectCount": 31,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 5.8,
+    "averageTenureMonths": 23,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Woodlands",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Science in Business Analytics",
+          "institution": "National University of Singapore",
+          "year": 2018
+        },
+        {
+          "name": "Bachelor of Engineering (Computer Engineering)",
+          "institution": "Nanyang Technological University",
+          "year": 2017
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "ETL Design"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Pass Holder"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "70,200",
+          "maximumSalaryValue": "86,200",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "dbt",
+        "top": true
+      },
+      {
+        "name": "Airflow"
+      },
+      {
+        "name": "Excel (Advanced)"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "firstName": "Xin Yi",
+    "lastName": "Wong",
+    "email": "xinyi.w5@gmail.com",
+    "phone": "1251 0385",
+    "workExperience": [
+      {
+        "jobTitle": "Product Analyst",
+        "company": "Sea Limited",
+        "startDate": "Nov 2023",
+        "endDate": "Present",
+        "durationMonths": 27,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Ninja Van",
+        "startDate": "Jun 2021",
+        "endDate": "Oct 2023",
+        "durationMonths": 29,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "ComfortDelGro",
+        "startDate": "Jul 2019",
+        "endDate": "May 2021",
+        "durationMonths": 23,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Sea Limited",
+        "startDate": "Oct 2017",
+        "endDate": "Jun 2019",
+        "durationMonths": 21,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "26 Sep 2026",
+    "appliedTime": "10:00",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "SQL, Excel, Looker, cloud data warehouses",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Google Cloud Professional Data Engineer",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 38,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Finance & Accounting",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 8.3,
+    "averageTenureMonths": 25,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bedok",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Nanyang Technological University",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "Google Cloud Professional Data Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Snowflake"
+        },
+        {
+          "name": "Statistics"
+        },
+        {
+          "name": "Looker"
+        },
+        {
+          "name": "Data Modeling"
+        },
+        {
+          "name": "Tableau"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "S Pass Holder"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "71,500",
+          "maximumSalaryValue": "89,500",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Snowflake",
+        "top": true
+      },
+      {
+        "name": "Statistics"
+      },
+      {
+        "name": "Looker"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "firstName": "Zhi Hao",
+    "lastName": "Goh",
+    "email": "zhihao.g6@gmail.com",
+    "phone": "1341 2462",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Data Analyst",
+        "company": "Singtel",
+        "startDate": "Oct 2023",
+        "endDate": "Present",
+        "durationMonths": 28,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Wise Asia-Pacific",
+        "startDate": "Feb 2021",
+        "endDate": "Sep 2023",
+        "durationMonths": 32,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "3 Oct 2026",
+    "appliedTime": "13:15",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "6+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Snowflake, dbt, Tableau, advanced SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 1,
+    "emailCount": 1,
+    "prospectCount": 5,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Retail",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 5,
+    "averageTenureMonths": 30,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Ang Mo Kio",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Singapore Management University",
+          "year": 2016
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "BigQuery"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Pandas"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "BigQuery"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Requires sponsorship"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "72,800",
+          "maximumSalaryValue": "92,800",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "BigQuery",
+        "top": true
+      },
+      {
+        "name": "A/B Testing"
+      },
+      {
+        "name": "Pandas"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "firstName": "Mei Ling",
+    "lastName": "Koh",
+    "email": "meiling.k7@gmail.com",
+    "phone": "1431 4539",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "GovTech Singapore",
+        "startDate": "Sep 2023",
+        "endDate": "Present",
+        "durationMonths": 29,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "Circles.Life",
+        "startDate": "Jun 2022",
+        "endDate": "Aug 2023",
+        "durationMonths": 15,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Reporting Analyst",
+        "company": "DBS Bank",
+        "startDate": "Nov 2020",
+        "endDate": "May 2022",
+        "durationMonths": 19,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "8 Nov 2026",
+    "appliedTime": "16:20",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Employment Pass holder with transferable pass",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "7+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Python, Power BI, BigQuery, SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "AWS Certified Data Analytics – Associate",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 3,
+    "noteCount": 2,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Professional Services",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.3,
+    "averageTenureMonths": 21,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bishan",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "National University of Singapore",
+          "year": 2017
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Data Analytics – Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Airflow"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "ETL Design"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        },
+        {
+          "name": "Excel (Advanced)"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "74,100",
+          "maximumSalaryValue": "82,100",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Airflow",
+        "top": true
+      },
+      {
+        "name": "Excel (Advanced)"
+      },
+      {
+        "name": "ETL Design"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "firstName": "Kai Wen",
+    "lastName": "Chan",
+    "email": "kaiwen.c8@gmail.com",
+    "phone": "1521 6616",
+    "workExperience": [
+      {
+        "jobTitle": "Product Analyst",
+        "company": "GIC",
+        "startDate": "Aug 2023",
+        "endDate": "Present",
+        "durationMonths": 30,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "ST Engineering",
+        "startDate": "Feb 2022",
+        "endDate": "Jul 2023",
+        "durationMonths": 18,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "United Overseas Bank",
+        "startDate": "Feb 2020",
+        "endDate": "Jan 2022",
+        "durationMonths": 24,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "GIC",
+        "startDate": "Aug 2018",
+        "endDate": "Jan 2020",
+        "durationMonths": 18,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "13 Dec 2026",
+    "appliedTime": "07:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "4+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "SQL, Excel, Looker, cloud data warehouses",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      },
+      {
+        "type": 4,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 3,
+    "emailCount": 0,
+    "prospectCount": 19,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 7.5,
+    "averageTenureMonths": 23,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Queenstown",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Science in Business Analytics",
+          "institution": "National University of Singapore",
+          "year": 2018
+        },
+        {
+          "name": "Bachelor of Engineering (Computer Engineering)",
+          "institution": "Nanyang Technological University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Statistics"
+        },
+        {
+          "name": "Looker"
+        },
+        {
+          "name": "Data Modeling"
+        },
+        {
+          "name": "Tableau"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "75,400",
+          "maximumSalaryValue": "85,400",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Statistics",
+        "top": true
+      },
+      {
+        "name": "Looker"
+      },
+      {
+        "name": "Data Modeling"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "firstName": "Shu Han",
+    "lastName": "Cheung",
+    "email": "shuhan.c9@gmail.com",
+    "phone": "1611 8693",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Data Analyst",
+        "company": "Standard Chartered Singapore",
+        "startDate": "Jul 2023",
+        "endDate": "Present",
+        "durationMonths": 31,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Julius Baer Singapore",
+        "startDate": "Oct 2021",
+        "endDate": "Jun 2023",
+        "durationMonths": 21,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "18 Jan 2026",
+    "appliedTime": "10:45",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Snowflake, dbt, Tableau, advanced SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 4,
+    "emailCount": 0,
+    "prospectCount": 26,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Finance & Accounting",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 4.3,
+    "averageTenureMonths": 26,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Holland Village",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Singapore Management University",
+          "year": 2019
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Pandas"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "BigQuery"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "76,700",
+          "maximumSalaryValue": "88,700",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "A/B Testing",
+        "top": true
+      },
+      {
+        "name": "Pandas"
+      },
+      {
+        "name": "SQL"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "firstName": "Yi Xuan",
+    "lastName": "Ho",
+    "email": "yixuan.h10@gmail.com",
+    "phone": "1702 0770",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Lazada Singapore",
+        "startDate": "Jun 2023",
+        "endDate": "Present",
+        "durationMonths": 32,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "Moody's Analytics",
+        "startDate": "Jun 2021",
+        "endDate": "May 2023",
+        "durationMonths": 24,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Reporting Analyst",
+        "company": "Grab",
+        "startDate": "Oct 2019",
+        "endDate": "May 2021",
+        "durationMonths": 20,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "23 Feb 2026",
+    "appliedTime": "13:00",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "6+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Python, Power BI, BigQuery, SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Google Cloud Professional Data Engineer",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 33,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Retail",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 6.3,
+    "averageTenureMonths": 25,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Serangoon",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "National University of Singapore",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "Google Cloud Professional Data Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "ETL Design"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        },
+        {
+          "name": "Excel (Advanced)"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "78,000",
+          "maximumSalaryValue": "92,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Excel (Advanced)",
+        "top": true
+      },
+      {
+        "name": "ETL Design"
+      },
+      {
+        "name": "Python"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "firstName": "Rui En",
+    "lastName": "Chua",
+    "email": "ruien.c11@gmail.com",
+    "phone": "1792 2847",
+    "workExperience": [
+      {
+        "jobTitle": "Product Analyst",
+        "company": "NCS Group",
+        "startDate": "May 2023",
+        "endDate": "Present",
+        "durationMonths": 33,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Carousell",
+        "startDate": "Feb 2021",
+        "endDate": "Apr 2023",
+        "durationMonths": 27,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Shopee",
+        "startDate": "Jan 2019",
+        "endDate": "Jan 2021",
+        "durationMonths": 25,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "NCS Group",
+        "startDate": "Oct 2017",
+        "endDate": "Dec 2018",
+        "durationMonths": 15,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "28 Mar 2026",
+    "appliedTime": "16:15",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Requires employer sponsorship for new pass",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "7+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "SQL, Excel, Looker, cloud data warehouses",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 3,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 40,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Professional Services",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 8.3,
+    "averageTenureMonths": 25,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Clementi",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Nanyang Technological University",
+          "year": 2016
+        }
+      ],
+      "licences": [
+        {
+          "name": "Azure Data Engineer Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Looker"
+        },
+        {
+          "name": "Data Modeling"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Snowflake"
+        },
+        {
+          "name": "Statistics"
+        },
+        {
+          "name": "Looker"
+        },
+        {
+          "name": "Data Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Pass Holder"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "79,300",
+          "maximumSalaryValue": "95,300",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Looker",
+        "top": true
+      },
+      {
+        "name": "Data Modeling"
+      },
+      {
+        "name": "Tableau"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "firstName": "Chee Keong",
+    "lastName": "Foo",
+    "email": "cheekeong.f12@gmail.com",
+    "phone": "0882 4925",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Data Analyst",
+        "company": "Ninja Van",
+        "startDate": "Apr 2023",
+        "endDate": "Present",
+        "durationMonths": 34,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "ComfortDelGro",
+        "startDate": "Oct 2020",
+        "endDate": "Mar 2023",
+        "durationMonths": 30,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "5 Apr 2026",
+    "appliedTime": "07:20",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "4+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Snowflake, dbt, Tableau, advanced SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "AWS Certified Data Analytics – Associate",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 7,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.3,
+    "averageTenureMonths": 32,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Marina Bay",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Science in Business Analytics",
+          "institution": "National University of Singapore",
+          "year": 2018
+        },
+        {
+          "name": "Bachelor of Engineering (Computer Engineering)",
+          "institution": "Nanyang Technological University",
+          "year": 2016
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Data Analytics – Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Pandas"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "BigQuery"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "S Pass Holder"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "80,600",
+          "maximumSalaryValue": "98,600",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Pandas",
+        "top": true
+      },
+      {
+        "name": "SQL"
+      },
+      {
+        "name": "Power BI"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "firstName": "Li Na",
+    "lastName": "Low",
+    "email": "lina.l13@gmail.com",
+    "phone": "0972 7002",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Wise Asia-Pacific",
+        "startDate": "Mar 2023",
+        "endDate": "Present",
+        "durationMonths": 35,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "FairPrice Group",
+        "startDate": "Jun 2020",
+        "endDate": "Feb 2023",
+        "durationMonths": 33,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Reporting Analyst",
+        "company": "Singtel",
+        "startDate": "Sep 2018",
+        "endDate": "May 2020",
+        "durationMonths": 21,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "10 May 2026",
+    "appliedTime": "10:30",
+    "isNew": true,
+    "bucket": "PRESCREEN",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Python, Power BI, BigQuery, SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 3,
+    "emailCount": 0,
+    "prospectCount": 14,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Finance & Accounting",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 7.4,
+    "averageTenureMonths": 30,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Pasir Ris",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "National University of Singapore",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "ETL Design"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        },
+        {
+          "name": "Excel (Advanced)"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Requires sponsorship"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "81,900",
+          "maximumSalaryValue": "101,900",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "ETL Design",
+        "top": true
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "dbt"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "firstName": "Priya",
+    "lastName": "Teo",
+    "email": "priya.t14@gmail.com",
+    "phone": "1062 9079",
+    "workExperience": [
+      {
+        "jobTitle": "Product Analyst",
+        "company": "Circles.Life",
+        "startDate": "Feb 2023",
+        "endDate": "Present",
+        "durationMonths": 36,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "DBS Bank",
+        "startDate": "Oct 2021",
+        "endDate": "Jan 2023",
+        "durationMonths": 16,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "GovTech Singapore",
+        "startDate": "Oct 2020",
+        "endDate": "Sep 2021",
+        "durationMonths": 12,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Circles.Life",
+        "startDate": "Oct 2019",
+        "endDate": "Sep 2020",
+        "durationMonths": 12,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "15 Jun 2026",
+    "appliedTime": "13:45",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Employment Pass holder with transferable pass",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "6+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "SQL, Excel, Looker, cloud data warehouses",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 4,
+    "emailCount": 0,
+    "prospectCount": 21,
+    "rating": 1,
+    "verifications": [],
+    "source": 0,
+    "industry": "Retail",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 6.3,
+    "averageTenureMonths": 19,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bukit Timah",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Nanyang Technological University",
+          "year": 2019
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Data Modeling"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Snowflake"
+        },
+        {
+          "name": "Statistics"
+        },
+        {
+          "name": "Looker"
+        },
+        {
+          "name": "Data Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "83,200",
+          "maximumSalaryValue": "91,200",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Data Modeling",
+        "top": true
+      },
+      {
+        "name": "Tableau"
+      },
+      {
+        "name": "Snowflake"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "firstName": "Amirah",
+    "lastName": "Ong",
+    "email": "amirah.o15@gmail.com",
+    "phone": "1153 1156",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Data Analyst",
+        "company": "ST Engineering",
+        "startDate": "Jan 2023",
+        "endDate": "Present",
+        "durationMonths": 37,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "United Overseas Bank",
+        "startDate": "Jun 2021",
+        "endDate": "Dec 2022",
+        "durationMonths": 19,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "20 Jul 2026",
+    "appliedTime": "16:00",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "7+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Snowflake, dbt, Tableau, advanced SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Google Cloud Professional Data Engineer",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 3,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 28,
+    "rating": 2,
+    "verifications": [],
+    "source": 1,
+    "industry": "Professional Services",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 4.7,
+    "averageTenureMonths": 28,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Toa Payoh",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Singapore Management University",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "Google Cloud Professional Data Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "BigQuery"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Pandas"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "84,500",
+          "maximumSalaryValue": "94,500",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "SQL",
+        "top": true
+      },
+      {
+        "name": "Power BI"
+      },
+      {
+        "name": "BigQuery"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "firstName": "Rahul",
+    "lastName": "Yeo",
+    "email": "rahul.y16@gmail.com",
+    "phone": "1243 3233",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Julius Baer Singapore",
+        "startDate": "Dec 2022",
+        "endDate": "Present",
+        "durationMonths": 38,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "OCBC Bank",
+        "startDate": "Feb 2021",
+        "endDate": "Nov 2022",
+        "durationMonths": 22,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Reporting Analyst",
+        "company": "Standard Chartered Singapore",
+        "startDate": "Apr 2019",
+        "endDate": "Jan 2021",
+        "durationMonths": 22,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "25 Aug 2026",
+    "appliedTime": "07:15",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "4+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Python, Power BI, BigQuery, SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 35,
+    "rating": 2,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 6.8,
+    "averageTenureMonths": 27,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Yishun",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Science in Business Analytics",
+          "institution": "National University of Singapore",
+          "year": 2018
+        },
+        {
+          "name": "Bachelor of Engineering (Computer Engineering)",
+          "institution": "Nanyang Technological University",
+          "year": 2017
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Python"
+        },
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        },
+        {
+          "name": "Excel (Advanced)"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "85,800",
+          "maximumSalaryValue": "97,800",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Python",
+        "top": true
+      },
+      {
+        "name": "dbt"
+      },
+      {
+        "name": "Airflow"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "firstName": "Sophie",
+    "lastName": "Sim",
+    "email": "sophie.s17@gmail.com",
+    "phone": "1333 5310",
+    "workExperience": [
+      {
+        "jobTitle": "Product Analyst",
+        "company": "Moody's Analytics",
+        "startDate": "Nov 2022",
+        "endDate": "Present",
+        "durationMonths": 39,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Grab",
+        "startDate": "Oct 2020",
+        "endDate": "Oct 2022",
+        "durationMonths": 25,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Lazada Singapore",
+        "startDate": "Sep 2019",
+        "endDate": "Sep 2020",
+        "durationMonths": 13,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Moody's Analytics",
+        "startDate": "Dec 2017",
+        "endDate": "Aug 2019",
+        "durationMonths": 21,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Sep 2026",
+    "appliedTime": "10:20",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "SQL, Excel, Looker, cloud data warehouses",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "AWS Certified Data Analytics – Associate",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 2,
+    "emailCount": 0,
+    "prospectCount": 42,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "industry": "Finance & Accounting",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 8.2,
+    "averageTenureMonths": 25,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sengkang",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Nanyang Technological University",
+          "year": 2017
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Data Analytics – Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Snowflake"
+        },
+        {
+          "name": "Statistics"
+        },
+        {
+          "name": "Looker"
+        },
+        {
+          "name": "Data Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "65,100",
+          "maximumSalaryValue": "79,100",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Tableau",
+        "top": true
+      },
+      {
+        "name": "Snowflake"
+      },
+      {
+        "name": "Statistics"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "firstName": "Marcus",
+    "lastName": "Seah",
+    "email": "marcus.s18@gmail.com",
+    "phone": "1423 7387",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Data Analyst",
+        "company": "Carousell",
+        "startDate": "Apr 2024",
+        "endDate": "Present",
+        "durationMonths": 22,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Shopee",
+        "startDate": "Dec 2021",
+        "endDate": "Mar 2024",
+        "durationMonths": 28,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "7 Oct 2026",
+    "appliedTime": "13:30",
+    "isNew": true,
+    "bucket": "INTERVIEW",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "6+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Snowflake, dbt, Tableau, advanced SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      },
+      {
+        "type": 4,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 3,
+    "emailCount": 1,
+    "prospectCount": 9,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "industry": "Retail",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 4.2,
+    "averageTenureMonths": 25,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Bukit Batok",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Singapore Management University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "BigQuery"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Pandas"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Pass Holder"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "66,400",
+          "maximumSalaryValue": "82,400",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Power BI",
+        "top": true
+      },
+      {
+        "name": "BigQuery"
+      },
+      {
+        "name": "A/B Testing"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "firstName": "Nurul",
+    "lastName": "Ang",
+    "email": "nurul.a19@gmail.com",
+    "phone": "1513 9464",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "ComfortDelGro",
+        "startDate": "Mar 2024",
+        "endDate": "Present",
+        "durationMonths": 23,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "Sea Limited",
+        "startDate": "Aug 2021",
+        "endDate": "Feb 2024",
+        "durationMonths": 31,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Reporting Analyst",
+        "company": "Ninja Van",
+        "startDate": "Sep 2019",
+        "endDate": "Jul 2021",
+        "durationMonths": 23,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "12 Nov 2026",
+    "appliedTime": "16:45",
+    "isNew": false,
+    "bucket": "INTERVIEW",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "7+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Python, Power BI, BigQuery, SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 3,
+    "noteCount": 4,
+    "emailCount": 0,
+    "prospectCount": 16,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "industry": "Professional Services",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 6.4,
+    "averageTenureMonths": 26,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tampines",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "National University of Singapore",
+          "year": 2019
+        }
+      ],
+      "licences": [
+        {
+          "name": "Azure Data Engineer Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "ETL Design"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "S Pass Holder"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "67,700",
+          "maximumSalaryValue": "85,700",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "dbt",
+        "top": true
+      },
+      {
+        "name": "Airflow"
+      },
+      {
+        "name": "Excel (Advanced)"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "firstName": "Daniel",
+    "lastName": "Tay",
+    "email": "daniel.t20@gmail.com",
+    "phone": "1604 1541",
+    "workExperience": [
+      {
+        "jobTitle": "Product Analyst",
+        "company": "FairPrice Group",
+        "startDate": "Feb 2024",
+        "endDate": "Present",
+        "durationMonths": 24,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Singtel",
+        "startDate": "Dec 2022",
+        "endDate": "Jan 2024",
+        "durationMonths": 14,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Wise Asia-Pacific",
+        "startDate": "Oct 2021",
+        "endDate": "Nov 2022",
+        "durationMonths": 14,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "FairPrice Group",
+        "startDate": "Apr 2020",
+        "endDate": "Sep 2021",
+        "durationMonths": 18,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "17 Dec 2026",
+    "appliedTime": "07:00",
+    "isNew": false,
+    "bucket": "OFFER",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "4+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "SQL, Excel, Looker, cloud data warehouses",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Google Cloud Professional Data Engineer",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 23,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 5.8,
+    "averageTenureMonths": 18,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kallang",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Science in Business Analytics",
+          "institution": "National University of Singapore",
+          "year": 2018
+        },
+        {
+          "name": "Bachelor of Engineering (Computer Engineering)",
+          "institution": "Nanyang Technological University",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "Google Cloud Professional Data Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Snowflake"
+        },
+        {
+          "name": "Statistics"
+        },
+        {
+          "name": "Looker"
+        },
+        {
+          "name": "Data Modeling"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Requires sponsorship"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "69,000",
+          "maximumSalaryValue": "89,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Snowflake",
+        "top": true
+      },
+      {
+        "name": "Statistics"
+      },
+      {
+        "name": "Looker"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "firstName": "Grace",
+    "lastName": "Phua",
+    "email": "grace.p21@gmail.com",
+    "phone": "1694 3618",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Data Analyst",
+        "company": "DBS Bank",
+        "startDate": "Jan 2024",
+        "endDate": "Present",
+        "durationMonths": 25,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "GovTech Singapore",
+        "startDate": "Aug 2022",
+        "endDate": "Dec 2023",
+        "durationMonths": 17,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "22 Jan 2026",
+    "appliedTime": "10:15",
+    "isNew": true,
+    "bucket": "ACCEPT",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Employment Pass holder with transferable pass",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Snowflake, dbt, Tableau, advanced SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 30,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Finance & Accounting",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 3.5,
+    "averageTenureMonths": 21,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Novena",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Singapore Management University",
+          "year": 2016
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "BigQuery"
+        },
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Pandas"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "70,300",
+          "maximumSalaryValue": "78,300",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "BigQuery",
+        "top": true
+      },
+      {
+        "name": "A/B Testing"
+      },
+      {
+        "name": "Pandas"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "firstName": "Ethan",
+    "lastName": "Quek",
+    "email": "ethan.q22@gmail.com",
+    "phone": "1784 5695",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "United Overseas Bank",
+        "startDate": "Dec 2023",
+        "endDate": "Present",
+        "durationMonths": 26,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "GIC",
+        "startDate": "Apr 2022",
+        "endDate": "Nov 2023",
+        "durationMonths": 20,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Reporting Analyst",
+        "company": "ST Engineering",
+        "startDate": "Apr 2020",
+        "endDate": "Mar 2022",
+        "durationMonths": 24,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "27 Feb 2026",
+    "appliedTime": "13:20",
+    "isNew": false,
+    "bucket": "NOTSUITABLE",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Requires employer sponsorship for new pass",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "6+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Python, Power BI, BigQuery, SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "AWS Certified Data Analytics – Associate",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 2,
+    "emailCount": 0,
+    "prospectCount": 37,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Retail",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.8,
+    "averageTenureMonths": 23,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Redhill",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "National University of Singapore",
+          "year": 2017
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Data Analytics – Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Airflow"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "ETL Design"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "71,600",
+          "maximumSalaryValue": "81,600",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Airflow",
+        "top": true
+      },
+      {
+        "name": "Excel (Advanced)"
+      },
+      {
+        "name": "ETL Design"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "firstName": "Min Jae",
+    "lastName": "Han",
+    "email": "minjae.h23@gmail.com",
+    "phone": "0874 7773",
+    "workExperience": [
+      {
+        "jobTitle": "Product Analyst",
+        "company": "OCBC Bank",
+        "startDate": "Nov 2023",
+        "endDate": "Present",
+        "durationMonths": 27,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Standard Chartered Singapore",
+        "startDate": "Dec 2021",
+        "endDate": "Oct 2023",
+        "durationMonths": 23,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "Julius Baer Singapore",
+        "startDate": "Sep 2020",
+        "endDate": "Nov 2021",
+        "durationMonths": 15,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Data Analyst",
+        "company": "OCBC Bank",
+        "startDate": "Jun 2019",
+        "endDate": "Aug 2020",
+        "durationMonths": 15,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "4 Mar 2026",
+    "appliedTime": "16:30",
+    "isNew": false,
+    "bucket": "NOTSUITABLE",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "7+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "SQL, Excel, Looker, cloud data warehouses",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 3,
+    "noteCount": 3,
+    "emailCount": 0,
+    "prospectCount": 4,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Professional Services",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 6.7,
+    "averageTenureMonths": 20,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Boon Lay",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "Nanyang Technological University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Statistics"
+        },
+        {
+          "name": "Looker"
+        },
+        {
+          "name": "Data Modeling"
+        },
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Snowflake"
+        },
+        {
+          "name": "Statistics"
+        },
+        {
+          "name": "Looker"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "72,900",
+          "maximumSalaryValue": "84,900",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Statistics",
+        "top": true
+      },
+      {
+        "name": "Looker"
+      },
+      {
+        "name": "Data Modeling"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "firstName": "Tiffany",
+    "lastName": "Lau",
+    "email": "tiffany.l24@gmail.com",
+    "phone": "0964 9850",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Data Analyst",
+        "company": "Grab",
+        "startDate": "Oct 2023",
+        "endDate": "Present",
+        "durationMonths": 28,
+        "description": "Built dashboards in Tableau and Power BI for leadership; maintained SQL models in dbt and Snowflake. Led root-cause analyses on revenue and conversion KPIs; partnered with PMs on experiment readouts and metric specs.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Lazada Singapore",
+        "startDate": "Aug 2021",
+        "endDate": "Sep 2023",
+        "durationMonths": 26,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Apr 2026",
+    "appliedTime": "07:45",
+    "isNew": false,
+    "bucket": "NOTSUITABLE",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Citizen",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "4+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Snowflake, dbt, Tableau, advanced SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No external certification; strong portfolio of work projects",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 4,
+    "emailCount": 1,
+    "prospectCount": 11,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 4.5,
+    "averageTenureMonths": 27,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kembangan",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Science in Business Analytics",
+          "institution": "National University of Singapore",
+          "year": 2018
+        },
+        {
+          "name": "Bachelor of Engineering (Computer Engineering)",
+          "institution": "Nanyang Technological University",
+          "year": 2016
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "A/B Testing"
+        },
+        {
+          "name": "Pandas"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Power BI"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Singapore PR"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "74,200",
+          "maximumSalaryValue": "88,200",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "A/B Testing",
+        "top": true
+      },
+      {
+        "name": "Pandas"
+      },
+      {
+        "name": "SQL"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "firstName": "Kevin",
+    "lastName": "Loh",
+    "email": "kevin.l25@gmail.com",
+    "phone": "1055 1927",
+    "workExperience": [
+      {
+        "jobTitle": "Data Analyst",
+        "company": "Shopee",
+        "startDate": "Sep 2023",
+        "endDate": "Present",
+        "durationMonths": 29,
+        "description": "Automated reporting with Python and Airflow; improved SLAs for daily operational dashboards. Collaborated with data engineering on schema changes and data quality rules for core pipelines.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Business Intelligence Analyst",
+        "company": "NCS Group",
+        "startDate": "Apr 2021",
+        "endDate": "Aug 2023",
+        "durationMonths": 29,
+        "description": "Supported FPNA with variance analysis and forecast inputs; built Excel and SQL reconciliations for month-end close. Documented metric definitions for audit and cross-team alignment.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Reporting Analyst",
+        "company": "Carousell",
+        "startDate": "Mar 2019",
+        "endDate": "Mar 2021",
+        "durationMonths": 25,
+        "description": "Delivered self-service analytics for commercial teams; coached junior analysts on SQL reviews. Cut manual reporting effort by standardizing templates and staging repeatable extracts.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "14 May 2026",
+    "appliedTime": "10:00",
+    "isNew": false,
+    "bucket": "NOTSUITABLE",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Singapore?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Singapore Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of professional data analytics experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5+ years in analytics and BI roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Which tools are you strongest with?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Python, Power BI, BigQuery, SQL",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you hold a relevant professional certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Google Cloud Professional Data Engineer",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 18,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Finance & Accounting",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 6.9,
+    "averageTenureMonths": 28,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Geylang",
+          "state": "Singapore"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science (Data Science and Analytics)",
+          "institution": "National University of Singapore",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "Google Cloud Professional Data Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "ETL Design"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "dbt"
+        },
+        {
+          "name": "Airflow"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Pass Holder"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "SGD",
+          "minimumSalaryValue": "75,500",
+          "maximumSalaryValue": "91,500",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Excel (Advanced)",
+        "top": true
+      },
+      {
+        "name": "ETL Design"
+      },
+      {
+        "name": "Python"
+      }
+    ]
+  }
+]

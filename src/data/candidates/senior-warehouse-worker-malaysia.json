@@ -1,0 +1,1053 @@
+[
+  {
+    "id": 1,
+    "firstName": "Ahmad",
+    "lastName": "Abdullah",
+    "email": "ahmad.a@gmail.com",
+    "phone": "012-345 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Supervisor",
+        "company": "DHL Supply Chain Malaysia",
+        "startDate": "Apr 2018",
+        "endDate": "Present",
+        "durationMonths": 94,
+        "description": "Supervised warehouse operations team of 18 staff across receiving, storage, and dispatch. Implemented 5S methodology reducing search time by 40%. Managed forklift operator training and DOSH compliance. Achieved 99% order accuracy rate and zero lost-time injuries over 3 years.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Senior Warehouse Operator",
+        "company": "DB Schenker Malaysia",
+        "startDate": "Jul 2015",
+        "endDate": "Mar 2018",
+        "durationMonths": 33,
+        "description": "Operated reach trucks and counterbalance forklifts in 3PL facility. Led night shift team handling automotive parts warehousing. Trained operators on safety procedures and WMS systems. Coordinated with transport team for container loading schedules.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Operator",
+        "company": "Kerry Logistics Malaysia",
+        "startDate": "Jan 2013",
+        "endDate": "Jun 2015",
+        "durationMonths": 30,
+        "description": "Picked and packed orders using RF scanning equipment. Operated powered pallet jacks and walkie stackers. Performed cycle counts and maintained inventory accuracy. Completed DOSH forklift certification and safety training.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Assistant",
+        "company": "Tasco Berhad",
+        "startDate": "Aug 2010",
+        "endDate": "Dec 2012",
+        "durationMonths": 29,
+        "description": "Performed general warehouse duties including receiving and put-away. Loaded and unloaded containers and lorries. Maintained organized storage areas. Obtained forklift license and demonstrated safe work practices.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "09:00",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a valid DOSH forklift operator certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "DOSH certified forklift operator with reach truck endorsement",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of warehouse experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "15+ years including 8 years in supervisory roles",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you comfortable working rotating shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Fully available for all shifts including nights",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you regularly lift items up to 25kg?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, physically fit with manual handling certification",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 9,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Logistics & Supply Chain",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 15.5,
+    "averageTenureMonths": 47,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Shah Alam",
+          "state": "Selangor"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate in Warehousing and Logistics",
+          "institution": "Institut Kemahiran MARA",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "DOSH Certified Forklift Operator"
+        },
+        {
+          "name": "CIDB Green Card (Safety Passport)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Forklift Operation"
+        },
+        {
+          "name": "Reach Truck"
+        },
+        {
+          "name": "Warehouse Management Systems"
+        },
+        {
+          "name": "5S Methodology"
+        },
+        {
+          "name": "Team Supervision"
+        },
+        {
+          "name": "Inventory Control"
+        },
+        {
+          "name": "Safety Management"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "42,000",
+          "maximumSalaryValue": "48,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Team Supervision",
+        "top": true
+      },
+      {
+        "name": "5S Certified"
+      },
+      {
+        "name": "Safety Leader"
+      }
+    ],
+    "bio": "Strong technical background: backend architecture, distributed systems, API design align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Siti",
+    "lastName": "Rahman",
+    "email": "siti.r@gmail.com",
+    "phone": "013-456 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Team Leader",
+        "company": "Rylex Logistics (M) Sdn Bhd",
+        "startDate": "Feb 2019",
+        "endDate": "Present",
+        "durationMonths": 84,
+        "description": "Led day shift warehouse operations managing pharmaceutical and healthcare products. Supervised team of 12 ensuring GDP compliance and temperature monitoring. Implemented FIFO procedures reducing expired stock by 90%. Coordinated with QA team for product recalls and batch tracking.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Senior Warehouse Operator",
+        "company": "Zuellig Pharma Malaysia",
+        "startDate": "May 2016",
+        "endDate": "Jan 2019",
+        "durationMonths": 33,
+        "description": "Managed cold chain storage operations for pharmaceutical distribution. Operated electric pallet jacks and order pickers in temperature-controlled environment. Maintained strict documentation for regulatory compliance. Achieved 100% temperature compliance record.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Associate",
+        "company": "DHL Medical Supply Chain",
+        "startDate": "Sep 2013",
+        "endDate": "Apr 2016",
+        "durationMonths": 32,
+        "description": "Picked orders for hospital and pharmacy clients using barcode scanning. Performed receiving and quality checks for medical products. Maintained accurate inventory records. Completed GDP and cold chain training.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Storeman",
+        "company": "Caring Pharmacy",
+        "startDate": "Mar 2011",
+        "endDate": "Aug 2013",
+        "durationMonths": 30,
+        "description": "Received and stored pharmaceutical products in retail distribution center. Conducted stock takes and expiry date monitoring. Prepared orders for retail outlets. Obtained forklift certification.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "31 Jan 2026",
+    "appliedTime": "11:20",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a valid DOSH forklift operator certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "DOSH certified with cold storage and pharmaceutical warehousing",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of warehouse experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "14+ years specializing in pharmaceutical logistics",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you comfortable working rotating shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experienced with day shifts and flexible availability",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you regularly lift items up to 25kg?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, with proper manual handling techniques",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 11,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "industry": "Logistics & Supply Chain",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 14.9,
+    "averageTenureMonths": 45,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Petaling Jaya",
+          "state": "Selangor"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma in Logistics Management",
+          "institution": "Kolej Poly-Tech MARA",
+          "year": 2013
+        }
+      ],
+      "licences": [
+        {
+          "name": "DOSH Certified Forklift Operator"
+        },
+        {
+          "name": "Good Distribution Practice (GDP) Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Cold Chain Management"
+        },
+        {
+          "name": "GDP Compliance"
+        },
+        {
+          "name": "Forklift Operation"
+        },
+        {
+          "name": "WMS Systems"
+        },
+        {
+          "name": "FIFO Management"
+        },
+        {
+          "name": "Team Leadership"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "42,000",
+          "maximumSalaryValue": "50,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Pharmaceutical Logistics",
+        "top": true
+      },
+      {
+        "name": "GDP Certified"
+      },
+      {
+        "name": "Cold Chain"
+      }
+    ],
+    "bio": "Strong technical background: full-stack development, CI/CD, DevOps practices align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Applied via SEEK",
+      "context": "1 day ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Mohd",
+    "lastName": "Hassan",
+    "email": "mohd.h@gmail.com",
+    "phone": "014-567 8901",
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Coordinator",
+        "company": "Next Logistics Sdn Bhd",
+        "startDate": "Jan 2020",
+        "endDate": "Present",
+        "durationMonths": 73,
+        "description": "Coordinated warehouse operations for FMCG distribution center handling 30,000+ cartons daily. Managed receiving schedules and dock allocation. Implemented lean warehousing practices reducing loading time by 30%. Supervised team of 10 during peak periods.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Warehouse Lead Hand",
+        "company": "Kuehne + Nagel Malaysia",
+        "startDate": "Jun 2017",
+        "endDate": "Dec 2019",
+        "durationMonths": 31,
+        "description": "Led section of electronics warehouse maintaining ESD compliance. Operated various material handling equipment including VNA trucks. Trained staff on inventory management and scanning procedures. Participated in continuous improvement projects.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Operator",
+        "company": "Pos Logistics Berhad",
+        "startDate": "Mar 2014",
+        "endDate": "May 2017",
+        "durationMonths": 39,
+        "description": "Picked orders for e-commerce and retail clients. Operated forklifts and reach trucks for high-bay storage. Maintained productivity standards during Raya and festive peak seasons. Completed health and safety training.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "appliedTime": "15:45",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a valid DOSH forklift operator certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "DOSH certified with VNA truck and reach truck qualifications",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of warehouse experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "12 years across FMCG and electronics distribution",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you comfortable working rotating shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible for all shifts and overtime",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you regularly lift items up to 25kg?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, strong physical condition",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 7,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Logistics & Supply Chain",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 11.9,
+    "averageTenureMonths": 36,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Klang",
+          "state": "Selangor"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Certificate in Warehouse Operations",
+          "institution": "National Dual Training System",
+          "year": 2014
+        }
+      ],
+      "licences": [
+        {
+          "name": "DOSH Forklift Operator Certificate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "VNA Truck Operation"
+        },
+        {
+          "name": "Lean Warehousing"
+        },
+        {
+          "name": "RF Scanning"
+        },
+        {
+          "name": "Inventory Management"
+        },
+        {
+          "name": "ESD Compliance"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "38,000",
+          "maximumSalaryValue": "46,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "FMCG Specialist",
+        "top": true
+      },
+      {
+        "name": "Lean Practices"
+      },
+      {
+        "name": "Peak Season"
+      }
+    ],
+    "bio": "Direct match: database design, REST APIs, proven testing expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Applied via SEEK",
+      "context": "1 day ago"
+    }
+  },
+  {
+    "id": 4,
+    "firstName": "Nurul",
+    "lastName": "Ibrahim",
+    "email": "nurul.i@gmail.com",
+    "phone": "016-678 9012",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Warehouse Executive",
+        "company": "CEVA Logistics Malaysia",
+        "startDate": "Aug 2019",
+        "endDate": "Present",
+        "durationMonths": 78,
+        "description": "Managed inbound and outbound warehouse operations for automotive parts distribution. Coordinated with suppliers and production facilities for just-in-time delivery. Implemented inventory optimization system reducing stock holding by 20%. Supervised team of 15 warehouse staff.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Warehouse Supervisor",
+        "company": "Nippon Express Malaysia",
+        "startDate": "Mar 2016",
+        "endDate": "Jul 2019",
+        "durationMonths": 41,
+        "description": "Supervised warehouse operations for Japanese automotive clients. Managed quality control procedures and kaizen initiatives. Trained operators on Toyota Production System principles. Achieved zero defects in order fulfillment for 18 consecutive months.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Operator",
+        "company": "Sinotrans Logistics (M) Sdn Bhd",
+        "startDate": "Jun 2013",
+        "endDate": "Feb 2016",
+        "durationMonths": 33,
+        "description": "Operated forklifts and reach trucks for general cargo warehousing. Performed loading and unloading of containers. Maintained warehouse organization and cleanliness. Completed DOSH safety training and forklift certification.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "29 Jan 2026",
+    "appliedTime": "08:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a valid DOSH forklift operator certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "DOSH certified forklift operator",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of warehouse experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "12+ years in automotive and manufacturing logistics",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you comfortable working rotating shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Flexible availability including weekend coverage",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you regularly lift items up to 25kg?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, physically capable with manual handling training",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 8,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Logistics & Supply Chain",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 12.7,
+    "averageTenureMonths": 51,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Puchong",
+          "state": "Selangor"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma in Logistics and Supply Chain Management",
+          "institution": "Universiti Teknologi MARA",
+          "year": 2013
+        }
+      ],
+      "licences": [
+        {
+          "name": "DOSH Forklift Operator Certificate"
+        },
+        {
+          "name": "Toyota Production System (TPS) Certification"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Automotive Logistics"
+        },
+        {
+          "name": "Just-In-Time (JIT)"
+        },
+        {
+          "name": "Kaizen"
+        },
+        {
+          "name": "Forklift Operation"
+        },
+        {
+          "name": "Quality Control"
+        },
+        {
+          "name": "Inventory Optimization"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "40,000",
+          "maximumSalaryValue": "48,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Automotive Expert",
+        "top": true
+      },
+      {
+        "name": "Kaizen"
+      },
+      {
+        "name": "JIT Systems"
+      }
+    ],
+    "bio": "Strong cloud infrastructure from startup; developing containerization, proven problem-solving",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 5,
+    "firstName": "Muhammad",
+    "lastName": "Yusof",
+    "email": "muhammad.y@gmail.com",
+    "phone": "017-789 0123",
+    "workExperience": [
+      {
+        "jobTitle": "Warehouse Operations Manager",
+        "company": "FedEx Malaysia",
+        "startDate": "Sep 2020",
+        "endDate": "Present",
+        "durationMonths": 65,
+        "description": "Managed multi-shift warehouse operations for express parcel sorting hub. Led team of 25 staff achieving 98.5% on-time dispatch rate. Implemented automated sorting system reducing processing time by 45%. Coordinated with customs for international shipments. Maintained ISO 9001 compliance.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Warehouse Supervisor",
+        "company": "Aeon Logistics Service",
+        "startDate": "Mar 2017",
+        "endDate": "Aug 2020",
+        "durationMonths": 42,
+        "description": "Supervised retail distribution warehouse supporting 50+ Aeon stores. Managed stock replenishment and seasonal inventory planning. Operated WMS for order processing and tracking. Reduced stock discrepancies by 35% through improved cycle counting.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Senior Warehouse Operator",
+        "company": "Century Logistics Holdings",
+        "startDate": "Jul 2014",
+        "endDate": "Feb 2017",
+        "durationMonths": 32,
+        "description": "Operated various forklifts for container freight operations. Performed loading and unloading of import/export cargo. Maintained accurate documentation for customs clearance. Led safety committee initiatives.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Warehouse Associate",
+        "company": "Westports Malaysia",
+        "startDate": "Jan 2012",
+        "endDate": "Jun 2014",
+        "durationMonths": 30,
+        "description": "Handled port warehouse operations and container yard management. Operated reach stackers and empty handlers. Completed port safety training and obtained forklift license. Maintained equipment logbooks.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "28 Jan 2026",
+    "appliedTime": "10:15",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have a valid DOSH forklift operator certificate?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "DOSH certified with multiple equipment endorsements",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of warehouse experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "14 years including management experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you comfortable working rotating shifts including weekends?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Experienced managing multi-shift operations 24/7",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Can you regularly lift items up to 25kg?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, physically fit",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      },
+      {
+        "type": 4,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 12,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Logistics & Supply Chain",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 14.1,
+    "averageTenureMonths": 42,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Port Klang",
+          "state": "Selangor"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma in Business (Logistics)",
+          "institution": "Politeknik Port Dickson",
+          "year": 2011
+        }
+      ],
+      "licences": [
+        {
+          "name": "DOSH Forklift Operator Certificate"
+        },
+        {
+          "name": "ISO 9001 Internal Auditor"
+        }
+      ],
+      "skills": [
+        {
+          "name": "WMS (SAP, Oracle)"
+        },
+        {
+          "name": "Multi-Shift Management"
+        },
+        {
+          "name": "Customs Documentation"
+        },
+        {
+          "name": "Forklift Operation"
+        },
+        {
+          "name": "ISO Compliance"
+        },
+        {
+          "name": "Parcel Sorting"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "45,000",
+          "maximumSalaryValue": "52,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Operations Manager",
+        "top": true
+      },
+      {
+        "name": "ISO Certified"
+      },
+      {
+        "name": "Express Logistics"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  }
+]

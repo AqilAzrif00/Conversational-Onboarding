@@ -1,0 +1,4719 @@
+[
+  {
+    "id": 1,
+    "firstName": "Chi Wai",
+    "lastName": "Chan",
+    "email": "chiwai.c@gmail.com",
+    "phone": "9123 4567",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Microsoft Hong Kong",
+        "startDate": "Mar 2020",
+        "endDate": "Present",
+        "durationMonths": 47,
+        "description": "Developed cloud-native solutions using Azure and .NET. Led migration of legacy systems to microservices architecture. Reduced deployment time by 35% through CI/CD automation. Mentored 2 junior developers.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Junior Software Engineer",
+        "company": "HSBC Technology",
+        "startDate": "Jun 2018",
+        "endDate": "Feb 2020",
+        "durationMonths": 21,
+        "description": "Built RESTful APIs for banking applications. Implemented automated testing frameworks. Collaborated with cross-functional teams on digital banking features.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "10:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Extensive experience with React, Node.js, and cloud platforms",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 5,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.7,
+    "averageTenureMonths": 34,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tsim Sha Tsui",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "Hong Kong University of Science and Technology",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Developer Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "C#"
+        },
+        {
+          "name": "Azure"
+        },
+        {
+          "name": ".NET Core"
+        },
+        {
+          "name": "Microservices"
+        },
+        {
+          "name": "Docker"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "480,000",
+          "maximumSalaryValue": "620,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Azure",
+        "top": true
+      },
+      {
+        "name": "Microservices"
+      },
+      {
+        "name": "CI/CD"
+      }
+    ],
+    "bio": "Solid engineering foundation: full-stack development, CI/CD, scalable DevOps practices",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Siu Ming",
+    "lastName": "Wong",
+    "email": "siuming.w@gmail.com",
+    "phone": "9234 5678",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Crypto.com",
+        "startDate": "Jan 2022",
+        "endDate": "Present",
+        "durationMonths": 37,
+        "description": "Developed blockchain integration services and cryptocurrency trading platforms. Built real-time data pipelines processing millions of transactions. Improved API response time by 40%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Developer",
+        "company": "Cathay Pacific",
+        "startDate": "Aug 2019",
+        "endDate": "Dec 2021",
+        "durationMonths": 29,
+        "description": "Created mobile-first booking experiences. Integrated payment gateways and loyalty programs. Maintained legacy systems while modernizing frontend architecture.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "appliedTime": "14:15",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Strong React and Node.js experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 8,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 5.5,
+    "averageTenureMonths": 33,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Central",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Computer Science)",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2019
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "React"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "Redis"
+        },
+        {
+          "name": "Blockchain"
+        },
+        {
+          "name": "TypeScript"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "520,000",
+          "maximumSalaryValue": "680,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Node.js",
+        "top": true
+      },
+      {
+        "name": "Blockchain"
+      },
+      {
+        "name": "TypeScript"
+      }
+    ],
+    "bio": "Direct match: React/frontend, TypeScript, proven modern stack expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Ka Yan",
+    "lastName": "Lee",
+    "email": "kayan.l@gmail.com",
+    "phone": "9345 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Full Stack Developer",
+        "company": "EPAM Hong Kong",
+        "startDate": "Jun 2021",
+        "endDate": "Present",
+        "durationMonths": 32,
+        "description": "Built enterprise trading platforms for financial clients. Implemented real-time data visualization using React and D3.js. Optimized database queries reducing load time by 50%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Software Developer",
+        "company": "Accenture Hong Kong",
+        "startDate": "Jul 2019",
+        "endDate": "May 2021",
+        "durationMonths": 23,
+        "description": "Developed custom CRM solutions for clients. Participated in agile ceremonies and sprint planning. Created automated testing suites improving code coverage to 85%.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "09:45",
+    "isNew": true,
+    "bucket": "SHORTLIST",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "3-5 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Proficient in React, Angular, and Vue.js",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      },
+      {
+        "type": 4,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 4.6,
+    "averageTenureMonths": 28,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Causeway Bay",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Computer Science",
+          "institution": "City University of Hong Kong",
+          "year": 2019
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Solutions Architect"
+        }
+      ],
+      "skills": [
+        {
+          "name": "React"
+        },
+        {
+          "name": "TypeScript"
+        },
+        {
+          "name": "D3.js"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "Docker"
+        },
+        {
+          "name": "Agile"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "450,000",
+          "maximumSalaryValue": "580,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "React",
+        "top": true
+      },
+      {
+        "name": "Full Stack"
+      },
+      {
+        "name": "Agile"
+      }
+    ],
+    "bio": "Direct match: agile methodologies, technical leadership, proven code review expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Applied via SEEK",
+      "context": "3 days ago"
+    }
+  },
+  {
+    "id": 4,
+    "firstName": "Wing Shan",
+    "lastName": "Cheung",
+    "email": "wingshan.c@gmail.com",
+    "phone": "9456 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Backend Engineer",
+        "company": "JPMorgan Chase",
+        "startDate": "Sep 2020",
+        "endDate": "Present",
+        "durationMonths": 41,
+        "description": "Designed and implemented high-frequency trading systems. Built distributed systems handling 100k+ transactions per second. Optimized Java applications reducing latency by 60%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Software Developer",
+        "company": "Standard Chartered Bank",
+        "startDate": "Jan 2019",
+        "endDate": "Aug 2020",
+        "durationMonths": 20,
+        "description": "Developed core banking APIs. Implemented security best practices and compliance requirements. Participated in code reviews and technical design sessions.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "28 Jan 2026",
+    "appliedTime": "16:20",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Employment Visa",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Backend specialist with Spring Boot and Node.js",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 15,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 5.1,
+    "averageTenureMonths": 31,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Admiralty",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Engineering",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Java"
+        },
+        {
+          "name": "Spring Boot"
+        },
+        {
+          "name": "Kafka"
+        },
+        {
+          "name": "Redis"
+        },
+        {
+          "name": "Kubernetes"
+        },
+        {
+          "name": "MySQL"
+        },
+        {
+          "name": "Microservices"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "550,000",
+          "maximumSalaryValue": "720,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Java",
+        "top": true
+      },
+      {
+        "name": "High-Performance Systems"
+      },
+      {
+        "name": "Financial Services"
+      }
+    ],
+    "bio": "Strong cloud infrastructure from fintech; developing containerization, proven problem-solving",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 5,
+    "firstName": "Mei Ling",
+    "lastName": "Lau",
+    "email": "meiling.l@gmail.com",
+    "phone": "9567 8901",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "OKX",
+        "startDate": "Apr 2021",
+        "endDate": "Present",
+        "durationMonths": 34,
+        "description": "Built DeFi trading features and smart contract integrations. Developed backend services in Go and Python. Reduced infrastructure costs by 25% through optimization.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Junior Developer",
+        "company": "AIA Hong Kong",
+        "startDate": "Sep 2019",
+        "endDate": "Mar 2021",
+        "durationMonths": 19,
+        "description": "Developed insurance policy management systems. Created automated workflows for claims processing. Improved data synchronization between legacy and modern systems.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Graduate Developer",
+        "company": "PCCW Solutions",
+        "startDate": "Jul 2018",
+        "endDate": "Aug 2019",
+        "durationMonths": 14,
+        "description": "Built web applications for enterprise clients. Supported production systems and resolved customer issues. Learned enterprise software development practices.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "25 Jan 2026",
+    "appliedTime": "11:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Backend focus with Go and Python",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 6,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.6,
+    "averageTenureMonths": 22,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Mong Kok",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computing",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Go"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Smart Contracts"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "Docker"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "420,000",
+          "maximumSalaryValue": "550,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Go",
+        "top": true
+      },
+      {
+        "name": "DeFi"
+      },
+      {
+        "name": "Python"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 6,
+    "firstName": "Jun Hao",
+    "lastName": "Ho",
+    "email": "junhao.h@gmail.com",
+    "phone": "9678 9012",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Morgan Stanley",
+        "startDate": "Feb 2019",
+        "endDate": "Present",
+        "durationMonths": 60,
+        "description": "Developed algorithmic trading systems and risk management platforms. Implemented real-time monitoring dashboards. Led technical interviews for new hires.",
+        "isCurrent": true
+      }
+    ],
+    "appliedDate": "27 Jan 2026",
+    "appliedTime": "13:50",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Employment Visa",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Backend specialist with Java and C++",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 10,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 5,
+    "averageTenureMonths": 60,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Wan Chai",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "Hong Kong University",
+          "year": 2019
+        },
+        {
+          "name": "Master of Science in Financial Technology",
+          "institution": "Hong Kong University of Science and Technology",
+          "year": 2021
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Java"
+        },
+        {
+          "name": "C++"
+        },
+        {
+          "name": "Algorithmic Trading"
+        },
+        {
+          "name": "Low Latency Systems"
+        },
+        {
+          "name": "Multithreading"
+        },
+        {
+          "name": "FIX Protocol"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "600,000",
+          "maximumSalaryValue": "750,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Java",
+        "top": true
+      },
+      {
+        "name": "Trading Systems"
+      },
+      {
+        "name": "FinTech"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 7,
+    "firstName": "David",
+    "lastName": "Chen",
+    "email": "david.c@gmail.com",
+    "phone": "9789 0123",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Wati",
+        "startDate": "Nov 2022",
+        "endDate": "Present",
+        "durationMonths": 15,
+        "description": "Built WhatsApp Business API integrations and messaging platforms. Developed React dashboards for customer analytics. Implemented webhook systems for real-time notifications.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Full Stack Developer",
+        "company": "HKT",
+        "startDate": "Mar 2021",
+        "endDate": "Oct 2022",
+        "durationMonths": 20,
+        "description": "Created customer-facing web portals. Built backend APIs using Node.js. Integrated third-party services and payment gateways.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Developer",
+        "company": "Klook",
+        "startDate": "Jul 2019",
+        "endDate": "Feb 2021",
+        "durationMonths": 20,
+        "description": "Developed travel booking features. Fixed bugs and improved code quality. Participated in daily standups and sprint retrospectives.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "29 Jan 2026",
+    "appliedTime": "10:15",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "3-5 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Full stack with React and Node.js",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 4,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 4.6,
+    "averageTenureMonths": 18,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kowloon Bay",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Information Technology",
+          "institution": "Hong Kong Baptist University",
+          "year": 2019
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "React"
+        },
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "WhatsApp API"
+        },
+        {
+          "name": "MongoDB"
+        },
+        {
+          "name": "TypeScript"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "380,000",
+          "maximumSalaryValue": "490,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "React",
+        "top": true
+      },
+      {
+        "name": "Node.js"
+      },
+      {
+        "name": "Full Stack"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 8,
+    "firstName": "Yuk Ting",
+    "lastName": "Ng",
+    "email": "yukting.n@gmail.com",
+    "phone": "9890 1234",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Sapientia Technologies",
+        "startDate": "Jan 2020",
+        "endDate": "Present",
+        "durationMonths": 49,
+        "description": "Developed AI-powered analytics platforms. Built machine learning pipelines using Python and TensorFlow. Improved model accuracy by 30% through feature engineering.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Developer",
+        "company": "Techtronic Industries",
+        "startDate": "May 2018",
+        "endDate": "Dec 2019",
+        "durationMonths": 20,
+        "description": "Created IoT device management systems. Built mobile apps using React Native. Integrated cloud services for device monitoring.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "31 Jan 2026",
+    "appliedTime": "15:40",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "ML/AI focus with Python and TensorFlow",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 8,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.8,
+    "averageTenureMonths": 35,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Quarry Bay",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Computer Science",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "Google Cloud Professional Machine Learning Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Python"
+        },
+        {
+          "name": "TensorFlow"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "React Native"
+        },
+        {
+          "name": "AWS"
+        },
+        {
+          "name": "Docker"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "500,000",
+          "maximumSalaryValue": "640,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Machine Learning",
+        "top": true
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "AI"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 9,
+    "firstName": "Siu Fung",
+    "lastName": "Tang",
+    "email": "siufung.t@gmail.com",
+    "phone": "9901 2345",
+    "workExperience": [
+      {
+        "jobTitle": "Software Developer",
+        "company": "Animoca Brands",
+        "startDate": "Aug 2021",
+        "endDate": "Present",
+        "durationMonths": 30,
+        "description": "Developed NFT marketplace and Web3 gaming platforms. Built smart contracts on Ethereum. Integrated blockchain wallets and payment systems.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Developer",
+        "company": "TVB",
+        "startDate": "Feb 2020",
+        "endDate": "Jul 2021",
+        "durationMonths": 18,
+        "description": "Built video streaming platforms and content management systems. Optimized video encoding pipelines. Implemented user analytics and tracking.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Developer",
+        "company": "South China Morning Post",
+        "startDate": "Sep 2018",
+        "endDate": "Jan 2020",
+        "durationMonths": 17,
+        "description": "Developed news website features and mobile apps. Maintained CMS systems. Improved page load performance.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "26 Jan 2026",
+    "appliedTime": "08:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Web3 and blockchain development expertise",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 7,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 5.4,
+    "averageTenureMonths": 22,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sai Kung",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Software)",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Solidity"
+        },
+        {
+          "name": "Ethereum"
+        },
+        {
+          "name": "Web3.js"
+        },
+        {
+          "name": "React"
+        },
+        {
+          "name": "Node.js"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "440,000",
+          "maximumSalaryValue": "570,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Web3",
+        "top": true
+      },
+      {
+        "name": "Blockchain"
+      },
+      {
+        "name": "NFT"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 10,
+    "firstName": "Michelle",
+    "lastName": "Leung",
+    "email": "michelle.l@gmail.com",
+    "phone": "9012 3456",
+    "workExperience": [
+      {
+        "jobTitle": "Full Stack Engineer",
+        "company": "Shopify Hong Kong",
+        "startDate": "May 2020",
+        "endDate": "Present",
+        "durationMonths": 45,
+        "description": "Built e-commerce platform features and payment integrations. Developed admin dashboards and merchant tools. Improved checkout conversion rate by 18%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Software Developer",
+        "company": "DBS Bank Hong Kong",
+        "startDate": "Jul 2018",
+        "endDate": "Apr 2020",
+        "durationMonths": 22,
+        "description": "Developed digital banking features. Implemented security protocols and fraud detection. Built responsive web applications.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "11:20",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Expert in React, Vue, and full stack development",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 11,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.6,
+    "averageTenureMonths": 34,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tseung Kwan O",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "Hong Kong University of Science and Technology",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "React"
+        },
+        {
+          "name": "Vue.js"
+        },
+        {
+          "name": "Ruby on Rails"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "GraphQL"
+        },
+        {
+          "name": "Kubernetes"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "460,000",
+          "maximumSalaryValue": "600,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Full Stack",
+        "top": true
+      },
+      {
+        "name": "E-commerce"
+      },
+      {
+        "name": "React"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 11,
+    "firstName": "Alex",
+    "lastName": "Cheung",
+    "email": "alex.c@gmail.com",
+    "phone": "9123 4568",
+    "workExperience": [
+      {
+        "jobTitle": "Backend Engineer",
+        "company": "Flow Traders",
+        "startDate": "Oct 2021",
+        "endDate": "Present",
+        "durationMonths": 28,
+        "description": "Built low-latency trading systems in C++. Optimized critical path code achieving sub-millisecond response times. Implemented market data processing systems.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Bank of China Hong Kong",
+        "startDate": "Mar 2019",
+        "endDate": "Sep 2021",
+        "durationMonths": 31,
+        "description": "Developed core banking applications. Built microservices for payment processing. Ensured compliance with financial regulations.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "24 Jan 2026",
+    "appliedTime": "14:50",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "3-5 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Backend specialist with C++ and low-latency systems",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 9,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 4.9,
+    "averageTenureMonths": 30,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Mid-Levels",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Computer Science)",
+          "institution": "Hong Kong University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "C++"
+        },
+        {
+          "name": "Low Latency Systems"
+        },
+        {
+          "name": "Multithreading"
+        },
+        {
+          "name": "Financial Systems"
+        },
+        {
+          "name": "Microservices"
+        },
+        {
+          "name": "Kafka"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "580,000",
+          "maximumSalaryValue": "750,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "C++",
+        "top": true
+      },
+      {
+        "name": "Trading Systems"
+      },
+      {
+        "name": "Performance"
+      }
+    ],
+    "bio": "Strong technical background: cloud infrastructure, containerization, Kubernetes align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Applied via SEEK",
+      "context": "4 days ago"
+    }
+  },
+  {
+    "id": 12,
+    "firstName": "Kar Yan",
+    "lastName": "Tsang",
+    "email": "karyan.t@gmail.com",
+    "phone": "9234 5679",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Alibaba Cloud",
+        "startDate": "Dec 2021",
+        "endDate": "Present",
+        "durationMonths": 26,
+        "description": "Developed cloud infrastructure management tools. Built monitoring and alerting systems. Improved service reliability to 99.99% uptime.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Developer",
+        "company": "Jardine Matheson",
+        "startDate": "Jun 2020",
+        "endDate": "Nov 2021",
+        "durationMonths": 18,
+        "description": "Created internal business applications. Integrated ERP systems. Automated reporting workflows.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Developer",
+        "company": "Li & Fung",
+        "startDate": "Aug 2018",
+        "endDate": "May 2020",
+        "durationMonths": 22,
+        "description": "Built supply chain management systems. Developed inventory tracking features. Supported legacy applications.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "23 Jan 2026",
+    "appliedTime": "17:10",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Cloud infrastructure and DevOps expertise",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 3,
+    "rating": 2,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 5.5,
+    "averageTenureMonths": 22,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sha Tin",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Information Systems",
+          "institution": "City University of Hong Kong",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "Azure Administrator Associate"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Kubernetes"
+        },
+        {
+          "name": "Terraform"
+        },
+        {
+          "name": "AWS"
+        },
+        {
+          "name": "Monitoring"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "400,000",
+          "maximumSalaryValue": "520,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "DevOps",
+        "top": true
+      },
+      {
+        "name": "Cloud Infrastructure"
+      },
+      {
+        "name": "Python"
+      }
+    ],
+    "bio": "Strong technical background: scalability, performance optimization, monitoring align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    }
+  },
+  {
+    "id": 13,
+    "firstName": "Jason",
+    "lastName": "Hui",
+    "email": "jason.h@gmail.com",
+    "phone": "9345 6780",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "TikTok Hong Kong",
+        "startDate": "Mar 2020",
+        "endDate": "Present",
+        "durationMonths": 47,
+        "description": "Developed content recommendation algorithms and feed optimization. Built scalable backend services handling millions of users. Improved video processing pipeline efficiency by 45%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Junior Engineer",
+        "company": "Tencent Hong Kong",
+        "startDate": "Aug 2018",
+        "endDate": "Feb 2020",
+        "durationMonths": 19,
+        "description": "Built social media features and messaging systems. Optimized database queries. Participated in technical design reviews.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "09:00",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Large-scale systems with Python and Go",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 3,
+    "emailCount": 2,
+    "prospectCount": 14,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.5,
+    "averageTenureMonths": 33,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sheung Wan",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "Hong Kong University",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified Developer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Go"
+        },
+        {
+          "name": "Machine Learning"
+        },
+        {
+          "name": "Redis"
+        },
+        {
+          "name": "Elasticsearch"
+        },
+        {
+          "name": "Microservices"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "510,000",
+          "maximumSalaryValue": "660,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Python",
+        "top": true
+      },
+      {
+        "name": "Go"
+      },
+      {
+        "name": "Scalability"
+      }
+    ],
+    "bio": "Direct match: backend architecture, distributed systems, proven API design expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Applied via SEEK",
+      "context": "4 days ago"
+    }
+  },
+  {
+    "id": 14,
+    "firstName": "Vivian",
+    "lastName": "Kwan",
+    "email": "vivian.k@gmail.com",
+    "phone": "9456 7891",
+    "workExperience": [
+      {
+        "jobTitle": "Frontend Engineer",
+        "company": "Lalamove",
+        "startDate": "Jan 2022",
+        "endDate": "Present",
+        "durationMonths": 25,
+        "description": "Built responsive web and mobile applications. Implemented real-time tracking features. Improved user engagement metrics by 28%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Web Developer",
+        "company": "HKTVmall",
+        "startDate": "Jul 2020",
+        "endDate": "Dec 2021",
+        "durationMonths": 18,
+        "description": "Developed e-commerce platform features. Optimized page load times. Implemented A/B testing frameworks.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior Developer",
+        "company": "GoGoVan",
+        "startDate": "May 2019",
+        "endDate": "Jun 2020",
+        "durationMonths": 14,
+        "description": "Created booking and logistics features. Fixed bugs and improved code quality. Learned React and modern JavaScript.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "appliedTime": "10:45",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "3-5 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Frontend expert with React and Vue.js",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 6,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 4.8,
+    "averageTenureMonths": 19,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tai Po",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Information Technology",
+          "institution": "Hong Kong Baptist University",
+          "year": 2019
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "React"
+        },
+        {
+          "name": "Vue.js"
+        },
+        {
+          "name": "TypeScript"
+        },
+        {
+          "name": "Redux"
+        },
+        {
+          "name": "CSS-in-JS"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "390,000",
+          "maximumSalaryValue": "500,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "React",
+        "top": true
+      },
+      {
+        "name": "Frontend"
+      },
+      {
+        "name": "UX"
+      }
+    ],
+    "bio": "startup background brings microservices; adaptable to AWS/cloud and system design",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 15,
+    "firstName": "Kenneth",
+    "lastName": "Tam",
+    "email": "kenneth.t@gmail.com",
+    "phone": "9567 8902",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Hong Kong Exchanges and Clearing",
+        "startDate": "Jun 2019",
+        "endDate": "Present",
+        "durationMonths": 56,
+        "description": "Developed trading and clearing systems for stock exchange. Built high-availability services with 99.999% uptime. Implemented security measures and audit logging.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Developer",
+        "company": "BOC Life",
+        "startDate": "Sep 2017",
+        "endDate": "May 2019",
+        "durationMonths": 21,
+        "description": "Created insurance policy systems. Built customer portals. Integrated with external APIs.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "22 Jan 2026",
+    "appliedTime": "14:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Financial systems with Java and Spring",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 7,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 6.4,
+    "averageTenureMonths": 39,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Taikoo Shing",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2017
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Java"
+        },
+        {
+          "name": "Spring Framework"
+        },
+        {
+          "name": "Oracle Database"
+        },
+        {
+          "name": "High Availability"
+        },
+        {
+          "name": "Financial Systems"
+        },
+        {
+          "name": "Security"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "540,000",
+          "maximumSalaryValue": "690,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Financial Systems",
+        "top": true
+      },
+      {
+        "name": "High Availability"
+      },
+      {
+        "name": "Java"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 16,
+    "firstName": "Emily",
+    "lastName": "Yuen",
+    "email": "emily.y@gmail.com",
+    "phone": "9678 9013",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Deliveroo Hong Kong",
+        "startDate": "Sep 2020",
+        "endDate": "Present",
+        "durationMonths": 41,
+        "description": "Built logistics optimization and routing algorithms. Developed real-time order tracking systems. Improved delivery efficiency by 22%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Developer",
+        "company": "Hutchison Telecommunications",
+        "startDate": "Jan 2019",
+        "endDate": "Aug 2020",
+        "durationMonths": 20,
+        "description": "Created customer service platforms. Built billing and subscription management systems. Maintained legacy applications.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "16:45",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Requires sponsorship",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 0,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Backend and algorithms with Python",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 2,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 5.1,
+    "averageTenureMonths": 31,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Yuen Long",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Engineering",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Algorithms"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "Redis"
+        },
+        {
+          "name": "Docker"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Requires sponsorship"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "420,000",
+          "maximumSalaryValue": "540,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Algorithms",
+        "top": true
+      },
+      {
+        "name": "Python"
+      },
+      {
+        "name": "Logistics"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 17,
+    "firstName": "Stephen",
+    "lastName": "Chow",
+    "email": "stephen.c@gmail.com",
+    "phone": "9789 0124",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Google Hong Kong",
+        "startDate": "Apr 2021",
+        "endDate": "Present",
+        "durationMonths": 34,
+        "description": "Worked on Google Cloud Platform services. Built monitoring and observability tools. Contributed to open-source projects.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Software Developer",
+        "company": "SenseTime",
+        "startDate": "Aug 2019",
+        "endDate": "Mar 2021",
+        "durationMonths": 20,
+        "description": "Developed computer vision applications. Built REST APIs for AI model serving. Optimized inference performance.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "28 Jan 2026",
+    "appliedTime": "11:50",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "3-5 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Cloud and AI platforms with Python and Go",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 20,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 4.5,
+    "averageTenureMonths": 27,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kennedy Town",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "Hong Kong University of Science and Technology",
+          "year": 2019
+        }
+      ],
+      "licences": [
+        {
+          "name": "Google Cloud Professional Cloud Architect"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Go"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Google Cloud"
+        },
+        {
+          "name": "Kubernetes"
+        },
+        {
+          "name": "Terraform"
+        },
+        {
+          "name": "Docker"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "490,000",
+          "maximumSalaryValue": "630,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Google Cloud",
+        "top": true
+      },
+      {
+        "name": "Go"
+      },
+      {
+        "name": "Cloud Native"
+      }
+    ],
+    "bio": "e-commerce background brings microservices; adaptable to AWS/cloud and system design",
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 18,
+    "firstName": "Rachel",
+    "lastName": "Fung",
+    "email": "rachel.f@gmail.com",
+    "phone": "9890 1235",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Cathay Pacific",
+        "startDate": "Feb 2020",
+        "endDate": "Present",
+        "durationMonths": 48,
+        "description": "Built airline reservation systems and customer loyalty platforms. Developed mobile applications using React Native. Integrated with GDS systems.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Web Developer",
+        "company": "MTR Corporation",
+        "startDate": "Jun 2018",
+        "endDate": "Jan 2020",
+        "durationMonths": 20,
+        "description": "Created passenger information systems. Built ticketing web portals. Maintained real-time train tracking displays.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "25 Jan 2026",
+    "appliedTime": "09:20",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Full stack with React Native and Node.js",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 5,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.7,
+    "averageTenureMonths": 34,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Discovery Bay",
+          "state": "Islands"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Computer Science)",
+          "institution": "Hong Kong University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "React Native"
+        },
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "TypeScript"
+        },
+        {
+          "name": "MongoDB"
+        },
+        {
+          "name": "AWS"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "470,000",
+          "maximumSalaryValue": "600,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "React Native",
+        "top": true
+      },
+      {
+        "name": "Mobile Development"
+      },
+      {
+        "name": "TypeScript"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 19,
+    "firstName": "Benjamin",
+    "lastName": "Li",
+    "email": "benjamin.l@gmail.com",
+    "phone": "9901 2346",
+    "workExperience": [
+      {
+        "jobTitle": "DevOps Engineer",
+        "company": "CLP Power",
+        "startDate": "Jul 2020",
+        "endDate": "Present",
+        "durationMonths": 43,
+        "description": "Built CI/CD pipelines and infrastructure automation. Managed Kubernetes clusters serving 50+ microservices. Reduced deployment time by 60%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Software Developer",
+        "company": "Swire Properties",
+        "startDate": "Sep 2018",
+        "endDate": "Jun 2020",
+        "durationMonths": 22,
+        "description": "Developed property management systems. Built tenant portals and maintenance tracking. Integrated IoT sensor data.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "27 Jan 2026",
+    "appliedTime": "13:15",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "DevOps and infrastructure focus",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 1,
+    "rating": 2,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.4,
+    "averageTenureMonths": 33,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tuen Mun",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Information Systems",
+          "institution": "City University of Hong Kong",
+          "year": 2018
+        }
+      ],
+      "licences": [
+        {
+          "name": "AWS Certified DevOps Engineer"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Kubernetes"
+        },
+        {
+          "name": "Docker"
+        },
+        {
+          "name": "Jenkins"
+        },
+        {
+          "name": "Terraform"
+        },
+        {
+          "name": "AWS"
+        },
+        {
+          "name": "Python"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "450,000",
+          "maximumSalaryValue": "580,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "DevOps",
+        "top": true
+      },
+      {
+        "name": "Kubernetes"
+      },
+      {
+        "name": "CI/CD"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 20,
+    "firstName": "Gloria",
+    "lastName": "Yip",
+    "email": "gloria.y@gmail.com",
+    "phone": "9012 3457",
+    "workExperience": [
+      {
+        "jobTitle": "Full Stack Developer",
+        "company": "Gogo Tech",
+        "startDate": "Oct 2020",
+        "endDate": "Present",
+        "durationMonths": 40,
+        "description": "Built logistics and delivery management platforms. Developed driver mobile apps and admin dashboards. Integrated with third-party mapping services.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Software Developer",
+        "company": "CLP Power",
+        "startDate": "Jan 2019",
+        "endDate": "Sep 2020",
+        "durationMonths": 21,
+        "description": "Created energy management systems. Built customer portals for bill payment. Developed smart grid monitoring tools.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "29 Jan 2026",
+    "appliedTime": "15:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Employment Visa",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Full stack with React and Node.js",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 8,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.1,
+    "averageTenureMonths": 31,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tin Shui Wai",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computing",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "React"
+        },
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "Express.js"
+        },
+        {
+          "name": "MongoDB"
+        },
+        {
+          "name": "Google Maps API"
+        },
+        {
+          "name": "Docker"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "430,000",
+          "maximumSalaryValue": "560,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Full Stack",
+        "top": true
+      },
+      {
+        "name": "React"
+      },
+      {
+        "name": "Node.js"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 21,
+    "firstName": "Thomas",
+    "lastName": "Kwok",
+    "email": "thomas.k@gmail.com",
+    "phone": "9123 4569",
+    "workExperience": [
+      {
+        "jobTitle": "Backend Engineer",
+        "company": "Mox Bank",
+        "startDate": "Jun 2021",
+        "endDate": "Present",
+        "durationMonths": 32,
+        "description": "Built digital banking APIs and microservices. Implemented fraud detection systems. Ensured PCI DSS compliance and security best practices.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Software Developer",
+        "company": "Hang Seng Bank",
+        "startDate": "Sep 2019",
+        "endDate": "May 2021",
+        "durationMonths": 21,
+        "description": "Developed mobile banking features. Built payment processing systems. Maintained legacy mainframe integrations.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "31 Jan 2026",
+    "appliedTime": "10:30",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "3-5 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Backend specialist with Java and Spring Boot",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 4,
+    "emailCount": 3,
+    "prospectCount": 18,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 4.4,
+    "averageTenureMonths": 27,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sai Wan Ho",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Business Administration (Information Systems)",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2019
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Java"
+        },
+        {
+          "name": "Spring Boot"
+        },
+        {
+          "name": "Microservices"
+        },
+        {
+          "name": "MySQL"
+        },
+        {
+          "name": "Redis"
+        },
+        {
+          "name": "Security"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "480,000",
+          "maximumSalaryValue": "620,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Java",
+        "top": true
+      },
+      {
+        "name": "Banking"
+      },
+      {
+        "name": "Security"
+      }
+    ],
+    "bio": "Strong technical background: cloud infrastructure, containerization, Kubernetes align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    }
+  },
+  {
+    "id": 22,
+    "firstName": "Angela",
+    "lastName": "Mak",
+    "email": "angela.m@gmail.com",
+    "phone": "9234 5670",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Zurich Insurance",
+        "startDate": "Nov 2020",
+        "endDate": "Present",
+        "durationMonths": 39,
+        "description": "Developed insurance claims processing systems. Built customer self-service portals. Automated underwriting workflows reducing processing time by 40%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Developer",
+        "company": "AXA Hong Kong",
+        "startDate": "Feb 2019",
+        "endDate": "Oct 2020",
+        "durationMonths": 21,
+        "description": "Created policy management systems. Integrated with third-party medical providers. Built reporting dashboards.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "26 Jan 2026",
+    "appliedTime": "14:00",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Full stack with .NET and Angular",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 4,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5,
+    "averageTenureMonths": 30,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Fortress Hill",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "Hong Kong Baptist University",
+          "year": 2019
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": ".NET"
+        },
+        {
+          "name": "C#"
+        },
+        {
+          "name": "Angular"
+        },
+        {
+          "name": "SQL Server"
+        },
+        {
+          "name": "Azure"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "440,000",
+          "maximumSalaryValue": "570,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": ".NET",
+        "top": true
+      },
+      {
+        "name": "Angular"
+      },
+      {
+        "name": "Insurance Tech"
+      }
+    ],
+    "bio": "Strong technical background: full-stack development, CI/CD, DevOps practices align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Applied via SEEK",
+      "context": "7 days ago"
+    }
+  },
+  {
+    "id": 23,
+    "firstName": "Patrick",
+    "lastName": "Lam",
+    "email": "patrick.l@gmail.com",
+    "phone": "9345 6781",
+    "workExperience": [
+      {
+        "jobTitle": "Mobile Engineer",
+        "company": "Grab Hong Kong",
+        "startDate": "Mar 2021",
+        "endDate": "Present",
+        "durationMonths": 35,
+        "description": "Developed ride-hailing and food delivery mobile apps. Built features using React Native and native iOS/Android. Improved app performance and crash-free rate to 99.5%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "iOS Developer",
+        "company": "SCMP",
+        "startDate": "Jul 2019",
+        "endDate": "Feb 2021",
+        "durationMonths": 20,
+        "description": "Built news reading app. Implemented offline reading and push notifications. Optimized image loading and caching.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "24 Jan 2026",
+    "appliedTime": "11:40",
+    "isNew": false,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "3-5 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Mobile specialist with React Native and Swift",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 6,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 4.6,
+    "averageTenureMonths": 28,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tsuen Wan",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Software)",
+          "institution": "Hong Kong University of Science and Technology",
+          "year": 2019
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "React Native"
+        },
+        {
+          "name": "Swift"
+        },
+        {
+          "name": "Kotlin"
+        },
+        {
+          "name": "iOS"
+        },
+        {
+          "name": "Android"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "470,000",
+          "maximumSalaryValue": "600,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Mobile",
+        "top": true
+      },
+      {
+        "name": "React Native"
+      },
+      {
+        "name": "iOS"
+      }
+    ],
+    "bio": "Solid engineering foundation: agile methodologies, technical leadership, scalable code review",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Applied via SEEK",
+      "context": "5 days ago"
+    }
+  },
+  {
+    "id": 24,
+    "firstName": "Chloe",
+    "lastName": "Poon",
+    "email": "chloe.p@gmail.com",
+    "phone": "9456 7892",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "EX.IO",
+        "startDate": "Jan 2020",
+        "endDate": "Present",
+        "durationMonths": 49,
+        "description": "Built cryptocurrency exchange platform. Developed order matching engines. Implemented security measures and two-factor authentication.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Junior Developer",
+        "company": "Fintech Unicorn",
+        "startDate": "Jun 2018",
+        "endDate": "Dec 2019",
+        "durationMonths": 19,
+        "description": "Developed payment gateway integrations. Built admin dashboards. Maintained production systems.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "23 Jan 2026",
+    "appliedTime": "13:45",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Working Holiday Visa",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Fintech and crypto platforms",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 3,
+    "rating": 2,
+    "verifications": [],
+    "source": 0,
+    "industry": "Technology",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 5.7,
+    "averageTenureMonths": 34,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Wong Tai Sin",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "City University of Hong Kong",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "PostgreSQL"
+        },
+        {
+          "name": "Blockchain"
+        },
+        {
+          "name": "WebSockets"
+        },
+        {
+          "name": "Redis"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Working Holiday Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "410,000",
+          "maximumSalaryValue": "530,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Cryptocurrency",
+        "top": true
+      },
+      {
+        "name": "Node.js"
+      },
+      {
+        "name": "FinTech"
+      }
+    ],
+    "bio": "Strong full-stack development from startup; developing CI/CD, proven problem-solving",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 25,
+    "firstName": "Henry",
+    "lastName": "Cheng",
+    "email": "henry.c@gmail.com",
+    "phone": "9567 8903",
+    "workExperience": [
+      {
+        "jobTitle": "Software Engineer",
+        "company": "Lenovo Hong Kong",
+        "startDate": "Aug 2020",
+        "endDate": "Present",
+        "durationMonths": 42,
+        "description": "Developed IoT device management platforms. Built cloud services for smart home products. Implemented firmware update systems.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Developer",
+        "company": "ASM Pacific Technology",
+        "startDate": "Oct 2018",
+        "endDate": "Jul 2020",
+        "durationMonths": 22,
+        "description": "Created semiconductor manufacturing software. Built control systems and data collection tools. Optimized production workflows.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "appliedTime": "15:20",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "IoT and embedded systems with C++ and Python",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 9,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 5.3,
+    "averageTenureMonths": 32,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kwun Tong",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Computer Engineering)",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "C++"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "IoT"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "AWS IoT"
+        },
+        {
+          "name": "Embedded Systems"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "460,000",
+          "maximumSalaryValue": "590,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "IoT",
+        "top": true
+      },
+      {
+        "name": "Embedded"
+      },
+      {
+        "name": "C++"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 26,
+    "firstName": "Jacky",
+    "lastName": "Yu",
+    "email": "jacky.y@gmail.com",
+    "phone": "9678 9014",
+    "workExperience": [
+      {
+        "jobTitle": "QA Engineer",
+        "company": "Tencent Cloud",
+        "startDate": "May 2021",
+        "endDate": "Present",
+        "durationMonths": 33,
+        "description": "Built automated testing frameworks and CI/CD pipelines. Developed performance testing tools. Improved test coverage from 60% to 92%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Software Tester",
+        "company": "PCCW Solutions",
+        "startDate": "Sep 2019",
+        "endDate": "Apr 2021",
+        "durationMonths": 20,
+        "description": "Created test automation scripts. Performed manual and automated testing. Identified and reported bugs.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Junior QA",
+        "company": "VTech",
+        "startDate": "Jul 2018",
+        "endDate": "Aug 2019",
+        "durationMonths": 14,
+        "description": "Tested consumer electronics software. Wrote test cases and documentation. Learned automation tools.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "appliedTime": "09:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "QA automation with Selenium and Cypress",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 2,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 5.6,
+    "averageTenureMonths": 22,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Ma On Shan",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Information Technology",
+          "institution": "Hong Kong Baptist University",
+          "year": 2018
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Selenium"
+        },
+        {
+          "name": "Cypress"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Jenkins"
+        },
+        {
+          "name": "Test Automation"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "380,000",
+          "maximumSalaryValue": "490,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "QA Automation",
+        "top": true
+      },
+      {
+        "name": "Testing"
+      },
+      {
+        "name": "CI/CD"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 27,
+    "firstName": "Daniel",
+    "lastName": "Wong",
+    "email": "daniel.w@gmail.com",
+    "phone": "9789 0125",
+    "workExperience": [
+      {
+        "jobTitle": "Full Stack Engineer",
+        "company": "NetDragon Websoft",
+        "startDate": "Oct 2019",
+        "endDate": "Present",
+        "durationMonths": 52,
+        "description": "Developed online education platforms and gamification features. Built real-time collaboration tools. Scaled systems to handle 1M+ concurrent users.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Web Developer",
+        "company": "TVB",
+        "startDate": "Jan 2018",
+        "endDate": "Sep 2019",
+        "durationMonths": 21,
+        "description": "Created video streaming and VOD platforms. Implemented content delivery optimization. Built admin CMS systems.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "appliedTime": "10:00",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you have the right to work in Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Hong Kong Permanent Resident",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of software engineering experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "5-7 years professional experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you proficient in modern web development frameworks?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Full stack with Vue.js and Node.js",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 10,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "industry": "Technology",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 6.1,
+    "averageTenureMonths": 37,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Shatin",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Computer Science",
+          "institution": "Hong Kong University of Science and Technology",
+          "year": 2017
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Vue.js"
+        },
+        {
+          "name": "Node.js"
+        },
+        {
+          "name": "WebRTC"
+        },
+        {
+          "name": "WebSockets"
+        },
+        {
+          "name": "MongoDB"
+        },
+        {
+          "name": "Redis"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "500,000",
+          "maximumSalaryValue": "650,000",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Vue.js",
+        "top": true
+      },
+      {
+        "name": "EdTech"
+      },
+      {
+        "name": "Scalability"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad 4 times"
+    }
+  }
+]

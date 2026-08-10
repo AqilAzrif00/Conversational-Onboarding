@@ -1,0 +1,52 @@
+---
+description: SEEK design guidance from the-phantom-markdown only. Always loaded. Fetch live sources — no local design docs in this repo.
+alwaysApply: true
+---
+
+# SEEK design guidance — the-phantom-markdown
+
+SEEK publishes design guidance in [the-phantom-markdown](https://github.com/seek-oss/the-phantom-markdown). That repository is the **only** design documentation source for this prototype. There is no `docs/design/` mirror, cache, or fragment copy in this repo.
+
+## Lookup order
+
+1. **phantom-markdown** (URLs below) — fetch with the web tool when the topic matches. **`systems.md` is the main Braid guide** (colour, type, spacing, components, responsive, do's/don'ts).
+2. **Braid live docs** — https://seek-oss.github.io/braid-design-system/ — component APIs and interactive examples.
+3. **Installed Braid source** — `node_modules/braid-design-system/dist/lib/components/` — verify component names and props.
+4. **Braid snippets** — search `node_modules/braid-design-system` for `*.snippets.tsx` when composing layouts (per `seek-design.md`).
+
+`visual.md` is currently a placeholder in upstream — use `systems.md` for visual/token decisions until Visual team publishes it.
+
+## Phantom-markdown index
+
+**Repository:** https://github.com/seek-oss/the-phantom-markdown  
+**Hub:** https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/seek-design.md
+
+### Core (fetch on first relevant task each session)
+
+| Topic | URL |
+| ----- | --- |
+| Accessibility | https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/accessibility/accessibility.md |
+| Content & voice | https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/content/content.md |
+| Design systems | https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/systems/systems.md |
+| Visual design | https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/visual/visual.md |
+
+### On demand
+
+| Topic | URL |
+| ----- | --- |
+| Accessibility review | https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/accessibility/review.md |
+| Email design | https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/systems/email.md |
+| iOS / Android native | https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/systems/native.md |
+| Custom elements | https://raw.githubusercontent.com/seek-oss/the-phantom-markdown/refs/heads/master/systems/custom.md |
+
+## When to fetch
+
+Fetch phantom-markdown when the user asks about, or you are about to apply:
+
+- Accessibility requirements (`accessibility.md`, or `review.md` for a review pass).
+- Content / voice / tone / microcopy (`content.md`).
+- Visual design, colour, typography, spacing (`visual.md`).
+- Design system choices, Braid usage, patterns (`systems.md`).
+- Email, native, or custom UI (`systems/email.md`, `systems/native.md`, `systems/custom.md`).
+
+Do **not** re-fetch the same URL multiple times in one session — cache it in your reasoning context.

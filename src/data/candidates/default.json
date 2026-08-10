@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "firstName": "Bridget",
+    "lastName": "Barnes",
+    "email": "bridgetb5@gmail.com",
+    "phone": "0430059404",
+    "bio": "Strong technical background: database design, REST APIs, testing align with requirements",
+    "statusBadges": ["applied"],
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    },
+    "relationship": {
+      "followsCompany": true,
+      "followsYou": false,
+      "savedDate": "2022"
+    },
+    "mostRecentJobTitle": "Senior Engineer",
+    "mostRecentCompanyName": "SEEK",
+    "mostRecentRoleMonths": 68,
+    "appliedDate": "8 Mar 2024",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Preferred work rights in Australia",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "I'm an Australian citizen",
+              "isVerified": true
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 7,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 8,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Melbourne",
+          "state": "VIC"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Diploma in Data Analytics",
+          "institution": "Singapore Polytechnic",
+          "year": 2021
+        },
+        {
+          "name": "Bachelor of Business Analytics",
+          "institution": "Nanyang Technological University",
+          "year": 2020
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Excel (Advanced)"
+        },
+        {
+          "name": "Python"
+        },
+        {
+          "name": "Data Visualization"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Australian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "57,078",
+          "maximumSalaryValue": "91,325",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Accountability",
+        "top": true
+      },
+      {
+        "name": "Communication Skills"
+      },
+      {
+        "name": "Prioritisation"
+      }
+    ],
+    "workExperience": [
+      {
+        "jobTitle": "Senior Engineer",
+        "company": "SEEK",
+        "startDate": "Jul 2020",
+        "endDate": "Present",
+        "durationMonths": 68,
+        "description": "Trained and mentored team of 7 baristas in specialty coffee preparation. Managed inventory and ordering systems. Improved customer satisfaction scores by 19%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Senior Barista",
+        "company": "Starbucks Hong Kong",
+        "startDate": "Feb 2018",
+        "endDate": "Jul 2020",
+        "durationMonths": 26,
+        "description": "Led quality control for espresso extraction and latte art. Conducted daily tastings and equipment maintenance. Reduced waste by 20% through portion control.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Barista",
+        "company": "The Coffee Academics",
+        "startDate": "Oct 2014",
+        "endDate": "Feb 2018",
+        "durationMonths": 39,
+        "description": "Prepared espresso-based beverages and specialty coffee drinks. Maintained equipment and ensured quality standards. Provided excellent customer service and product recommendations.",
+        "isCurrent": false
+      }
+    ],
+    "industry": "Mixed",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 11.1,
+    "averageTenureMonths": 44,
+    "fitScore": "high",
+    "appliedTime": "08:57",
+    "isNew": false,
+    "highFitReason": "skills",
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK"
+  },
+  {
+    "id": 2,
+    "firstName": "Polly",
+    "lastName": "Sun",
+    "email": "hjdaniel.sun+test-multi-contact-direct@gmail.com",
+    "phone": "0422444444",
+    "bio": "Strong technical background: agile methodologies, technical leadership, code review align with requirements",
+    "statusBadges": ["applied"],
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Applied via SEEK",
+      "context": "7 days ago"
+    },
+    "relationship": {
+      "followsCompany": false,
+      "followsYou": false
+    },
+    "mostRecentJobTitle": "Taxi driver",
+    "mostRecentCompanyName": "13CABS",
+    "mostRecentRoleMonths": 13,
+    "appliedDate": "22 Feb 2024",
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Preferred work rights in Australia",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "I'm a permanent resident and/or NZ citizen",
+              "isVerified": true
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 31,
+    "rating": 2,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Computer Science",
+          "institution": "National University of Singapore",
+          "year": 2021
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Tableau"
+        },
+        {
+          "name": "Power BI"
+        },
+        {
+          "name": "ETL"
+        },
+        {
+          "name": "Data Visualization"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Subclass 485 Graduate Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "AUD",
+          "minimumSalaryValue": "51,527",
+          "maximumSalaryValue": "82,443",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "workExperience": [
+      {
+        "jobTitle": "Taxi driver",
+        "company": "13CABS",
+        "startDate": "Jan 2025",
+        "endDate": "Present",
+        "durationMonths": 13,
+        "description": "Prepared espresso-based beverages and specialty coffee drinks. Maintained equipment and ensured quality standards. Provided excellent customer service and product recommendations.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Barista",
+        "company": "Pacific Coffee",
+        "startDate": "Feb 2022",
+        "endDate": "Jan 2025",
+        "durationMonths": 33,
+        "description": "Operated espresso machines and grinders to craft quality beverages. Managed cash handling and POS system. Built regular customer relationships and maintained clean workspace.",
+        "isCurrent": false
+      }
+    ],
+    "industry": "Mixed",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 3.8,
+    "averageTenureMonths": 23,
+    "fitScore": "high",
+    "appliedTime": "18:53",
+    "isNew": true,
+    "highFitReason": "skills",
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK"
+  }
+]

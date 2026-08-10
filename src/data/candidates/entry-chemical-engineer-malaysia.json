@@ -1,0 +1,1281 @@
+[
+  {
+    "id": 1,
+    "firstName": "Ahmad Firdaus",
+    "lastName": "Abdullah",
+    "email": "ahmadfirdaus.a@gmail.com",
+    "phone": "012-3451789",
+    "workExperience": [
+      {
+        "jobTitle": "Graduate Chemical Engineer",
+        "company": "PETRONAS",
+        "startDate": "Nov 2024",
+        "endDate": "Present",
+        "durationMonths": 16,
+        "description": "Supports process optimisation and daily plant operations at the Kertih petrochemical complex. Assists senior engineers in troubleshooting equipment performance and preparing operational reports. Participated in plant shutdown planning and safety briefings.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Chemical Engineering Intern",
+        "company": "BASF PETRONAS Chemicals Sdn. Bhd.",
+        "startDate": "Feb 2024",
+        "endDate": "Sep 2024",
+        "durationMonths": 8,
+        "description": "Completed industrial training at the Integrated Verbund Site in Gebeng, Pahang. Assisted in monitoring process parameters for acrylic acid production. Prepared technical documentation and contributed to HAZOP study reviews.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "16 Feb 2026",
+    "appliedTime": "10:15",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a Bachelor's degree in Chemical Engineering or a related field?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, BEng Chemical Engineering (Hons), UTP, 2024",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you registered or eligible to register as a Graduate Engineer with the Board of Engineers Malaysia (BEM)?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, currently registered as Graduate Engineer (BEM)",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience using process simulation software such as HYSYS or Aspen Plus?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, used Aspen HYSYS during final year project",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have industrial training or internship experience in chemical manufacturing, oil & gas, or petrochemicals?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 8-month internship at BASF PETRONAS Chemicals",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 3,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "industry": "Manufacturing",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 2,
+    "averageTenureMonths": 12,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kertih",
+          "state": "Terengganu"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Chemical Engineering) with Honours",
+          "institution": "Universiti Teknologi PETRONAS (UTP)",
+          "year": 2024
+        }
+      ],
+      "licences": [
+        {
+          "name": "Graduate Engineer - Board of Engineers Malaysia (BEM)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Aspen HYSYS"
+        },
+        {
+          "name": "Process Optimisation"
+        },
+        {
+          "name": "HAZOP Studies"
+        },
+        {
+          "name": "P&ID Reading"
+        },
+        {
+          "name": "Technical Report Writing"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "4,000",
+          "maximumSalaryValue": "5,000",
+          "frequency": "monthly"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Chemical Engineering",
+        "top": true
+      },
+      {
+        "name": "HYSYS"
+      },
+      {
+        "name": "PETRONAS"
+      }
+    ],
+    "bio": "Technical depth matches: agile methodologies, technical leadership, demonstrated code review",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Applied via SEEK",
+      "context": "7 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Wei Jie",
+    "lastName": "Tan",
+    "email": "weijie.t@gmail.com",
+    "phone": "016-7823410",
+    "workExperience": [
+      {
+        "jobTitle": "Junior Process Engineer",
+        "company": "Lotte Chemical Titan Holding Berhad",
+        "startDate": "Feb 2024",
+        "endDate": "Present",
+        "durationMonths": 25,
+        "description": "Monitors and optimises polyethylene and polypropylene production processes at the Pasir Gudang plant. Conducted mass and energy balance calculations for process improvement projects. Reduced process downtime by 12% through proactive troubleshooting. Supported HAZOP review for a unit expansion project.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Process Engineering Intern",
+        "company": "ExxonMobil Malaysia Sdn. Bhd.",
+        "startDate": "Jul 2023",
+        "endDate": "Jan 2024",
+        "durationMonths": 7,
+        "description": "Assisted process engineers with data analysis and plant performance monitoring. Prepared daily production summary reports and identified efficiency improvement opportunities. Gained exposure to heat exchanger fouling analysis and debottlenecking studies.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Mar 2026",
+    "appliedTime": "14:45",
+    "isNew": true,
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a Bachelor's degree in Chemical Engineering or a related field?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, BEng Chemical Engineering (Hons), UTM, 2023",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you registered or eligible to register as a Graduate Engineer with the Board of Engineers Malaysia (BEM)?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, currently registered as Graduate Engineer (BEM)",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience using process simulation software such as HYSYS or Aspen Plus?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, proficient in both Aspen HYSYS and Aspen Plus",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have industrial training or internship experience in chemical manufacturing, oil & gas, or petrochemicals?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 7-month internship at ExxonMobil Malaysia",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 1,
+    "emailCount": 1,
+    "prospectCount": 8,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "industry": "Manufacturing",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 2.7,
+    "averageTenureMonths": 16,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Pasir Gudang",
+          "state": "Johor"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Chemical Engineering) with Honours",
+          "institution": "Universiti Teknologi Malaysia (UTM)",
+          "year": 2023
+        }
+      ],
+      "licences": [
+        {
+          "name": "Graduate Engineer - Board of Engineers Malaysia (BEM)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Aspen Plus"
+        },
+        {
+          "name": "Aspen HYSYS"
+        },
+        {
+          "name": "Mass & Energy Balance"
+        },
+        {
+          "name": "Process Troubleshooting"
+        },
+        {
+          "name": "HAZOP Studies"
+        },
+        {
+          "name": "Heat Exchanger Analysis"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "4,500",
+          "maximumSalaryValue": "5,500",
+          "frequency": "monthly"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Process Engineering",
+        "top": true
+      },
+      {
+        "name": "Aspen Plus"
+      },
+      {
+        "name": "Lotte Chemical"
+      }
+    ],
+    "bio": "Direct match: microservices, AWS/cloud, proven system design expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Applied via SEEK",
+      "context": "1 day ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Nurul Ain",
+    "lastName": "Razali",
+    "email": "nurulain.r@gmail.com",
+    "phone": "011-24567890",
+    "workExperience": [
+      {
+        "jobTitle": "Junior Chemical Engineer",
+        "company": "RP Chemicals (Malaysia) Sdn. Bhd.",
+        "startDate": "Aug 2025",
+        "endDate": "Present",
+        "durationMonths": 8,
+        "description": "Supports daily plant operations for specialty chemical production. Performs routine process monitoring and assists in quality control testing. Prepares shift reports and contributes to continuous improvement initiatives targeting raw material yield.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Chemical Engineering Intern",
+        "company": "PETRONAS Chemicals Group Berhad",
+        "startDate": "Jan 2025",
+        "endDate": "Jul 2025",
+        "durationMonths": 7,
+        "description": "Conducted process data analysis for the methanol production unit. Assisted in preparing P&ID review documentation. Participated in safety induction and HAZOP walkthrough. Received supervisor commendation for technical initiative.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "25 Feb 2026",
+    "appliedTime": "09:30",
+    "isNew": false,
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a Bachelor's degree in Chemical Engineering or a related field?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, BEng Chemical Engineering (Hons), Universiti Malaya, 2025",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you registered or eligible to register as a Graduate Engineer with the Board of Engineers Malaysia (BEM)?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, eligible, BEM application in progress",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience using process simulation software such as HYSYS or Aspen Plus?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, used Aspen HYSYS for final year design project",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have industrial training or internship experience in chemical manufacturing, oil & gas, or petrochemicals?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 7-month internship at PETRONAS Chemicals Group",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 5,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "industry": "Manufacturing",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 1.3,
+    "averageTenureMonths": 8,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kuantan",
+          "state": "Pahang"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Chemical Engineering) with Honours",
+          "institution": "Universiti Malaya (UM)",
+          "year": 2025
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Aspen HYSYS"
+        },
+        {
+          "name": "P&ID Reading"
+        },
+        {
+          "name": "Process Monitoring"
+        },
+        {
+          "name": "Quality Control"
+        },
+        {
+          "name": "Technical Documentation"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "4,000",
+          "maximumSalaryValue": "5,000",
+          "frequency": "monthly"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Chemical Engineering",
+        "top": true
+      },
+      {
+        "name": "PETRONAS Internship"
+      },
+      {
+        "name": "Process Monitoring"
+      }
+    ],
+    "bio": "Solid engineering foundation: full-stack development, CI/CD, scalable DevOps practices",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 4,
+    "firstName": "Priya",
+    "lastName": "Subramaniam",
+    "email": "priya.s@gmail.com",
+    "phone": "012-8934562",
+    "workExperience": [
+      {
+        "jobTitle": "Graduate Process Engineer",
+        "company": "Shell Malaysia Trading Sdn. Bhd.",
+        "startDate": "Mar 2024",
+        "endDate": "Present",
+        "durationMonths": 24,
+        "description": "Supports the process engineering team in monitoring refinery operations and conducting root-cause analysis for process deviations. Prepared heat and mass balance reports for a distillation unit debottlenecking study. Contributed to a cross-functional initiative achieving an 8% energy efficiency improvement.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Process Engineering Intern",
+        "company": "PETRONAS",
+        "startDate": "Jul 2023",
+        "endDate": "Jan 2024",
+        "durationMonths": 7,
+        "description": "Assisted refinery engineers with daily monitoring of process units. Analysed plant historian data to identify trends and anomalies. Prepared standard operating procedure documentation for a utility system upgrade.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "8 Feb 2026",
+    "appliedTime": "16:20",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a Bachelor's degree in Chemical Engineering or a related field?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, BEng Chemical Engineering (Hons), Universiti Sains Malaysia, 2023",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you registered or eligible to register as a Graduate Engineer with the Board of Engineers Malaysia (BEM)?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, currently registered as Graduate Engineer (BEM)",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience using process simulation software such as HYSYS or Aspen Plus?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Limited exposure during coursework only",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 0,
+          "status": "COMPLETED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have industrial training or internship experience in chemical manufacturing, oil & gas, or petrochemicals?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 7-month internship at PETRONAS refinery",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 1,
+    "prospectCount": 4,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "industry": "Manufacturing",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 2.6,
+    "averageTenureMonths": 16,
+    "fitScore": "high",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Petaling Jaya",
+          "state": "Selangor"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Chemical Engineering) with Honours",
+          "institution": "Universiti Sains Malaysia (USM)",
+          "year": 2023
+        }
+      ],
+      "licences": [
+        {
+          "name": "Graduate Engineer - Board of Engineers Malaysia (BEM)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Root Cause Analysis"
+        },
+        {
+          "name": "Mass & Energy Balance"
+        },
+        {
+          "name": "Process Data Analysis"
+        },
+        {
+          "name": "Distillation Operations"
+        },
+        {
+          "name": "SOP Documentation"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "4,500",
+          "maximumSalaryValue": "5,500",
+          "frequency": "monthly"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Process Engineering",
+        "top": true
+      },
+      {
+        "name": "Shell Malaysia"
+      },
+      {
+        "name": "Refinery Operations"
+      }
+    ],
+    "bio": "SaaS engineering experience; transferable React/frontend skills, growing TypeScript",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 5,
+    "firstName": "Muhammad Haziq",
+    "lastName": "Kamaruddin",
+    "email": "muhdhaziq.k@gmail.com",
+    "phone": "019-4561238",
+    "workExperience": [
+      {
+        "jobTitle": "Chemical Engineering Intern",
+        "company": "Titan Chemical Corp Sdn. Bhd.",
+        "startDate": "Jun 2024",
+        "endDate": "Dec 2024",
+        "durationMonths": 7,
+        "description": "Completed final year industrial training at the polypropylene production facility in Pasir Gudang. Assisted process engineers with shift log preparation and equipment inspection records. Participated in safety drills and waste management training sessions.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Mar 2026",
+    "appliedTime": "11:05",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a Bachelor's degree in Chemical Engineering or a related field?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, BEng Chemical Engineering, Universiti Malaysia Pahang, 2025",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you registered or eligible to register as a Graduate Engineer with the Board of Engineers Malaysia (BEM)?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, eligible, not yet registered",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience using process simulation software such as HYSYS or Aspen Plus?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Limited exposure during coursework only",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 0,
+          "status": "COMPLETED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have industrial training or internship experience in chemical manufacturing, oil & gas, or petrochemicals?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 7-month industrial training at Titan Chemical Corp",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 2,
+    "rating": 0,
+    "verifications": [],
+    "source": 0,
+    "industry": "Manufacturing",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 0.6,
+    "averageTenureMonths": 7,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Gambang",
+          "state": "Pahang"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Chemical Engineering with Honours",
+          "institution": "Universiti Malaysia Pahang (UMP)",
+          "year": 2025
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Laboratory Analysis"
+        },
+        {
+          "name": "Safety Compliance (HSE)"
+        },
+        {
+          "name": "Shift Log Preparation"
+        },
+        {
+          "name": "Technical Report Writing"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "3,500",
+          "maximumSalaryValue": "4,500",
+          "frequency": "monthly"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Fresh Graduate",
+        "top": true
+      },
+      {
+        "name": "Chemical Engineering"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 6,
+    "firstName": "Xin Yi",
+    "lastName": "Lim",
+    "email": "xinyi.l@gmail.com",
+    "phone": "017-9823451",
+    "workExperience": [
+      {
+        "jobTitle": "Quality Control Engineer",
+        "company": "Top Glove Corporation Berhad",
+        "startDate": "May 2024",
+        "endDate": "Present",
+        "durationMonths": 22,
+        "description": "Manages quality assurance processes for natural rubber latex glove production lines. Conducts batch testing, statistical process control, and root-cause analysis for product non-conformances. Implemented a defect tracking system reducing rejection rate by 9%.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Chemical Engineering Intern",
+        "company": "Dow Chemical (Malaysia) Sdn. Bhd.",
+        "startDate": "Jan 2024",
+        "endDate": "Apr 2024",
+        "durationMonths": 4,
+        "description": "Assisted the quality and formulation team in testing specialty polymer products. Maintained laboratory documentation and contributed to ISO audit preparation. Gained exposure to raw material qualification procedures.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "19 Feb 2026",
+    "appliedTime": "20:30",
+    "isNew": false,
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a Bachelor's degree in Chemical Engineering or a related field?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, BEng Chemical Engineering (Hons), UTP, 2024",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you registered or eligible to register as a Graduate Engineer with the Board of Engineers Malaysia (BEM)?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, currently registered as Graduate Engineer (BEM)",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience using process simulation software such as HYSYS or Aspen Plus?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, used Aspen Plus for final year design project",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have industrial training or internship experience in chemical manufacturing, oil & gas, or petrochemicals?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 4-month internship at Dow Chemical Malaysia",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 6,
+    "rating": 3,
+    "verifications": [],
+    "source": 1,
+    "industry": "Manufacturing",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 2.2,
+    "averageTenureMonths": 13,
+    "fitScore": "good",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Shah Alam",
+          "state": "Selangor"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Chemical Engineering) with Honours",
+          "institution": "Universiti Teknologi PETRONAS (UTP)",
+          "year": 2024
+        }
+      ],
+      "licences": [
+        {
+          "name": "Graduate Engineer - Board of Engineers Malaysia (BEM)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Statistical Process Control"
+        },
+        {
+          "name": "Quality Assurance"
+        },
+        {
+          "name": "Aspen Plus"
+        },
+        {
+          "name": "Laboratory Analysis"
+        },
+        {
+          "name": "ISO Standards"
+        },
+        {
+          "name": "Root Cause Analysis"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "4,000",
+          "maximumSalaryValue": "5,000",
+          "frequency": "monthly"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Quality Control",
+        "top": true
+      },
+      {
+        "name": "Chemical Engineering"
+      },
+      {
+        "name": "Top Glove"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 7,
+    "firstName": "Vikram",
+    "lastName": "Nair",
+    "email": "vikram.n@gmail.com",
+    "phone": "013-6781234",
+    "workExperience": [
+      {
+        "jobTitle": "Chemical Process Intern",
+        "company": "MTBE (Malaysia) Sdn. Bhd.",
+        "startDate": "Jun 2025",
+        "endDate": "Dec 2025",
+        "durationMonths": 7,
+        "description": "Completed final year internship at the methyl tertiary butyl ether production facility in Port Dickson. Supported process engineers in daily performance monitoring. Assisted in compiling environmental compliance reports and preparing safety data sheets.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "4 Mar 2026",
+    "appliedTime": "22:15",
+    "isNew": true,
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a Bachelor's degree in Chemical Engineering or a related field?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, BEng Process Engineering (Hons), Multimedia University, 2025",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you registered or eligible to register as a Graduate Engineer with the Board of Engineers Malaysia (BEM)?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No, degree accreditation status not yet confirmed by BEM",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 0,
+          "status": "COMPLETED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience using process simulation software such as HYSYS or Aspen Plus?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "No experience with simulation software",
+              "isVerified": false,
+              "sentiment": "negative"
+            }
+          ],
+          "score": 0,
+          "status": "COMPLETED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have industrial training or internship experience in chemical manufacturing, oil & gas, or petrochemicals?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 7-month internship at MTBE Malaysia",
+              "isVerified": false,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 1,
+    "rating": 0,
+    "verifications": [],
+    "source": 1,
+    "industry": "Manufacturing",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 0.6,
+    "averageTenureMonths": 7,
+    "fitScore": "standard",
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Port Dickson",
+          "state": "Negeri Sembilan"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Engineering (Chemical) with Honours",
+          "institution": "Multimedia University (MMU)",
+          "year": 2025
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Environmental Compliance"
+        },
+        {
+          "name": "Process Monitoring"
+        },
+        {
+          "name": "Technical Report Writing"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Malaysian Citizen"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "MYR",
+          "minimumSalaryValue": "3,500",
+          "maximumSalaryValue": "4,000",
+          "frequency": "monthly"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Fresh Graduate",
+        "top": true
+      },
+      {
+        "name": "Process Engineering"
+      }
+    ],
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  }
+]

@@ -1,0 +1,4994 @@
+[
+  {
+    "id": 1,
+    "firstName": "Chi Wai",
+    "lastName": "Wong",
+    "email": "chi.wai.w@gmail.com",
+    "phone": "9123 4567",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Mar 2015",
+        "endDate": "Present",
+        "durationMonths": 117,
+        "description": "Led a team of 8 nurses in a 40-bed medical ward. Implemented evidence-based care protocols reducing hospital-acquired infections by 22%. Managed patient care for complex chronic diseases. Mentored junior nursing staff through structured preceptorship programs.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Jul 2011",
+        "endDate": "Feb 2015",
+        "durationMonths": 44,
+        "description": "Provided direct patient care in surgical ward. Assisted with discharge planning and patient education. Collaborated with multidisciplinary teams on clinical decisions. Maintained detailed clinical documentation and nursing records.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Sep 2008",
+        "endDate": "Jun 2011",
+        "durationMonths": 33,
+        "description": "Worked in general medical ward providing basic patient care. Performed vital sign monitoring and medication administration. Communicated patient concerns to medical team. Participated in unit-based continuing education.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "2 Feb 2026",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "17+ years post-registration nursing experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, fully flexible with shift requirements",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with clinical leadership or staff supervision?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, supervised teams of up to 10 nurses",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Central",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Nursing",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2011
+        },
+        {
+          "name": "Master of Nursing Science",
+          "institution": "University of Hong Kong",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Medication Administration"
+        },
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Infection Control"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "440,814",
+          "maximumSalaryValue": "629,734",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Patient Care Leadership",
+        "top": true
+      },
+      {
+        "name": "Clinical Protocols"
+      },
+      {
+        "name": "Staff Development"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 16.2,
+    "averageTenureMonths": 65,
+    "fitScore": "high",
+    "appliedTime": "20:52",
+    "isNew": false,
+    "bio": "Strong technical background: React/frontend, TypeScript, modern stack align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    }
+  },
+  {
+    "id": 2,
+    "firstName": "Siu Ming",
+    "lastName": "Lee",
+    "email": "siu.ming.l@gmail.com",
+    "phone": "9234 5678",
+    "workExperience": [
+      {
+        "jobTitle": "Advanced Practice Nurse",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Jan 2017",
+        "endDate": "Present",
+        "durationMonths": 109,
+        "description": "Developed and implemented oncology nursing protocols for 5 departments. Conducted comprehensive assessments and delivered specialized patient education. Coordinated with multidisciplinary oncology teams. Published 2 research articles on cancer care management.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Clinical Nurse Specialist",
+        "company": "Hospital Authority - Kowloon",
+        "startDate": "May 2013",
+        "endDate": "Dec 2016",
+        "durationMonths": 44,
+        "description": "Provided specialized care in oncology unit for 60 patients. Mentored 6 junior nurses and organized monthly in-service training. Managed complex patient conditions and psychological support. Maintained high patient satisfaction scores.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Aug 2010",
+        "endDate": "Apr 2013",
+        "durationMonths": 32,
+        "description": "Delivered nursing care in general medical unit. Assisted with patient admissions and discharge planning. Maintained infection control standards. Participated in continuing professional development activities.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "1 Feb 2026",
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2028",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "15+ years with 8 years in specialty nursing",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, available for flexible scheduling",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with clinical research or evidence-based practice?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, published research on cancer care interventions",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 14,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Mong Kok",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Infection Control"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Medication Administration"
+        },
+        {
+          "name": "ECG Monitoring"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Critical Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "473,552",
+          "maximumSalaryValue": "676,503",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Oncology Specialty",
+        "top": true
+      },
+      {
+        "name": "Research Published",
+        "top": true
+      },
+      {
+        "name": "Protocol Development"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 15.4,
+    "averageTenureMonths": 62,
+    "fitScore": "high",
+    "appliedTime": "22:55",
+    "isNew": true,
+    "bio": "Direct match: database design, REST APIs, proven testing expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Applied via SEEK",
+      "context": "4 days ago"
+    }
+  },
+  {
+    "id": 3,
+    "firstName": "Ka Yan",
+    "lastName": "Chan",
+    "email": "ka.yan.c@gmail.com",
+    "phone": "9345 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Ward Manager",
+        "company": "Hospital Authority - New Territories",
+        "startDate": "Jun 2016",
+        "endDate": "Present",
+        "durationMonths": 114,
+        "description": "Managed 35-bed surgical ward with team of 12 nurses. Achieved 98% patient satisfaction ratings. Reduced average length of stay by 15% through process optimization. Conducted performance evaluations and professional development plans for all team members.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Senior Registered Nurse",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Sep 2012",
+        "endDate": "May 2016",
+        "durationMonths": 44,
+        "description": "Provided direct care in surgical ward. Coordinated discharge planning and follow-up care. Mentored 4 junior nurses. Maintained detailed patient records and care documentation. Participated in unit-based quality improvement initiatives.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Jan 2009",
+        "endDate": "Aug 2012",
+        "durationMonths": 44,
+        "description": "Delivered comprehensive nursing care to patients in general ward. Assisted with vital sign monitoring and patient education. Collaborated with interdisciplinary healthcare team. Maintained professional communication with patients and families.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "31 Jan 2026",
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "16+ years post-registration nursing experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with all shift patterns",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have experience with ward management and staff supervision?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, managed 35-bed ward with 12 nursing staff",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 16,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sha Tin",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Nursing Science",
+          "institution": "University of Hong Kong",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Critical Care"
+        },
+        {
+          "name": "ECG Monitoring"
+        },
+        {
+          "name": "Wound Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "350,707",
+          "maximumSalaryValue": "501,010",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Ward Management",
+        "top": true
+      },
+      {
+        "name": "Process Improvement"
+      },
+      {
+        "name": "Team Leadership"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 16.8,
+    "averageTenureMonths": 67,
+    "fitScore": "high",
+    "appliedTime": "08:38",
+    "isNew": false,
+    "bio": "Direct match: React/frontend, TypeScript, proven modern stack expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Applied via SEEK",
+      "context": "1 day ago"
+    }
+  },
+  {
+    "id": 4,
+    "firstName": "Wing Shan",
+    "lastName": "Lau",
+    "email": "wing.shan.l@gmail.com",
+    "phone": "9456 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse",
+        "company": "Hong Kong Integrated Oncology Centre",
+        "startDate": "Apr 2014",
+        "endDate": "Present",
+        "durationMonths": 141,
+        "description": "Provided specialized oncology nursing care to 50+ patients. Coordinated chemotherapy administration and symptom management. Delivered patient education on treatment side effects and coping strategies. Collaborated with medical and palliative care teams.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Aug 2011",
+        "endDate": "Mar 2014",
+        "durationMonths": 31,
+        "description": "Delivered general nursing care in medical-surgical unit. Monitored vital signs and managed patient hygiene needs. Assisted with diagnostic procedures. Maintained detailed nursing documentation.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Enrolled Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Nov 2008",
+        "endDate": "Jul 2011",
+        "durationMonths": 32,
+        "description": "Provided basic patient care under registered nurse supervision. Maintained patient comfort and hygiene. Assisted with daily activities of living. Reported patient changes to nursing team.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "30 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2026",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "14+ years nursing experience including 10 as RN",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, can accommodate all shift requirements",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have specialized training in chemotherapy or oncology nursing?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, completed chemotherapy administration certification",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      },
+      {
+        "type": 4,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 13,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Happy Valley",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        },
+        {
+          "name": "Bachelor of Science in Nursing",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2011
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Critical Care"
+        },
+        {
+          "name": "ECG Monitoring"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "485,329",
+          "maximumSalaryValue": "693,327",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Oncology Nursing",
+        "top": true
+      },
+      {
+        "name": "Chemotherapy"
+      },
+      {
+        "name": "Patient Education"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 17,
+    "averageTenureMonths": 68,
+    "fitScore": "high",
+    "appliedTime": "23:20",
+    "isNew": false,
+    "bio": "e-commerce background brings cloud infrastructure; adaptable to containerization and Kubernetes",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 5,
+    "firstName": "Ho Fai",
+    "lastName": "Cheung",
+    "email": "ho.fai.c@gmail.com",
+    "phone": "9567 8901",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - ICU",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Sep 2013",
+        "endDate": "Present",
+        "durationMonths": 148,
+        "description": "Provided intensive nursing care to critically ill patients in 24-bed ICU. Managed mechanical ventilation and hemodynamic monitoring. Collaborated with medical team on clinical decisions. Trained 3 junior nurses in ICU protocols and patient care.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Jan 2010",
+        "endDate": "Aug 2013",
+        "durationMonths": 44,
+        "description": "Provided nursing care in high-dependency unit. Monitored complex patients on multiple medications. Assisted with advanced procedures. Maintained infection control standards in HDU environment.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "May 2007",
+        "endDate": "Dec 2009",
+        "durationMonths": 31,
+        "description": "Delivered nursing care in general medical ward. Assisted with patient admissions and vital sign monitoring. Maintained patient hygiene and comfort. Communicated with family members on patient status.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "29 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "18+ years nursing experience including 13 years ICU",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experienced with 24/7 shift patterns",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have ICU/HDU experience and advanced cardiac life support certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current ACLS certification and 13 years ICU experience",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 18,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Causeway Bay",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Critical Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "469,439",
+          "maximumSalaryValue": "670,627",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "ICU Specialist",
+        "top": true
+      },
+      {
+        "name": "ACLS Certified"
+      },
+      {
+        "name": "Critical Care"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 18.6,
+    "averageTenureMonths": 74,
+    "fitScore": "good",
+    "appliedTime": "05:36",
+    "isNew": true,
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 6,
+    "firstName": "Ling Ling",
+    "lastName": "Wong",
+    "email": "ling.ling.w@gmail.com",
+    "phone": "9678 9012",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Paediatrics",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Feb 2015",
+        "endDate": "Present",
+        "durationMonths": 133,
+        "description": "Provided specialized nursing care to children aged 0-18 years in 30-bed pediatric ward. Managed complex medical conditions and post-operative care. Communicated effectively with children and parents. Developed and implemented child-friendly care protocols.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Hospital Authority - Kowloon",
+        "startDate": "Jun 2011",
+        "endDate": "Jan 2015",
+        "durationMonths": 43,
+        "description": "Provided general nursing care in pediatric unit. Assisted with vaccinations and basic procedures. Monitored vital signs in children. Provided emotional support to anxious patients and families.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Sep 2008",
+        "endDate": "May 2011",
+        "durationMonths": 32,
+        "description": "Delivered nursing care in medical ward. Assisted with patient care and hygiene needs. Maintained nursing records and documentation. Collaborated with nursing team on patient care planning.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "28 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2028",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "14+ years nursing experience with 11 years in pediatrics",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, fully flexible with scheduling",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have pediatric nursing training and child communication skills?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, completed specialized pediatric nursing course",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 11,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tsim Sha Tsui",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        },
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        }
+      ],
+      "licences": [
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "ECG Monitoring"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "457,008",
+          "maximumSalaryValue": "652,868",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Pediatric Nursing",
+        "top": true
+      },
+      {
+        "name": "Child Care"
+      },
+      {
+        "name": "Family Communication"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 17.3,
+    "averageTenureMonths": 69,
+    "fitScore": "good",
+    "appliedTime": "15:50",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 7,
+    "firstName": "Ming Wah",
+    "lastName": "Ho",
+    "email": "ming.wah.h@gmail.com",
+    "phone": "9789 0123",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse",
+        "company": "Hospital Authority - New Territories",
+        "startDate": "Jul 2014",
+        "endDate": "Present",
+        "durationMonths": 139,
+        "description": "Provided nursing care to elderly patients in geriatric ward. Managed chronic diseases and mobility issues. Coordinated discharge planning for 20+ patients monthly. Educated families on elderly care and preventive measures.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Nov 2010",
+        "endDate": "Jun 2014",
+        "durationMonths": 43,
+        "description": "Provided general nursing care in medical ward. Assisted with medications and vital sign monitoring. Maintained patient comfort and hygiene. Participated in ward activities and patient care conferences.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Mar 2008",
+        "endDate": "Oct 2010",
+        "durationMonths": 31,
+        "description": "Delivered basic nursing care and patient support. Assisted with admission and discharge procedures. Maintained nursing documentation. Collaborated with healthcare team on patient needs.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "27 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2026",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "15+ years nursing experience with focus on elderly care",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, can work all shift patterns",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have geriatric nursing experience or elder care certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 11 years geriatric nursing experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 9,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tuen Mun",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Critical Care"
+        },
+        {
+          "name": "Triage"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "480,207",
+          "maximumSalaryValue": "686,011",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Geriatric Care",
+        "top": true
+      },
+      {
+        "name": "Chronic Disease Management"
+      },
+      {
+        "name": "Family Support"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 17.8,
+    "averageTenureMonths": 71,
+    "fitScore": "good",
+    "appliedTime": "06:34",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 8,
+    "firstName": "Wai Kee",
+    "lastName": "Tan",
+    "email": "wai.kee.t@gmail.com",
+    "phone": "9890 1234",
+    "workExperience": [
+      {
+        "jobTitle": "Clinical Nurse Specialist - Infection Control",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "May 2015",
+        "endDate": "Present",
+        "durationMonths": 127,
+        "description": "Developed and implemented infection prevention protocols across 8 wards. Conducted staff training on hand hygiene and PPE use. Reduced healthcare-associated infection rates by 18%. Collaborated with microbiology team on outbreak investigations.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Sep 2011",
+        "endDate": "Apr 2015",
+        "durationMonths": 43,
+        "description": "Provided general nursing care in surgical ward. Maintained infection control standards. Assisted with pre and post-operative care. Educated patients on wound care and hygiene.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Jan 2009",
+        "endDate": "Aug 2011",
+        "durationMonths": 32,
+        "description": "Delivered nursing care and infection prevention support. Assisted with patient care activities. Maintained infection control documentation. Supported ward cleanliness initiatives.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "26 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "16+ years nursing including 11 in infection control",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with scheduling needs",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have infection control certifications or training?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified in infection prevention and outbreak management",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 15,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Admiralty",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "ECG Monitoring"
+        },
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Infection Control"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "488,142",
+          "maximumSalaryValue": "697,346",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Infection Control",
+        "top": true
+      },
+      {
+        "name": "Protocol Development"
+      },
+      {
+        "name": "Staff Training"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 16.8,
+    "averageTenureMonths": 67,
+    "fitScore": "good",
+    "appliedTime": "22:42",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 9,
+    "firstName": "Mei Fang",
+    "lastName": "Goh",
+    "email": "mei.fang.g@gmail.com",
+    "phone": "9901 2345",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Mental Health",
+        "company": "Hospital Authority - Kowloon",
+        "startDate": "Aug 2013",
+        "endDate": "Present",
+        "durationMonths": 148,
+        "description": "Provided comprehensive mental health nursing care to 30+ patients with psychiatric conditions. Developed therapeutic relationships with patients. Assisted with psychopharmacology management. Coordinated crisis interventions and suicide prevention programs.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Psychiatric",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Dec 2010",
+        "endDate": "Jul 2013",
+        "durationMonths": 31,
+        "description": "Provided psychiatric nursing care in mental health unit. Participated in group therapy sessions. Monitored medication compliance. Supported behavioral management strategies.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Mar 2008",
+        "endDate": "Nov 2010",
+        "durationMonths": 32,
+        "description": "Delivered general nursing care with mental health component. Assisted with patient care and comfort measures. Maintained therapeutic environment. Supported nursing team activities.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "25 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "17+ years nursing with 15 years in psychiatry",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, experienced with all shift patterns",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have psychiatric nursing qualifications or mental health certifications?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, psychiatric nurse registration and mental health counseling certification",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 1,
+    "emailCount": 1,
+    "prospectCount": 19,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kowloon Tong",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "ECG Monitoring"
+        },
+        {
+          "name": "Wound Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "417,271",
+          "maximumSalaryValue": "596,102",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Mental Health Specialist",
+        "top": true
+      },
+      {
+        "name": "Psychiatric Care"
+      },
+      {
+        "name": "Crisis Intervention"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 17.6,
+    "averageTenureMonths": 70,
+    "fitScore": "standard",
+    "appliedTime": "09:28",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 10,
+    "firstName": "Kwan Fai",
+    "lastName": "Koh",
+    "email": "kwan.fai.k@gmail.com",
+    "phone": "9012 3456",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Emergency",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Nov 2012",
+        "endDate": "Present",
+        "durationMonths": 159,
+        "description": "Provided emergency nursing care to 80+ patients daily in busy ED. Triaged patients and managed initial assessments. Coordinated with trauma team on critical cases. Maintained composure during high-stress situations and trained 4 junior nurses.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Emergency",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Feb 2009",
+        "endDate": "Oct 2012",
+        "durationMonths": 45,
+        "description": "Provided emergency care to patients presenting to ED. Assisted with wound management and trauma cases. Maintained emergency supplies and equipment. Collaborated with multidisciplinary teams.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Jun 2006",
+        "endDate": "Jan 2009",
+        "durationMonths": 31,
+        "description": "Delivered general nursing care and support. Assisted with patient care and comfort. Maintained ward environment. Supported emergency response team activities.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "24 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2028",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "19+ years nursing with 13 years emergency experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 24/7 availability for emergency shifts",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have trauma or emergency care certifications?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, current ACLS, PALS, and trauma nursing certifications",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 17,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Wan Chai",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Nursing Science",
+          "institution": "University of Hong Kong",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Medication Administration"
+        },
+        {
+          "name": "Infection Control"
+        },
+        {
+          "name": "Wound Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Requires sponsorship"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "494,328",
+          "maximumSalaryValue": "706,183",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Emergency Medicine",
+        "top": true
+      },
+      {
+        "name": "Trauma Care"
+      },
+      {
+        "name": "ACLS Certified"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 19.6,
+    "averageTenureMonths": 78,
+    "fitScore": "high",
+    "appliedTime": "02:10",
+    "isNew": false,
+    "bio": "enterprise engineering experience; transferable cloud infrastructure skills, growing containerization",
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 11,
+    "firstName": "Sum Ying",
+    "lastName": "Lim",
+    "email": "sum.ying.l@gmail.com",
+    "phone": "9123 5678",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Rehabilitation",
+        "company": "Hospital Authority - New Territories",
+        "startDate": "Apr 2014",
+        "endDate": "Present",
+        "durationMonths": 141,
+        "description": "Provided rehabilitation nursing care to post-stroke and post-operative patients. Coordinated physical therapy and occupational therapy integration. Assisted with mobility training and ADL rehabilitation. Collaborated with multidisciplinary rehabilitation team.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Aug 2010",
+        "endDate": "Mar 2014",
+        "durationMonths": 44,
+        "description": "Provided general nursing care with rehabilitation focus. Assisted with patient positioning and mobility. Monitored rehabilitation progress. Maintained patient comfort during recovery.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Nov 2007",
+        "endDate": "Jul 2010",
+        "durationMonths": 32,
+        "description": "Delivered general nursing care and rehabilitation support. Assisted with patient care activities. Supported rehabilitation initiatives. Maintained nursing documentation.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "23 Jan 2026",
+    "bucket": "PRESCREEN",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2026",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "16+ years nursing with 11 years in rehabilitation",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with all scheduling requirements",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have rehabilitation or physical therapy knowledge?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, completed rehabilitation nursing course",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tai Wai",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Critical Care"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "ECG Monitoring"
+        },
+        {
+          "name": "Medication Administration"
+        },
+        {
+          "name": "Infection Control"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "456,842",
+          "maximumSalaryValue": "652,632",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Rehabilitation Nursing",
+        "top": true
+      },
+      {
+        "name": "Physical Therapy"
+      },
+      {
+        "name": "Patient Mobility"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 18.1,
+    "averageTenureMonths": 72,
+    "fitScore": "high",
+    "appliedTime": "07:34",
+    "isNew": false,
+    "bio": "Strong technical background: React/frontend, TypeScript, modern stack align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Applied via SEEK",
+      "context": "1 day ago"
+    }
+  },
+  {
+    "id": 12,
+    "firstName": "Yuk Hing",
+    "lastName": "Lee",
+    "email": "yuk.hing.l@gmail.com",
+    "phone": "9234 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Community Health",
+        "company": "Hospital Authority - Kowloon",
+        "startDate": "Jan 2015",
+        "endDate": "Present",
+        "durationMonths": 145,
+        "description": "Provided community-based nursing care to 150+ patients at home. Conducted health assessments and disease management. Coordinated referrals to specialists. Educated patients and families on chronic disease management and preventive health.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Community",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Sep 2011",
+        "endDate": "Dec 2014",
+        "durationMonths": 40,
+        "description": "Provided community health nursing services to families. Conducted home visits for post-discharge patients. Monitored chronic disease management. Provided patient education on health promotion.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Feb 2009",
+        "endDate": "Aug 2011",
+        "durationMonths": 30,
+        "description": "Delivered general nursing care with community health focus. Assisted with health promotion activities. Participated in community outreach programs. Maintained patient records and documentation.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "22 Jan 2026",
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "16+ years nursing with 11 years community health",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with community clinic hours and on-call",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have public health or community health nursing certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, community health nursing diploma and health promotion certification",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 10,
+    "rating": 3,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Hung Hom",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Nursing Science",
+          "institution": "University of Hong Kong",
+          "year": 2015
+        },
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Advanced Cardiac Life Support (ACLS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Critical Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "465,243",
+          "maximumSalaryValue": "664,633",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Community Health",
+        "top": true
+      },
+      {
+        "name": "Patient Education"
+      },
+      {
+        "name": "Home Care"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 17.9,
+    "averageTenureMonths": 72,
+    "fitScore": "high",
+    "appliedTime": "16:08",
+    "isNew": false,
+    "bio": "Technical depth matches: database design, REST APIs, demonstrated testing",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Applied via SEEK",
+      "context": "6 days ago"
+    }
+  },
+  {
+    "id": 13,
+    "firstName": "Fiona",
+    "lastName": "Wong",
+    "email": "fiona.w@gmail.com",
+    "phone": "9345 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Maternal Health",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Jun 2014",
+        "endDate": "Present",
+        "durationMonths": 139,
+        "description": "Provided comprehensive maternal and newborn nursing care. Assisted with deliveries and post-partum care. Coordinated lactation support and infant care education. Mentored 3 midwife students in clinical practice.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Obstetrics",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Oct 2011",
+        "endDate": "May 2014",
+        "durationMonths": 31,
+        "description": "Provided obstetric and postnatal nursing care. Assisted with prenatal assessments and patient education. Supported women during labor and delivery. Provided newborn care and family support.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Mar 2009",
+        "endDate": "Sep 2011",
+        "durationMonths": 30,
+        "description": "Delivered general nursing care with maternal health focus. Assisted with patient care and education. Supported maternity services. Maintained nursing records and documentation.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "21 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2028",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "14+ years nursing with 11 years maternal health",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, on-call for deliveries and flexible scheduling",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have midwifery or lactation consultant credentials?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, registered midwife and lactation consultant certification",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 11,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Stanley",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Nursing",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2011
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Medication Administration"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "496,809",
+          "maximumSalaryValue": "709,728",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Maternal Health",
+        "top": true
+      },
+      {
+        "name": "Registered Midwife"
+      },
+      {
+        "name": "Lactation Support"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 16.7,
+    "averageTenureMonths": 67,
+    "fitScore": "high",
+    "appliedTime": "05:09",
+    "isNew": false,
+    "bio": "Solid engineering foundation: agile methodologies, technical leadership, scalable code review",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Applied via SEEK",
+      "context": "3 days ago"
+    }
+  },
+  {
+    "id": 14,
+    "firstName": "Kevin",
+    "lastName": "Cheung",
+    "email": "kevin.c@gmail.com",
+    "phone": "9456 8901",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Dialysis",
+        "company": "Hospital Authority - Kowloon",
+        "startDate": "Jul 2013",
+        "endDate": "Present",
+        "durationMonths": 148,
+        "description": "Provided specialized dialysis nursing care to 40+ patients with end-stage renal disease. Managed vascular access and dialysis machine operations. Monitored fluid balance and clinical parameters. Educated patients on renal diet and medication compliance.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Nephrology",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Nov 2010",
+        "endDate": "Jun 2013",
+        "durationMonths": 31,
+        "description": "Provided nursing care to patients with kidney disease. Assisted with dialysis procedures and vascular access care. Monitored patients during treatment. Supported patient education and counseling.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Apr 2008",
+        "endDate": "Oct 2010",
+        "durationMonths": 30,
+        "description": "Delivered general nursing care with focus on chronic disease. Assisted with patient care and comfort measures. Participated in patient education programs. Maintained nursing documentation.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "20 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "17+ years nursing with 12 years in nephrology",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with all scheduling requirements",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have dialysis machine operation and vascular access management training?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified dialysis technician and vascular access specialist",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 14,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Mong Kok",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        }
+      ],
+      "licences": [
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "ECG Monitoring"
+        },
+        {
+          "name": "Infection Control"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Palliative Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "461,003",
+          "maximumSalaryValue": "658,576",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Dialysis Specialist",
+        "top": true
+      },
+      {
+        "name": "Vascular Access"
+      },
+      {
+        "name": "Nephrology"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "Immediately",
+    "totalYearsExperience": 17.4,
+    "averageTenureMonths": 70,
+    "fitScore": "high",
+    "appliedTime": "07:54",
+    "isNew": false,
+    "bio": "startup background brings microservices; adaptable to AWS/cloud and system design",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 15,
+    "firstName": "Jessica",
+    "lastName": "Lau",
+    "email": "jessica.l@gmail.com",
+    "phone": "9567 9012",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Respiratory Care",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Sep 2014",
+        "endDate": "Present",
+        "durationMonths": 135,
+        "description": "Provided specialized respiratory nursing care to patients with chronic lung disease. Managed oxygen therapy and nebulizer treatments. Monitored respiratory parameters and blood gas analysis. Educated patients on breathing techniques and pulmonary rehabilitation.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Respiratory",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Jan 2012",
+        "endDate": "Aug 2014",
+        "durationMonths": 31,
+        "description": "Provided respiratory nursing care in pulmonary ward. Assisted with oxygen therapy and breathing treatments. Monitored patients with respiratory conditions. Supported patient education on lung disease.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "May 2009",
+        "endDate": "Dec 2011",
+        "durationMonths": 31,
+        "description": "Delivered general nursing care with respiratory focus. Assisted with oxygen therapy and patient comfort. Participated in respiratory support initiatives. Maintained nursing records.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "19 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "16+ years nursing with 11 years in respiratory care",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, all shift patterns available",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have respiratory therapy or pulmonary care certifications?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified respiratory care specialist and pulmonary rehabilitation instructor",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 13,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Repulse Bay",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Infection Control"
+        },
+        {
+          "name": "Medication Administration"
+        },
+        {
+          "name": "Wound Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "373,230",
+          "maximumSalaryValue": "533,186",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Respiratory Care",
+        "top": true
+      },
+      {
+        "name": "Pulmonary Rehabilitation"
+      },
+      {
+        "name": "Oxygen Therapy"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 16.4,
+    "averageTenureMonths": 66,
+    "fitScore": "standard",
+    "appliedTime": "11:24",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 16,
+    "firstName": "David",
+    "lastName": "Ng",
+    "email": "david.ng@gmail.com",
+    "phone": "9678 0123",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Cardiology",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Aug 2012",
+        "endDate": "Present",
+        "durationMonths": 159,
+        "description": "Provided specialized cardiac nursing care to patients with heart disease. Monitored cardiac parameters and ECG interpretations. Assisted with cardiac catheterization and interventional procedures. Educated patients on cardiac rehabilitation and medication management.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Cardiology",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Dec 2009",
+        "endDate": "Jul 2012",
+        "durationMonths": 31,
+        "description": "Provided nursing care to cardiac patients. Monitored heart function and vital signs. Assisted with diagnostic procedures. Supported cardiac rehabilitation programs.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Mar 2007",
+        "endDate": "Nov 2009",
+        "durationMonths": 32,
+        "description": "Delivered general nursing care with cardiac focus. Assisted with patient care and monitoring. Participated in cardiac awareness programs. Maintained nursing documentation.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "18 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2026",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "18+ years nursing with 13 years in cardiology",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible scheduling available",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have cardiac care certifications or ECG interpretation skills?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified cardiac care nurse and ECG interpretation specialist",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 16,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Quarry Bay",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        }
+      ],
+      "licences": [
+        {
+          "name": "Advanced Cardiac Life Support (ACLS)"
+        },
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Infection Control"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Palliative Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "357,486",
+          "maximumSalaryValue": "510,694",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Cardiology Specialist",
+        "top": true
+      },
+      {
+        "name": "ECG Interpretation"
+      },
+      {
+        "name": "Cardiac Procedures"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 18.5,
+    "averageTenureMonths": 74,
+    "fitScore": "standard",
+    "appliedTime": "22:44",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 17,
+    "firstName": "Amy",
+    "lastName": "Ho",
+    "email": "amy.ho@gmail.com",
+    "phone": "9789 1234",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Endoscopy",
+        "company": "Hospital Authority - Kowloon",
+        "startDate": "Oct 2013",
+        "endDate": "Present",
+        "durationMonths": 148,
+        "description": "Provided nursing support for endoscopic procedures including colonoscopy and gastroscopy. Prepared patients and maintained sterile environments. Assisted with biopsy procedures and specimen handling. Maintained endoscopy equipment and infection control protocols.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - GI Lab",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Feb 2011",
+        "endDate": "Sep 2013",
+        "durationMonths": 31,
+        "description": "Provided nursing care in gastrointestinal procedures lab. Assisted with patient positioning and sedation. Monitored vital signs during procedures. Maintained sterile field and procedure rooms.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Jun 2008",
+        "endDate": "Jan 2011",
+        "durationMonths": 31,
+        "description": "Delivered general nursing care with procedure support. Assisted with patient preparation and comfort. Participated in procedure room activities. Maintained infection control standards.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "17 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "15+ years nursing with 12 years in endoscopy",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, all shift patterns acceptable",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have endoscopy or procedure room nursing experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 12 years specialized endoscopy nursing experience",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 2,
+    "emailCount": 1,
+    "prospectCount": 15,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Whampoa",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        },
+        {
+          "name": "Bachelor of Science in Nursing",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2011
+        }
+      ],
+      "licences": [],
+      "skills": [
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Medication Administration"
+        },
+        {
+          "name": "Infection Control"
+        },
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Critical Care"
+        },
+        {
+          "name": "Patient Education"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Employment Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "387,583",
+          "maximumSalaryValue": "553,691",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Endoscopy",
+        "top": true
+      },
+      {
+        "name": "Procedure Support"
+      },
+      {
+        "name": "GI Procedures"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 17.5,
+    "averageTenureMonths": 70,
+    "fitScore": "standard",
+    "appliedTime": "23:25",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 1 day ago",
+      "action": "Viewed your ad 4 times"
+    }
+  },
+  {
+    "id": 18,
+    "firstName": "Marcus",
+    "lastName": "Koh",
+    "email": "marcus.koh@gmail.com",
+    "phone": "9890 2345",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Anesthesia",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Dec 2011",
+        "endDate": "Present",
+        "durationMonths": 157,
+        "description": "Provided perioperative nursing care in operating theater. Assisted anesthesiologist with airway management and drug preparation. Maintained sterile field during surgical procedures. Monitored patient vital signs and recovery post-operation.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - OR",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Mar 2009",
+        "endDate": "Nov 2011",
+        "durationMonths": 32,
+        "description": "Provided surgical nursing support in operating theater. Assisted surgical team with instruments and materials. Maintained infection control in OR. Supported patient positioning and comfort.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Jul 2006",
+        "endDate": "Feb 2009",
+        "durationMonths": 31,
+        "description": "Delivered general nursing care with surgical focus. Assisted with pre and post-operative care. Participated in OR activities. Maintained nursing records.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "16 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2028",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "19+ years nursing with 14 years in operating theater",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, on-call availability for emergency surgeries",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have operating theater or anesthesia nursing certification?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified anesthesia nurse and OR specialist",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 14,
+    "rating": 5,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Fortress Hill",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        },
+        {
+          "name": "Master of Nursing Science",
+          "institution": "University of Hong Kong",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        },
+        {
+          "name": "Advanced Cardiac Life Support (ACLS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Palliative Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "396,870",
+          "maximumSalaryValue": "566,957",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Operating Theater",
+        "top": true
+      },
+      {
+        "name": "Anesthesia Support"
+      },
+      {
+        "name": "Surgical Procedures"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 18.3,
+    "averageTenureMonths": 73,
+    "fitScore": "standard",
+    "appliedTime": "11:43",
+    "isNew": false,
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 19,
+    "firstName": "Rachel",
+    "lastName": "Chan",
+    "email": "rachel.chan@gmail.com",
+    "phone": "9901 3456",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Palliative Care",
+        "company": "Hospital Authority - New Territories",
+        "startDate": "Jan 2014",
+        "endDate": "Present",
+        "durationMonths": 145,
+        "description": "Provided compassionate palliative nursing care to terminal patients. Managed pain and symptom relief. Coordinated with hospice and community care teams. Provided emotional support to patients and families during end-of-life care.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Palliative",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Apr 2011",
+        "endDate": "Dec 2013",
+        "durationMonths": 32,
+        "description": "Provided palliative nursing care to patients with terminal illness. Assisted with comfort care and symptom management. Supported patient and family through dying process. Maintained compassionate approach to care.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Aug 2008",
+        "endDate": "Mar 2011",
+        "durationMonths": 31,
+        "description": "Delivered general nursing care with palliative focus. Assisted with patient comfort and care needs. Supported palliative care team initiatives. Maintained professional compassion and communication.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "15 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "17+ years nursing with 12 years in palliative care",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible for end-of-life care needs",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have palliative care or hospice nursing training?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified palliative care nurse and grief counselor",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Tin Shui Wai",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        }
+      ],
+      "licences": [
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Infection Control"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "ECG Monitoring"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "362,664",
+          "maximumSalaryValue": "518,092",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Palliative Care",
+        "top": true
+      },
+      {
+        "name": "End-of-Life Support"
+      },
+      {
+        "name": "Grief Counseling"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 17.3,
+    "averageTenureMonths": 69,
+    "fitScore": "good",
+    "appliedTime": "13:50",
+    "isNew": true,
+    "bio": null,
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 7 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 20,
+    "firstName": "Simon",
+    "lastName": "Lim",
+    "email": "simon.lim@gmail.com",
+    "phone": "9012 4567",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Quality & Safety",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Feb 2015",
+        "endDate": "Present",
+        "durationMonths": 133,
+        "description": "Developed and implemented quality improvement initiatives reducing adverse events by 25%. Coordinated patient safety programs and incident investigation. Conducted staff training on quality standards and patient safety protocols. Collaborated with clinical leaders on continuous improvement projects.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Jun 2012",
+        "endDate": "Jan 2015",
+        "durationMonths": 31,
+        "description": "Provided nursing care with focus on quality and safety. Participated in quality improvement initiatives. Maintained incident reporting and analysis. Supported patient safety programs in ward.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Sep 2009",
+        "endDate": "May 2012",
+        "durationMonths": 32,
+        "description": "Delivered general nursing care with safety focus. Assisted with patient safety initiatives. Maintained incident documentation. Supported quality assurance activities.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "14 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "16+ years nursing with 11 years in quality and safety",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible scheduling for quality improvement work",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have quality improvement or patient safety expertise?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified in quality improvement and patient safety management",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 17,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Sai Wan Ho",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Master of Nursing Science",
+          "institution": "University of Hong Kong",
+          "year": 2015
+        }
+      ],
+      "licences": [
+        {
+          "name": "Advanced Cardiac Life Support (ACLS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "ECG Monitoring"
+        },
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Patient Education"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Working Holiday Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "433,796",
+          "maximumSalaryValue": "619,708",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Quality Improvement",
+        "top": true
+      },
+      {
+        "name": "Patient Safety"
+      },
+      {
+        "name": "Leadership"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 weeks",
+    "totalYearsExperience": 16.3,
+    "averageTenureMonths": 65,
+    "fitScore": "high",
+    "appliedTime": "00:45",
+    "isNew": false,
+    "bio": "Strong scalability from fintech; developing performance optimization, proven problem-solving",
+    "statusBadges": ["potentialFit", "viewedOnce"],
+    "candidateIntent": "potential",
+    "viewedCount": 1,
+    "activity": {
+      "lastActivity": "Updated 3 days ago",
+      "action": "Viewed your ad",
+      "context": null
+    }
+  },
+  {
+    "id": 21,
+    "firstName": "Olivia",
+    "lastName": "Wong",
+    "email": "olivia.w@gmail.com",
+    "phone": "9123 6789",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Ophthalmology",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "May 2014",
+        "endDate": "Present",
+        "durationMonths": 140,
+        "description": "Provided specialized ophthalmology nursing care to patients undergoing eye procedures. Assisted with cataract, glaucoma, and retinal surgeries. Managed pre and post-operative care for eye patients. Educated patients on vision health and post-operative eye care.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - OR",
+        "company": "Hospital Authority - Kowloon",
+        "startDate": "Aug 2011",
+        "endDate": "Apr 2014",
+        "durationMonths": 32,
+        "description": "Provided operating theater support in ophthalmology department. Assisted with surgical procedures and patient positioning. Maintained sterile environment. Supported post-operative patient care.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Nov 2008",
+        "endDate": "Jul 2011",
+        "durationMonths": 32,
+        "description": "Delivered general nursing care with surgical focus. Assisted with patient care and comfort. Participated in OR activities. Maintained nursing documentation.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "13 Jan 2026",
+    "bucket": "SHORTLIST",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2028",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "17+ years nursing with 11 years in ophthalmology",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible scheduling available",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have ophthalmology or eye care nursing experience?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, 11 years specialized ophthalmology nursing and surgical support",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 1,
+    "emailCount": 0,
+    "prospectCount": 13,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Kowloon Bay",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Science in Nursing",
+          "institution": "Hong Kong Polytechnic University",
+          "year": 2011
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "Wound Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Working Holiday Visa"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "418,000",
+          "maximumSalaryValue": "597,143",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Ophthalmology",
+        "top": true
+      },
+      {
+        "name": "Eye Surgery Support"
+      },
+      {
+        "name": "Vision Care"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 17,
+    "averageTenureMonths": 68,
+    "fitScore": "high",
+    "appliedTime": "04:32",
+    "isNew": false,
+    "bio": "Direct match: full-stack development, CI/CD, proven DevOps practices expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 5 days ago",
+      "action": "Applied via SEEK",
+      "context": "5 days ago"
+    }
+  },
+  {
+    "id": 22,
+    "firstName": "Thomas",
+    "lastName": "Cheung",
+    "email": "thomas.cheung@gmail.com",
+    "phone": "9234 7890",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Orthopedics",
+        "company": "Hospital Authority - Kowloon",
+        "startDate": "Sep 2013",
+        "endDate": "Present",
+        "durationMonths": 148,
+        "description": "Provided specialized orthopedic nursing care to patients with bone and joint conditions. Managed post-operative care for joint replacements and fracture repairs. Coordinated physical therapy integration. Educated patients on rehabilitation and mobility exercises.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Orthopedics",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Dec 2010",
+        "endDate": "Aug 2013",
+        "durationMonths": 32,
+        "description": "Provided nursing care to orthopedic patients. Assisted with surgical procedures and post-operative care. Supported physical rehabilitation programs. Maintained patient comfort and safety.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Mar 2008",
+        "endDate": "Nov 2010",
+        "durationMonths": 32,
+        "description": "Delivered general nursing care with surgical focus. Assisted with patient care and mobility support. Participated in orthopedic team activities. Maintained nursing records.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "12 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": false,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "17+ years nursing with 12 years in orthopedics",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, all shift patterns available",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have orthopedic nursing or rehabilitation expertise?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified orthopedic nurse and rehabilitation specialist",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 14,
+    "rating": 4,
+    "verifications": [],
+    "source": 0,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Lam Tin",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Registered Nurse - Nursing Council of Hong Kong"
+        }
+      ],
+      "skills": [
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Medication Administration"
+        },
+        {
+          "name": "ECG Monitoring"
+        },
+        {
+          "name": "Patient Assessment"
+        },
+        {
+          "name": "Infection Control"
+        },
+        {
+          "name": "Palliative Care"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "436,232",
+          "maximumSalaryValue": "623,189",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Orthopedic Nursing",
+        "top": true
+      },
+      {
+        "name": "Joint Surgery Support"
+      },
+      {
+        "name": "Rehabilitation"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "2 months",
+    "totalYearsExperience": 17.7,
+    "averageTenureMonths": 71,
+    "fitScore": "high",
+    "appliedTime": "06:27",
+    "isNew": false,
+    "bio": "Direct match: cloud infrastructure, containerization, proven Kubernetes expertise",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 4 days ago",
+      "action": "Applied via SEEK",
+      "context": "4 days ago"
+    }
+  },
+  {
+    "id": 23,
+    "firstName": "Nicole",
+    "lastName": "Tan",
+    "email": "nicole.tan@gmail.com",
+    "phone": "9345 8901",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Rheumatology",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Jul 2014",
+        "endDate": "Present",
+        "durationMonths": 140,
+        "description": "Provided specialized nursing care to patients with autoimmune and rheumatic diseases. Managed biologic and immunosuppressive therapy administration. Coordinated patient education on disease management and medication side effects. Assisted with rheumatology research studies.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Internal Medicine",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Oct 2011",
+        "endDate": "Jun 2014",
+        "durationMonths": 32,
+        "description": "Provided medical nursing care with rheumatology focus. Assisted with patient assessments and treatment monitoring. Supported patient education on chronic disease management. Maintained detailed clinical documentation.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Jan 2009",
+        "endDate": "Sep 2011",
+        "durationMonths": 32,
+        "description": "Delivered general nursing care with internal medicine support. Assisted with patient care and medication administration. Participated in patient education programs. Maintained nursing records.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "11 Jan 2026",
+    "bucket": "PRESCREEN",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2027",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "16+ years nursing with 11 years in rheumatology",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with clinic and ward schedules",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have rheumatology or immunology nursing expertise?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified rheumatology nurse and biologic therapy specialist",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 0,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 12,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Junk Bay",
+          "state": "New Territories"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        },
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        },
+        {
+          "name": "Advanced Cardiac Life Support (ACLS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "ECG Monitoring"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "449,116",
+          "maximumSalaryValue": "641,594",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Rheumatology Specialist",
+        "top": true
+      },
+      {
+        "name": "Biologic Therapy"
+      },
+      {
+        "name": "Immunology"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 17,
+    "averageTenureMonths": 68,
+    "fitScore": "high",
+    "appliedTime": "05:57",
+    "isNew": false,
+    "bio": "Strong technical background: React/frontend, TypeScript, modern stack align with requirements",
+    "highFitReason": "skills",
+    "statusBadges": ["applied"],
+    "candidateIntent": "applied",
+    "applicationSource": "via SEEK",
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Applied via SEEK",
+      "context": "2 days ago"
+    }
+  },
+  {
+    "id": 24,
+    "firstName": "Patrick",
+    "lastName": "Ho",
+    "email": "patrick.ho@gmail.com",
+    "phone": "9456 9012",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Dermatology",
+        "company": "Hospital Authority - Hong Kong Island",
+        "startDate": "Nov 2013",
+        "endDate": "Present",
+        "durationMonths": 148,
+        "description": "Provided specialized dermatology nursing care including skin disease assessment and treatment support. Assisted with laser therapy and surgical procedures. Managed wound care and dressing changes. Educated patients on skin health and treatment compliance.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Dermatology",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Feb 2011",
+        "endDate": "Oct 2013",
+        "durationMonths": 32,
+        "description": "Provided nursing care to dermatology patients. Assisted with skin treatments and procedures. Managed patient education on skin care. Maintained treatment records and follow-up plans.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "May 2008",
+        "endDate": "Jan 2011",
+        "durationMonths": 32,
+        "description": "Delivered general nursing care with dermatology focus. Assisted with patient care and wound management. Participated in dermatology clinics. Maintained nursing records.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "10 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2026",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "17+ years nursing with 12 years in dermatology",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible scheduling available",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have dermatology or wound care nursing expertise?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified dermatology nurse and wound care specialist",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": true
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 1,
+    "noteCount": 0,
+    "emailCount": 0,
+    "prospectCount": 15,
+    "rating": 4,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "North Point",
+          "state": "Hong Kong Island"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        }
+      ],
+      "licences": [
+        {
+          "name": "Advanced Cardiac Life Support (ACLS)"
+        },
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Wound Care"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Triage"
+        },
+        {
+          "name": "ECG Monitoring"
+        },
+        {
+          "name": "IV Therapy"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Permanent Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "338,839",
+          "maximumSalaryValue": "484,056",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Dermatology",
+        "top": true
+      },
+      {
+        "name": "Wound Care"
+      },
+      {
+        "name": "Laser Therapy"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "1 month",
+    "totalYearsExperience": 17.7,
+    "averageTenureMonths": 71,
+    "fitScore": "high",
+    "appliedTime": "21:17",
+    "isNew": true,
+    "bio": "startup background brings backend architecture; adaptable to distributed systems and API design",
+    "highFitReason": "transferable",
+    "statusBadges": ["viewed5"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 5,
+    "activity": {
+      "lastActivity": "Updated 2 days ago",
+      "action": "Viewed your ad 5 times"
+    }
+  },
+  {
+    "id": 25,
+    "firstName": "Stephanie",
+    "lastName": "Goh",
+    "email": "stephanie.goh@gmail.com",
+    "phone": "9567 0123",
+    "workExperience": [
+      {
+        "jobTitle": "Senior Registered Nurse - Neurology",
+        "company": "Hospital Authority - Kowloon",
+        "startDate": "Apr 2014",
+        "endDate": "Present",
+        "durationMonths": 141,
+        "description": "Provided specialized neurology nursing care to patients with neurological disorders. Managed stroke care protocols and monitored neurological assessments. Coordinated rehabilitation for patients with spinal cord and brain injuries. Supported neurorehabilitation programs and family counseling.",
+        "isCurrent": true
+      },
+      {
+        "jobTitle": "Registered Nurse - Neurology",
+        "company": "Hong Kong Baptist Hospital",
+        "startDate": "Aug 2011",
+        "endDate": "Mar 2014",
+        "durationMonths": 31,
+        "description": "Provided nursing care to neurology patients with various conditions. Assisted with neurological assessments and monitoring. Supported patient education on neurological diseases. Maintained detailed clinical documentation.",
+        "isCurrent": false
+      },
+      {
+        "jobTitle": "Registered Nurse",
+        "company": "Tung Wah Group of Hospitals",
+        "startDate": "Dec 2008",
+        "endDate": "Jul 2011",
+        "durationMonths": 31,
+        "description": "Delivered general nursing care with neurology focus. Assisted with patient care and neurological assessments. Participated in neuro clinics and rehabilitation. Maintained nursing records.",
+        "isCurrent": false
+      }
+    ],
+    "appliedDate": "9 Jan 2026",
+    "bucket": "INBOX",
+    "isRead": true,
+    "submission": {
+      "roleRequirements": [
+        {
+          "question": "Do you hold a valid practicing certificate from the Nursing Council of Hong Kong?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, active practicing certificate valid until 2028",
+              "isVerified": true,
+              "sentiment": "verified"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "How many years of nursing experience do you have?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "16+ years nursing with 11 years in neurology",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Are you willing to work rotating shifts including weekends and public holidays?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, flexible with stroke alerts and on-call",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        },
+        {
+          "question": "Do you have stroke or neurological rehabilitation certifications?",
+          "answerType": "SingleSelect",
+          "rrAnswers": [
+            {
+              "text": "Yes, certified stroke nurse and neurorehabilitation specialist",
+              "isVerified": true,
+              "sentiment": "positive"
+            }
+          ],
+          "score": 1,
+          "status": "CERTIFIED",
+          "verifications": []
+        }
+      ]
+    },
+    "attachments": [
+      {
+        "type": 1,
+        "isPdf": false
+      },
+      {
+        "type": 2,
+        "isPdf": false
+      }
+    ],
+    "state": "loaded",
+    "previousApplicationCount": 2,
+    "noteCount": 1,
+    "emailCount": 1,
+    "prospectCount": 18,
+    "rating": 5,
+    "verifications": [],
+    "source": 1,
+    "profile": {
+      "homeLocation": [
+        {
+          "suburb": "Yau Ma Tei",
+          "state": "Kowloon"
+        }
+      ],
+      "workHistory": [],
+      "education": [
+        {
+          "name": "Registered Nurse Diploma",
+          "institution": "Queen Elizabeth Hospital School of Nursing",
+          "year": 2010
+        },
+        {
+          "name": "Bachelor of Nursing",
+          "institution": "Chinese University of Hong Kong",
+          "year": 2012
+        }
+      ],
+      "licences": [
+        {
+          "name": "Pediatric Advanced Life Support (PALS)"
+        },
+        {
+          "name": "Advanced Cardiac Life Support (ACLS)"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Infection Control"
+        },
+        {
+          "name": "IV Therapy"
+        },
+        {
+          "name": "Patient Education"
+        },
+        {
+          "name": "Palliative Care"
+        },
+        {
+          "name": "Triage"
+        }
+      ],
+      "rightsToWork": [
+        {
+          "name": "Hong Kong Resident"
+        }
+      ],
+      "expectedSalaries": [
+        {
+          "currency": "HKD",
+          "minimumSalaryValue": "413,838",
+          "maximumSalaryValue": "591,197",
+          "frequency": "annual"
+        }
+      ]
+    },
+    "matchedQualities": {
+      "hasError": false
+    },
+    "highlights": [
+      {
+        "name": "Neurology Specialist",
+        "top": true
+      },
+      {
+        "name": "Stroke Care"
+      },
+      {
+        "name": "Neurorehabilitation"
+      }
+    ],
+    "industry": "Healthcare",
+    "noticePeriod": "3 months",
+    "totalYearsExperience": 16.9,
+    "averageTenureMonths": 68,
+    "fitScore": "high",
+    "appliedTime": "03:33",
+    "isNew": false,
+    "bio": "Strong cloud infrastructure from e-commerce; developing containerization, proven problem-solving",
+    "statusBadges": ["viewed4"],
+    "candidateIntent": "highIntent",
+    "viewedCount": 4,
+    "activity": {
+      "lastActivity": "Updated 6 days ago",
+      "action": "Viewed your ad 4 times"
+    }
+  }
+]
